@@ -391,7 +391,7 @@
 
         const I18N = {
             bg: {
-                tab_cocktails:'Коктейли', tab_mocktails:'Безалкохолни',
+                tab_cocktails:'Коктейли', tab_mocktails:'Безалкохолни', get_app:'Свали от Google Play',
                 cotd_title:'Коктейл на Деня', cotd_see:'Виж рецептата',
                 search_ph:'Търсене по име или съставка',
                 fav_selected:'Избрани', fav_all:'Всички',
@@ -435,7 +435,7 @@
                 months:['Януари','Февруари','Март','Април','Май','Юни','Юли','Август','Септември','Октомври','Ноември','Декември'],
             },
             en: {
-                tab_cocktails:'Cocktails', tab_mocktails:'Mocktails',
+                tab_cocktails:'Cocktails', tab_mocktails:'Mocktails', get_app:'Get it on Google Play',
                 cotd_title:'Cocktail of the Day', cotd_see:'View recipe',
                 search_ph:'Search by name or ingredient',
                 fav_selected:'Favorites', fav_all:'All',
@@ -479,7 +479,7 @@
                 months:['January','February','March','April','May','June','July','August','September','October','November','December'],
             },
             de: {
-                tab_cocktails:'Cocktails', tab_mocktails:'Alkoholfrei',
+                tab_cocktails:'Cocktails', tab_mocktails:'Alkoholfrei', get_app:'Jetzt bei Google Play',
                 cotd_title:'Cocktail des Tages', cotd_see:'Rezept ansehen',
                 search_ph:'Suche nach Name oder Zutat',
                 fav_selected:'Favoriten', fav_all:'Alle',
@@ -523,7 +523,7 @@
                 months:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
             },
             es: {
-                tab_cocktails:'Cócteles', tab_mocktails:'Sin alcohol',
+                tab_cocktails:'Cócteles', tab_mocktails:'Sin alcohol', get_app:'Disponible en Google Play',
                 cotd_title:'Cóctel del día', cotd_see:'Ver receta',
                 search_ph:'Buscar por nombre o ingrediente',
                 fav_selected:'Favoritos', fav_all:'Todos',
@@ -567,7 +567,7 @@
                 months:['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],
             },
             ru: {
-                tab_cocktails:'Коктейли', tab_mocktails:'Безалкогольные',
+                tab_cocktails:'Коктейли', tab_mocktails:'Безалкогольные', get_app:'Скачать в Google Play',
                 cotd_title:'Коктейль дня', cotd_see:'Смотреть рецепт',
                 search_ph:'Поиск по названию или ингредиенту',
                 fav_selected:'Избранное', fav_all:'Все',
@@ -817,7 +817,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             applyStaticI18n(); checkPremiumEntitlement();
             // Show "Get it on Google Play" badge only on the web (not inside the app)
-            if (!isTWA()) { var b=document.getElementById('play-badge'); if(b) b.classList.remove('hidden'); }
+            if (!isTWA()) { ['play-badge','play-top'].forEach(function(id){ var b=document.getElementById(id); if(b) b.classList.remove('hidden'); }); }
         });
     </script>
 
@@ -846,6 +846,15 @@
                 <span class="font-roman text-cream-dim text-[0.65rem] tracking-[0.4em] uppercase whitespace-nowrap">Cocktail Atelier · MMXXIV</span>
             </div>
         </header>
+
+        <!-- GET THE APP: top of the page, web only (hidden inside the Android app) -->
+        <a id="play-top" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dtop_button"
+           target="_blank" rel="noopener"
+           class="hidden mb-8 flex items-center justify-center gap-3 border border-gold text-gold-bright hover:bg-ink-soft py-3 px-4 font-roman text-[0.68rem] tracking-[0.25em] uppercase transition active:scale-[0.99]">
+            <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1 L12 7 L1 13 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+            <span data-i18n="get_app" class="whitespace-nowrap">Свали от Google Play</span>
+            <span class="text-gold-dim">›</span>
+        </a>
 
         <!-- MODE TOGGLE: Cocktails / Mocktails -->
         <div class="mb-8 flex border border-gold-dim overflow-hidden">
@@ -978,7 +987,7 @@
         <div id="cocktail-list" class="space-y-12 min-h-[40vh]"></div>
 
         <!-- GET ON GOOGLE PLAY (web only) -->
-        <a id="play-badge" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app"
+        <a id="play-badge" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dbottom_badge"
            target="_blank" rel="noopener"
            class="hidden mt-14 mx-auto w-[200px] block active:scale-95 transition">
             <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
@@ -1181,7 +1190,7 @@
                 <div id="paywall-content" class="border border-gold-dim p-5 mb-6"></div>
                 <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи · €3.99</button>
                 <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-3 text-cream-dim hover:text-gold py-2 font-roman text-[0.7rem] tracking-[0.25em] uppercase transition">Възстанови покупка</button>
-                <a id="paywall-play" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
+                <a id="paywall-play" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dpaywall" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="w-full" loading="lazy">
                 </a>
                 <button onclick="closePaywall()" data-i18n="close" class="w-full mt-2 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
