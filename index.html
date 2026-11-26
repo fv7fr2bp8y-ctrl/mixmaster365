@@ -30,6 +30,23 @@
     <link rel="icon" href="/icon-192.png" />
     <link rel="manifest" href="/manifest.json">
 
+    <!-- Google Analytics 4, website only (never inside the Android app), Consent Mode v2: denied until "Accept" -->
+    <script>
+        window.MM_IS_APP = (function(){ try { return ('getDigitalGoodsService' in window) || document.referrer.startsWith('android-app://') || new URLSearchParams(location.search).get('app') === '1' || sessionStorage.getItem('mm-app') === '1'; } catch(e) { return false; } })();
+        try { if (window.MM_IS_APP) sessionStorage.setItem('mm-app', '1'); } catch(e) {}
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        if (!window.MM_IS_APP) {
+            gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+            try { if (localStorage.getItem('mixmaster-consent') === 'granted') gtag('consent', 'update', { analytics_storage: 'granted' }); } catch(e) {}
+            gtag('js', new Date());
+            gtag('config', 'G-HE9YZH9GB8');
+            var gs = document.createElement('script'); gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-HE9YZH9GB8';
+            document.head.appendChild(gs);
+        }
+        function mmTrack(name, params) { if (!window.MM_IS_APP) gtag('event', name, params || {}); }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="data.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -391,7 +408,7 @@
 
         const I18N = {
             bg: {
-                tab_cocktails:'Коктейли', tab_mocktails:'Безалкохолни', get_app:'Свали от Google Play',
+                tab_cocktails:'Коктейли', tab_mocktails:'Безалкохолни', get_app:'Свали от Google Play', consent_text:'Ползваме бисквитки за анонимна статистика на посещенията, за да подобряваме сайта.', consent_accept:'Приемам', consent_necessary:'Само необходимите', consent_privacy:'Поверителност',
                 cotd_title:'Коктейл на Деня', cotd_see:'Виж рецептата',
                 search_ph:'Търсене по име или съставка',
                 fav_selected:'Избрани', fav_all:'Всички',
@@ -435,7 +452,7 @@
                 months:['Януари','Февруари','Март','Април','Май','Юни','Юли','Август','Септември','Октомври','Ноември','Декември'],
             },
             en: {
-                tab_cocktails:'Cocktails', tab_mocktails:'Mocktails', get_app:'Get it on Google Play',
+                tab_cocktails:'Cocktails', tab_mocktails:'Mocktails', get_app:'Get it on Google Play', consent_text:'We use cookies for anonymous visit statistics to improve the site.', consent_accept:'Accept', consent_necessary:'Only necessary', consent_privacy:'Privacy',
                 cotd_title:'Cocktail of the Day', cotd_see:'View recipe',
                 search_ph:'Search by name or ingredient',
                 fav_selected:'Favorites', fav_all:'All',
@@ -479,7 +496,7 @@
                 months:['January','February','March','April','May','June','July','August','September','October','November','December'],
             },
             de: {
-                tab_cocktails:'Cocktails', tab_mocktails:'Alkoholfrei', get_app:'Jetzt bei Google Play',
+                tab_cocktails:'Cocktails', tab_mocktails:'Alkoholfrei', get_app:'Jetzt bei Google Play', consent_text:'Wir nutzen Cookies für anonyme Besuchsstatistiken, um die Seite zu verbessern.', consent_accept:'Akzeptieren', consent_necessary:'Nur notwendige', consent_privacy:'Datenschutz',
                 cotd_title:'Cocktail des Tages', cotd_see:'Rezept ansehen',
                 search_ph:'Suche nach Name oder Zutat',
                 fav_selected:'Favoriten', fav_all:'Alle',
@@ -523,7 +540,7 @@
                 months:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
             },
             es: {
-                tab_cocktails:'Cócteles', tab_mocktails:'Sin alcohol', get_app:'Disponible en Google Play',
+                tab_cocktails:'Cócteles', tab_mocktails:'Sin alcohol', get_app:'Disponible en Google Play', consent_text:'Usamos cookies para estadísticas anónimas de visitas y así mejorar el sitio.', consent_accept:'Aceptar', consent_necessary:'Solo necesarias', consent_privacy:'Privacidad',
                 cotd_title:'Cóctel del día', cotd_see:'Ver receta',
                 search_ph:'Buscar por nombre o ingrediente',
                 fav_selected:'Favoritos', fav_all:'Todos',
@@ -567,7 +584,7 @@
                 months:['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],
             },
             ru: {
-                tab_cocktails:'Коктейли', tab_mocktails:'Безалкогольные', get_app:'Скачать в Google Play',
+                tab_cocktails:'Коктейли', tab_mocktails:'Безалкогольные', get_app:'Скачать в Google Play', consent_text:'Мы используем cookie для анонимной статистики посещений, чтобы улучшать сайт.', consent_accept:'Принять', consent_necessary:'Только необходимые', consent_privacy:'Конфиденциальность',
                 cotd_title:'Коктейль дня', cotd_see:'Смотреть рецепт',
                 search_ph:'Поиск по названию или ингредиенту',
                 fav_selected:'Избранное', fav_all:'Все',
@@ -848,7 +865,7 @@
         </header>
 
         <!-- GET THE APP: top of the page, web only (hidden inside the Android app) -->
-        <a id="play-top" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dtop_button"
+        <a id="play-top" onclick="mmTrack('play_store_click', {link_location: 'top_button'})" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dtop_button"
            target="_blank" rel="noopener"
            class="hidden mb-8 flex items-center justify-center gap-3 border border-gold text-gold-bright hover:bg-ink-soft py-3 px-4 font-roman text-[0.68rem] tracking-[0.25em] uppercase transition active:scale-[0.99]">
             <svg width="13" height="14" viewBox="0 0 13 14" aria-hidden="true"><path d="M1 1 L12 7 L1 13 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
@@ -987,7 +1004,7 @@
         <div id="cocktail-list" class="space-y-12 min-h-[40vh]"></div>
 
         <!-- GET ON GOOGLE PLAY (web only) -->
-        <a id="play-badge" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dbottom_badge"
+        <a id="play-badge" onclick="mmTrack('play_store_click', {link_location: 'bottom_badge'})" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dbottom_badge"
            target="_blank" rel="noopener"
            class="hidden mt-14 mx-auto w-[200px] block active:scale-95 transition">
             <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
@@ -1190,7 +1207,7 @@
                 <div id="paywall-content" class="border border-gold-dim p-5 mb-6"></div>
                 <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи · €3.99</button>
                 <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-3 text-cream-dim hover:text-gold py-2 font-roman text-[0.7rem] tracking-[0.25em] uppercase transition">Възстанови покупка</button>
-                <a id="paywall-play" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dpaywall" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
+                <a id="paywall-play" onclick="mmTrack('play_store_click', {link_location: 'paywall'})" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dpaywall" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="w-full" loading="lazy">
                 </a>
                 <button onclick="closePaywall()" data-i18n="close" class="w-full mt-2 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
@@ -1997,6 +2014,28 @@
                     .catch(err => console.log('SW error:', err));
             });
         }
+    </script>
+    <!-- COOKIE CONSENT (website only) -->
+    <div id="consent-banner" class="hidden fixed left-0 right-0 bottom-0 z-[65] px-4 pb-4 safe-bottom">
+        <div class="max-w-md mx-auto bg-ink border border-gold p-4 shadow-2xl">
+            <p class="font-body italic text-cream text-sm leading-snug mb-3"><span data-i18n="consent_text">Ползваме бисквитки за анонимна статистика на посещенията, за да подобряваме сайта.</span>
+                <a href="/privacy-mixmaster.html" target="_blank" rel="noopener" class="text-gold underline" data-i18n="consent_privacy">Поверителност</a></p>
+            <div class="flex gap-3">
+                <button onclick="setConsent(true)" class="btn-gold flex-1 py-2.5 font-roman text-[0.65rem] tracking-[0.2em] uppercase" data-i18n="consent_accept">Приемам</button>
+                <button onclick="setConsent(false)" class="flex-1 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-2.5 font-roman text-[0.65rem] tracking-[0.2em] uppercase transition" data-i18n="consent_necessary">Само необходимите</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function setConsent(ok) {
+            try { localStorage.setItem('mixmaster-consent', ok ? 'granted' : 'denied'); } catch(e) {}
+            if (ok) gtag('consent', 'update', { analytics_storage: 'granted' });
+            document.getElementById('consent-banner').classList.add('hidden');
+        }
+        (function(){
+            var saved = null; try { saved = localStorage.getItem('mixmaster-consent'); } catch(e) {}
+            if (!window.MM_IS_APP && !saved) document.getElementById('consent-banner').classList.remove('hidden');
+        })();
     </script>
 </body>
 </html>
