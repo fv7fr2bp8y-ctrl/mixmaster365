@@ -639,7 +639,8 @@
                 if (sl && I18N[sl]) LANG = sl;
                 else {
                     const nav = (navigator.language || 'bg').slice(0,2).toLowerCase();
-                    if (I18N[nav]) LANG = nav;
+                    // Unsupported phone languages (fr, it, pl...) fall back to English, not Bulgarian
+                    LANG = I18N[nav] ? nav : 'en';
                 }
                 const su = localStorage.getItem('mixmaster-unit');
                 if (su === 'oz' || su === 'ml') UNIT = su;
@@ -648,7 +649,16 @@
         })();
 
         // --- Premium (freemium gating) ---
-        const FREE_COCKTAILS = 20;          // first N cocktail ids are free
+        // 20 free cocktails across the bases (was ids 1-20, all vodka)
+        const FREE_COCKTAIL_IDS = new Set([
+            1, 2, 6,            // Cosmopolitan, Moscow Mule, Espresso Martini
+            43, 44, 46,         // Negroni, Gin Tonic, Tom Collins
+            90, 91, 92,         // Mojito, Daiquiri, Pina Colada
+            138, 139, 140,      // Margarita, Paloma, Tequila Sunrise
+            165, 166, 167,      // Old Fashioned, Whiskey Sour, Manhattan
+            212, 216, 221,      // Aperol Spritz, Mimosa, Sangria
+            320, 321            // Virgin Mojito, Shirley Temple
+        ]);
         const PREMIUM_SKU    = 'premium_unlock';
         const PRICE_LABEL    = '€3.99';
         let isPremium = false;
@@ -666,7 +676,7 @@
             // Mocktails always free; cocktails beyond the free sample need premium
             // The cocktail of the day is always open, so the first tap never lands on the paywall
             if (currentMode === 'cocktails' && item && item.id === todaysCocktailId()) return false;
-            return currentMode === 'cocktails' && !isPremium && Number(item && item.id) > FREE_COCKTAILS;
+            return currentMode === 'cocktails' && !isPremium && !FREE_COCKTAIL_IDS.has(Number(item && item.id));
         }
         function setPremium(v) {
             isPremium = !!v;
