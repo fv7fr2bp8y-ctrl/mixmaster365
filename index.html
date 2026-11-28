@@ -49,6 +49,7 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="data.js"></script>
+    <script src="qty.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Forum&family=Poiret+One&family=Cinzel:wght@400;500;700&display=swap" rel="stylesheet">
@@ -653,8 +654,18 @@
         let isPremium = false;
         try { isPremium = localStorage.getItem('mixmaster-premium') === '1'; } catch(e) {}
 
+        // Same pick as renderCOTD(), computed from the cocktail list so it does not depend on render order
+        function todaysCocktailId() {
+            const pool = (allCocktails || []).filter(c => c && c.name);
+            if (!pool.length) return null;
+            const today = new Date();
+            const seed  = today.getFullYear() * 1000 + today.getMonth() * 50 + today.getDate();
+            return pool[seed % pool.length].id;
+        }
         function isLocked(item) {
             // Mocktails always free; cocktails beyond the free sample need premium
+            // The cocktail of the day is always open, so the first tap never lands on the paywall
+            if (currentMode === 'cocktails' && item && item.id === todaysCocktailId()) return false;
             return currentMode === 'cocktails' && !isPremium && Number(item && item.id) > FREE_COCKTAILS;
         }
         function setPremium(v) {
@@ -1319,6 +1330,11 @@
         // Localized field accessor — falls back to original Bulgarian
         function loc(item, field) {
             if (!item) return '';
+            const fix = currentMode === 'cocktails' && window.MIXMASTER_TEXT_FIX && window.MIXMASTER_TEXT_FIX[item.id];
+            if (fix) {
+                const fv = fix[LANG === 'bg' ? field : field + '_' + LANG];
+                if (fv) return fv;
+            }
             if (LANG !== 'bg') {
                 const v = item[field + '_' + LANG];
                 if (v != null && String(v).trim()) return v;
@@ -1508,6 +1524,23 @@
             }
         }
 
+        // Cocktails in data.js have no measures; qty.js adds them per ingredient (mocktails already have them)
+        function withQty(d, list) {
+            const q = currentMode === 'cocktails' && window.MIXMASTER_QTY && window.MIXMASTER_QTY[d.id];
+            if (!q || q.length !== list.length) return list;
+            const w = (window.MIXMASTER_QTY_WORDS || {})[LANG] || window.MIXMASTER_QTY_WORDS.en;
+            return list.map((ing, k) => {
+                const v = q[k];
+                if (v === '' || v == null) return ing;
+                if (typeof v === 'number') return v + ' ' + w.ml + ' ' + ing;
+                const [key, n] = String(v).split(':');
+                if (key === 'x') return n + ' ' + ing;
+                if (key === 't' || key === 'r') return ing + ' ' + w[key];
+                if (key === 'p') return w.p + ' ' + ing;
+                return n + ' ' + w[key] + ' ' + ing;
+            });
+        }
+
         function renderCard(d, i) {
             const isFav = favorites.includes(d.name);
             const cardId = `card-${d._idx}`;
@@ -1569,7 +1602,7 @@
                         ${d.ingredients ? `
                         <div class="px-8 pb-5 pt-2">
                             <ul class="space-y-1.5">
-                                ${String(loc(d,'ingredients')).split(',').map(ing => ing.trim()).filter(Boolean).map(ing => `
+                                ${withQty(d, String(loc(d,'ingredients')).split(',').map(ing => ing.trim()).filter(Boolean)).map(ing => `
                                 <li class="flex items-baseline gap-3">
                                     <span class="text-gold text-[0.5rem] shrink-0 mt-1">◆</span>
                                     <span class="font-roman text-cream-dim text-sm tracking-[0.08em]">${escapeHtml(convertUnits(ing))}</span>

@@ -1,8 +1,9 @@
-const CACHE_NAME = 'mixmaster-v15';
+const CACHE_NAME = 'mixmaster-v16';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
   '/data.js',
+  '/qty.js',
   '/manifest.json',
   '/icon-192.png',
   '/icon-512.png',
