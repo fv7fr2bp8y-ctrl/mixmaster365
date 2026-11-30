@@ -412,7 +412,7 @@
                 aria_share:'Сподели', aria_top:'Нагоре', aria_settings:'Език',
                 paywall_title:'ПРЕМИУМ', paywall_subtitle:'Отключи цялото ателие',
                 paywall_b1:'Всички 365 безалкохолни рецепти', paywall_b2:'Пълна работа офлайн', paywall_b3:'Безплатни ъпдейти завинаги',
-                paywall_cta:'Отключи', paywall_restore:'Възстанови покупка',
+                paywall_cta:'Отключи', paywall_restore:'Възстанови покупка', teaser_title:'30 от 365 рецепти са безплатни', teaser_btn:'Отключи всички 365', one_time:'Еднократно плащане · Без абонамент', msg_cancelled:'Покупката е отказана', msg_failed:'Плащането не мина. Опитай пак.', msg_no_purchase:'Няма предишна покупка',
                 locked_title:'Премиум рецепта', unlock_btn:'Отключи всички рецепти',
                 premium_app_only:'Достъпно в Android приложението', premium_unlocked:'Премиум отключен ✓',
                 settings_unlock:'Отключи Премиум', settings_premium_on:'Премиум ✓',
@@ -456,7 +456,7 @@
                 aria_share:'Share', aria_top:'Top', aria_settings:'Language',
                 paywall_title:'PREMIUM', paywall_subtitle:'Unlock the full atelier',
                 paywall_b1:'All 365 mocktail recipes', paywall_b2:'Full offline mode', paywall_b3:'Free updates forever',
-                paywall_cta:'Unlock', paywall_restore:'Restore purchase',
+                paywall_cta:'Unlock', paywall_restore:'Restore purchase', teaser_title:'30 of 365 recipes are free', teaser_btn:'Unlock all 365', one_time:'One-time payment · No subscription', msg_cancelled:'Purchase cancelled', msg_failed:'Payment didn\'t go through. Please try again.', msg_no_purchase:'No previous purchase found',
                 locked_title:'Premium recipe', unlock_btn:'Unlock all recipes',
                 premium_app_only:'Available in the Android app', premium_unlocked:'Premium unlocked ✓',
                 settings_unlock:'Unlock Premium', settings_premium_on:'Premium ✓',
@@ -500,7 +500,7 @@
                 aria_share:'Teilen', aria_top:'Nach oben', aria_settings:'Sprache',
                 paywall_title:'PREMIUM', paywall_subtitle:'Schalte das ganze Atelier frei',
                 paywall_b1:'Alle 365 Mocktail-Rezepte', paywall_b2:'Voller Offline-Modus', paywall_b3:'Kostenlose Updates für immer',
-                paywall_cta:'Freischalten', paywall_restore:'Kauf wiederherstellen',
+                paywall_cta:'Freischalten', paywall_restore:'Kauf wiederherstellen', teaser_title:'30 von 365 Rezepten sind kostenlos', teaser_btn:'Alle 365 freischalten', one_time:'Einmalzahlung · Kein Abo', msg_cancelled:'Kauf abgebrochen', msg_failed:'Zahlung fehlgeschlagen. Bitte erneut versuchen.', msg_no_purchase:'Kein früherer Kauf gefunden',
                 locked_title:'Premium-Rezept', unlock_btn:'Alle Rezepte freischalten',
                 premium_app_only:'In der Android-App verfügbar', premium_unlocked:'Premium freigeschaltet ✓',
                 settings_unlock:'Premium freischalten', settings_premium_on:'Premium ✓',
@@ -544,7 +544,7 @@
                 aria_share:'Compartir', aria_top:'Arriba', aria_settings:'Idioma',
                 paywall_title:'PREMIUM', paywall_subtitle:'Desbloquea todo el taller',
                 paywall_b1:'Las 365 recetas sin alcohol', paywall_b2:'Modo offline completo', paywall_b3:'Actualizaciones gratis para siempre',
-                paywall_cta:'Desbloquear', paywall_restore:'Restaurar compra',
+                paywall_cta:'Desbloquear', paywall_restore:'Restaurar compra', teaser_title:'30 de 365 recetas son gratis', teaser_btn:'Desbloquear las 365', one_time:'Pago único · Sin suscripción', msg_cancelled:'Compra cancelada', msg_failed:'El pago no se completó. Inténtalo de nuevo.', msg_no_purchase:'No se encontró ninguna compra anterior',
                 locked_title:'Receta premium', unlock_btn:'Desbloquear todas las recetas',
                 premium_app_only:'Disponible en la app de Android', premium_unlocked:'Premium desbloqueado ✓',
                 settings_unlock:'Desbloquear Premium', settings_premium_on:'Premium ✓',
@@ -588,7 +588,7 @@
                 aria_share:'Поделиться', aria_top:'Наверх', aria_settings:'Язык',
                 paywall_title:'ПРЕМИУМ', paywall_subtitle:'Откройте всё ателье',
                 paywall_b1:'Все 365 безалкогольных рецептов', paywall_b2:'Полный офлайн-режим', paywall_b3:'Бесплатные обновления навсегда',
-                paywall_cta:'Открыть', paywall_restore:'Восстановить покупку',
+                paywall_cta:'Открыть', paywall_restore:'Восстановить покупку', teaser_title:'30 из 365 рецептов бесплатно', teaser_btn:'Открыть все 365', one_time:'Разовый платёж · Без подписки', msg_cancelled:'Покупка отменена', msg_failed:'Платёж не прошёл. Попробуйте ещё раз.', msg_no_purchase:'Предыдущая покупка не найдена',
                 locked_title:'Премиум-рецепт', unlock_btn:'Открыть все рецепты',
                 premium_app_only:'Доступно в приложении Android', premium_unlocked:'Премиум открыт ✓',
                 settings_unlock:'Открыть Премиум', settings_premium_on:'Премиум ✓',
@@ -605,7 +605,7 @@
                 if (sl && I18N[sl]) LANG = sl;
                 else {
                     const nav = (navigator.language || 'bg').slice(0,2).toLowerCase();
-                    if (I18N[nav]) LANG = nav;
+                    LANG = I18N[nav] ? nav : 'en';
                 }
                 const su = localStorage.getItem('mock365-unit');
                 if (su === 'oz' || su === 'ml') UNIT = su;
@@ -635,7 +635,7 @@
         }
 
         function t(key, vars) {
-            let s = (I18N[LANG] && I18N[LANG][key]) || (I18N.bg[key]) || key;
+            let s = (I18N[LANG] && I18N[LANG][key]) || (I18N.en[key]) || (I18N.bg[key]) || key;
             if (vars) for (const k in vars) s = s.replace('{'+k+'}', vars[k]);
             return s;
         }
@@ -671,6 +671,7 @@
         function updatePremiumPriceUI() {
             const cta = document.getElementById('paywall-cta');
             if (cta) cta.innerHTML = escapeHtml(t('paywall_cta')) + premiumPriceSuffix();
+            refreshDynamic();
             const settingsModal = document.getElementById('settings-modal');
             if (settingsModal && !settingsModal.classList.contains('hidden')) openSettings();
         }
@@ -756,6 +757,7 @@
             if (typeof render === 'function') render(false);
             if (typeof renderCOTD === 'function') renderCOTD();
             if (typeof updateFavBar === 'function') updateFavBar();
+            renderUnlockStrip();
         }
         function setLang(code) {
             if (!I18N[code]) return;
@@ -821,7 +823,7 @@
                 closePaywall();
                 setPremium(true);
             } catch (e) {
-                showToast(t('premium_app_only'));
+                showToast(t(e && e.name === 'AbortError' ? 'msg_cancelled' : 'msg_failed'));
             }
         }
 
@@ -835,9 +837,9 @@
                     closePaywall();
                     setPremium(true);
                 } else {
-                    showToast(t('premium_app_only'));
+                    showToast(t('msg_no_purchase'));
                 }
-            } catch (e) { showToast(t('premium_app_only')); }
+            } catch (e) { showToast(t('msg_failed')); }
         }
 
         // On launch inside the app, silently restore entitlement
@@ -853,6 +855,7 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             applyStaticI18n();
+            renderUnlockStrip();
             if (isTWA()) {
                 loadPremiumPrice();
                 checkPremiumEntitlement();
@@ -884,13 +887,16 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
                 <span id="shopping-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[16px] h-4 px-1 bg-gold text-ink text-[0.6rem] font-roman flex items-center justify-center rounded-full">0</span>
             </button>
-            <div class="flex items-center justify-center mb-3 px-12">
-                <h1 class="font-display text-[clamp(1.8rem,7.4vw,2.6rem)] leading-none text-gold tracking-[0.25em] pl-[0.25em] whitespace-nowrap">MOCKTAILS</h1>
+            <div class="flex items-center justify-center mb-3 px-20">
+                <h1 class="font-display text-[clamp(1.4rem,5.6vw,2.2rem)] leading-none text-gold tracking-[0.25em] pl-[0.25em] whitespace-nowrap">MOCKTAILS</h1>
             </div>
             <div class="deco-divider mx-auto max-w-[280px]">
                 <span class="font-roman text-cream-dim text-[0.65rem] tracking-[0.4em] uppercase whitespace-nowrap">Mocktail Atelier · MMXXIV</span>
             </div>
         </header>
+
+        <!-- UNLOCK STRIP (hidden for premium) -->
+        <div id="unlock-strip"></div>
 
         <!-- MODE TOGGLE hidden (mocktails only) -->
         <div class="hidden mb-8 flex border border-gold-dim overflow-hidden">
@@ -1082,8 +1088,6 @@
         </div>
     </div>
 
-    <!-- Hidden camera input -->
-    <input type="file" id="camera-input" accept="image/*" capture="environment" class="hidden" onchange="handleCameraInput(this)">
 
     <!-- SCAN RESULTS MODAL -->
     <div id="scan-modal" class="fixed inset-0 z-50 hidden">
@@ -1257,6 +1261,7 @@
                 <p class="font-body italic text-cream-dim text-sm text-center mb-6">— <span data-i18n="paywall_subtitle">Отключи цялото ателие</span> —</p>
                 <div id="paywall-content" class="border border-gold-dim p-5 mb-6"></div>
                 <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи · €3.99</button>
+                <p id="paywall-onetime" class="text-center font-roman text-cream-dim text-[0.7rem] tracking-[0.2em] uppercase mt-3" data-i18n="one_time">Еднократно плащане · Без абонамент</p>
                 <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-3 text-cream-dim hover:text-gold py-2 font-roman text-[0.7rem] tracking-[0.25em] uppercase transition">Възстанови покупка</button>
                 <a id="paywall-play" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.twa" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="w-full" loading="lazy">
@@ -1302,7 +1307,6 @@
         const dataBase       = "https://script.google.com/macros/s/AKfycbwo8yV8kY20USsHptW_Mvd8wNXI_jBoOLtq6UI58ys7O9SgxxbAnMAeDrrWaEwriMS2/exec";
         const apiUrl         = dataBase + "?gid=2075268599"; // cocktails
         const mocktailsUrl   = dataBase + "?gid=116292126";  // mocktails
-        const geminiKey      = "AIzaSyB5PIZ1eDVvVUHieEtmMqPBlKYEn7jHPMg";
 
         // === STATE ===
         let allCocktails  = [];
@@ -1615,7 +1619,7 @@
                             <div class="text-center mt-4">
                                 <button onclick="addRecipeToShopping('${escapeHtml(d.name).replace(/'/g, "\\'")}', this)" class="inline-flex items-center gap-2 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold active:scale-95 transition py-2 px-5 font-roman text-[0.7rem] tracking-[0.2em] uppercase">
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-                                    <span data-i18n="add_to_list">Добави в списък</span>
+                                    <span data-i18n="add_to_list">${escapeHtml(t('add_to_list'))}</span>
                                 </button>
                             </div>
                         </div>` : ''}
@@ -1661,13 +1665,32 @@
             const page   = data.slice(0, currentPage * PAGE_SIZE);
             const hasMore = data.length > page.length;
 
-            container.innerHTML = page.map((d, i) => renderCard(d, i)).join('') +
+            container.innerHTML = page.map((d, i) => renderCard(d, i) + (i === 4 ? renderTeaser() : '')).join('') +
                 (hasMore ? `
                 <div class="text-center py-8">
                     <button onclick="loadMore()" class="border border-gold-dim text-cream-dim hover:text-gold hover:border-gold font-roman text-xs tracking-[0.3em] uppercase py-3 px-8 transition">
                         ${t('load_more')} · ${toRoman(data.length - page.length)}
                     </button>
                 </div>` : '');
+        }
+
+        function renderTeaser() {
+            if (isPremium) return '';
+            return `
+                <div class="border border-gold p-7 mb-10 text-center bg-ink-soft">
+                    <div class="text-gold text-2xl mb-3">✦</div>
+                    <div class="font-roman text-cream text-sm tracking-[0.15em] mb-2">${escapeHtml(t('teaser_title'))}</div>
+                    <div class="font-body italic text-cream-dim text-sm mb-5">${escapeHtml(t('one_time'))}</div>
+                    <button onclick="openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">${escapeHtml(t('teaser_btn'))}${premiumPriceSuffix()}</button>
+                </div>`;
+        }
+        function renderUnlockStrip() {
+            const el = document.getElementById('unlock-strip');
+            if (!el) return;
+            el.innerHTML = isPremium ? '' : `
+                <button onclick="openPaywall()" class="w-full mb-8 border border-gold-dim text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.2em] uppercase transition">
+                    ✦ ${escapeHtml(t('teaser_btn'))}${premiumPriceSuffix()} ✦
+                </button>`;
         }
 
         function loadMore() {
@@ -1725,119 +1748,6 @@
             showFavoritesOnly = !showFavoritesOnly;
             window.scrollTo({ top: 0, behavior: 'smooth' });
             render();
-        }
-
-        // === BOTTLE SCANNER ===
-        function openScanner() {
-            closeAISheet();
-            if (!isPremium) { openPaywall(); return; }
-            document.getElementById('camera-input').click();
-        }
-
-        function handleCameraInput(input) {
-            if (!input.files || !input.files[0]) return;
-            const file = input.files[0];
-            input.value = '';
-
-            // Show modal with loading state
-            document.getElementById('scan-status').classList.remove('hidden');
-            document.getElementById('scan-spirits').classList.add('hidden');
-            document.getElementById('scan-results').classList.add('hidden');
-            document.getElementById('scan-none').classList.add('hidden');
-            document.getElementById('scan-preview-wrap').classList.remove('hidden');
-            document.getElementById('scan-modal').classList.remove('hidden');
-
-            // Preview image
-            const reader = new FileReader();
-            reader.onload = async (e) => {
-                const dataUrl = e.target.result;
-                document.getElementById('scan-preview').src = dataUrl;
-
-                const base64 = dataUrl.split(',')[1];
-                const mime   = file.type || 'image/jpeg';
-                await analyzeBottles(base64, mime);
-            };
-            reader.readAsDataURL(file);
-        }
-
-        async function analyzeBottles(base64, mime) {
-            try {
-                const resp = await fetch(
-                    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${geminiKey}`,
-                    {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({
-                            contents: [{
-                                parts: [
-                                    { inline_data: { mime_type: mime, data: base64 } },
-                                    { text: 'Погледни снимката. Изброй само алкохолните напитки / спиртове, които виждаш на бутилките (напр. водка, джин, ром, текила, уиски, бърбън, мескал, коняк, ликьор и т.н.). Върни САМО JSON масив с имената на български, без обяснения. Пример: ["водка","джин"]. Ако не виждаш алкохол, върни [].' }
-                                ]
-                            }]
-                        })
-                    }
-                );
-
-                const json = await resp.json();
-                const text = json.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
-
-                // Extract JSON array from response
-                const match = text.match(/\[[\s\S]*?\]/);
-                const spirits = match ? JSON.parse(match[0]) : [];
-
-                showScanResults(spirits);
-            } catch (e) {
-                showScanResults([]);
-            }
-        }
-
-        function showScanResults(spirits) {
-            document.getElementById('scan-status').classList.add('hidden');
-
-            if (!spirits.length) {
-                document.getElementById('scan-none').classList.remove('hidden');
-                return;
-            }
-
-            // Show detected spirits as tags
-            const spiritsEl = document.getElementById('scan-spirits');
-            document.getElementById('scan-spirits-list').innerHTML = spirits.map(s =>
-                `<span class="border border-gold-dim text-gold font-roman text-xs tracking-[0.2em] uppercase px-3 py-1">${escapeHtml(s)}</span>`
-            ).join('');
-            spiritsEl.classList.remove('hidden');
-
-            // Match cocktails
-            const spiritsLower = spirits.map(s => s.toLowerCase());
-            const matched = allCocktails.filter(c => {
-                if (!c || !c.name) return false;
-                const base = (c.base || '').toLowerCase();
-                return spiritsLower.some(s => base.includes(s) || s.includes(base.split(' ')[0]));
-            });
-
-            // Shuffle and take up to 5
-            const picks = matched.sort(() => Math.random() - 0.5).slice(0, 5);
-
-            if (!picks.length) {
-                document.getElementById('scan-none').classList.remove('hidden');
-                return;
-            }
-
-            const resultsEl = document.getElementById('scan-results');
-            resultsEl.innerHTML = `
-                <div class="deco-divider mb-4">
-                    <span class="font-roman text-gold text-[0.6rem] tracking-[0.4em] uppercase whitespace-nowrap">${t('scan_suggestions')} · ${toRoman(picks.length)}</span>
-                </div>
-                ${picks.map(c => `
-                <button onclick="closeScan(); highlightCocktail(allCocktails.find(x=>x&&x.name==='${escapeHtml(c.name).replace(/'/g,"\\'")}'))"
-                        class="w-full border border-gold-dim hover:border-gold hover:bg-ink-soft active:scale-[0.99] transition p-4 flex items-center gap-4 text-left group">
-                    <span class="text-2xl w-8 text-center text-gold">◆</span>
-                    <div class="flex-1 min-w-0">
-                        <div class="font-roman text-cream tracking-[0.1em] uppercase text-sm group-hover:text-gold-bright transition truncate">${escapeHtml(loc(c,'name'))}</div>
-                        <div class="font-body italic text-xs text-cream-dim">${escapeHtml(loc(c,'base') || '')}</div>
-                    </div>
-                    <span class="text-gold-dim group-hover:text-gold transition shrink-0">›</span>
-                </button>`).join('')}`;
-            resultsEl.classList.remove('hidden');
         }
 
         function closeScan() {
