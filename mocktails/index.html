@@ -280,7 +280,7 @@
                 filter_all:'Всички', filter_vodka:'Водка', filter_gin:'Джин', filter_rum:'Ром',
                 filter_tequila:'Текила', filter_whisky:'Уиски',
                 filter_juice:'Плодов сок', filter_citrus:'Цитрусов сок', filter_soda:'Газирана вода',
-                filter_tea:'Чай', filter_coconut:'Кокосова вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонада',
+                filter_tea:'Чай', filter_coconut:'Кокосова вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонада', filter_tonic:'Тоник', filter_ginger:'Джинджифилова бира', filter_vinegar:'Ябълков оцет', kcal:'ккал',
                 settings_title:'ЕЗИК', settings_subtitle:'Език и мерни единици', settings_units:'Мерни единици',
                 share_text:'365 безалкохолни напитки', toast_link_copied:'Линкът е копиран ✓',
                 aria_share:'Сподели', aria_top:'Нагоре', aria_settings:'Език',
@@ -324,7 +324,7 @@
                 filter_all:'All', filter_vodka:'Vodka', filter_gin:'Gin', filter_rum:'Rum',
                 filter_tequila:'Tequila', filter_whisky:'Whisky',
                 filter_juice:'Fruit juice', filter_citrus:'Citrus juice', filter_soda:'Soda water',
-                filter_tea:'Tea', filter_coconut:'Coconut water', filter_kombucha:'Kombucha', filter_lemonade:'Lemonade',
+                filter_tea:'Tea', filter_coconut:'Coconut water', filter_kombucha:'Kombucha', filter_lemonade:'Lemonade', filter_tonic:'Tonic', filter_ginger:'Ginger beer', filter_vinegar:'Apple cider vinegar', kcal:'kcal',
                 settings_title:'LANGUAGE', settings_subtitle:'Language & units', settings_units:'Measurement units',
                 share_text:'365 alcohol-free mocktails', toast_link_copied:'Link copied ✓',
                 aria_share:'Share', aria_top:'Top', aria_settings:'Language',
@@ -368,7 +368,7 @@
                 filter_all:'Alle', filter_vodka:'Wodka', filter_gin:'Gin', filter_rum:'Rum',
                 filter_tequila:'Tequila', filter_whisky:'Whisky',
                 filter_juice:'Fruchtsaft', filter_citrus:'Zitrussaft', filter_soda:'Sodawasser',
-                filter_tea:'Tee', filter_coconut:'Kokoswasser', filter_kombucha:'Kombucha', filter_lemonade:'Limonade',
+                filter_tea:'Tee', filter_coconut:'Kokoswasser', filter_kombucha:'Kombucha', filter_lemonade:'Limonade', filter_tonic:'Tonic', filter_ginger:'Ginger Beer', filter_vinegar:'Apfelessig', kcal:'kcal',
                 settings_title:'SPRACHE', settings_subtitle:'Sprache & Einheiten', settings_units:'Maßeinheiten',
                 share_text:'365 alkoholfreie Mocktails', toast_link_copied:'Link kopiert ✓',
                 aria_share:'Teilen', aria_top:'Nach oben', aria_settings:'Sprache',
@@ -412,7 +412,7 @@
                 filter_all:'Todos', filter_vodka:'Vodka', filter_gin:'Ginebra', filter_rum:'Ron',
                 filter_tequila:'Tequila', filter_whisky:'Whisky',
                 filter_juice:'Zumo de fruta', filter_citrus:'Zumo cítrico', filter_soda:'Agua con gas',
-                filter_tea:'Té', filter_coconut:'Agua de coco', filter_kombucha:'Kombucha', filter_lemonade:'Limonada',
+                filter_tea:'Té', filter_coconut:'Agua de coco', filter_kombucha:'Kombucha', filter_lemonade:'Limonada', filter_tonic:'Tónica', filter_ginger:'Ginger beer', filter_vinegar:'Vinagre de manzana', kcal:'kcal',
                 settings_title:'IDIOMA', settings_subtitle:'Idioma y unidades', settings_units:'Unidades de medida',
                 share_text:'365 bebidas sin alcohol', toast_link_copied:'Enlace copiado ✓',
                 aria_share:'Compartir', aria_top:'Arriba', aria_settings:'Idioma',
@@ -456,7 +456,7 @@
                 filter_all:'Все', filter_vodka:'Водка', filter_gin:'Джин', filter_rum:'Ром',
                 filter_tequila:'Текила', filter_whisky:'Виски',
                 filter_juice:'Фруктовый сок', filter_citrus:'Цитрусовый сок', filter_soda:'Газированная вода',
-                filter_tea:'Чай', filter_coconut:'Кокосовая вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонад',
+                filter_tea:'Чай', filter_coconut:'Кокосовая вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонад', filter_tonic:'Тоник', filter_ginger:'Имбирное пиво', filter_vinegar:'Яблочный уксус', kcal:'ккал',
                 settings_title:'ЯЗЫК', settings_subtitle:'Язык и единицы', settings_units:'Единицы измерения',
                 share_text:'365 безалкогольных напитков', toast_link_copied:'Ссылка скопирована ✓',
                 aria_share:'Поделиться', aria_top:'Наверх', aria_settings:'Язык',
@@ -1149,6 +1149,9 @@
             { key: 'filter_coconut',  match: ['кокосова вода'] },
             { key: 'filter_kombucha', match: ['комбуча'] },
             { key: 'filter_lemonade', match: ['лимонада'] },
+            { key: 'filter_tonic',    match: ['тоник'] },
+            { key: 'filter_ginger',   match: ['джинджифилова'] },
+            { key: 'filter_vinegar',  match: ['оцет'] },
         ];
         let currentFilter = 'filter_all';
         let searchQuery = '';
@@ -1404,7 +1407,7 @@
                         <div class="px-2 pt-4">
                             <div class="flex items-center justify-between gap-3">
                                 ${d.base ? `<span class="chip">${escapeHtml(loc(d,'base'))}</span>` : '<span></span>'}
-                                <span class="text-[13px] font-medium text-cream-dim">№ ${number}</span>
+                                <span class="text-[13px] font-medium text-cream-dim whitespace-nowrap">${d.kcal ? `≈ ${d.kcal} ${escapeHtml(t('kcal'))} · ` : ''}№ ${number}</span>
                             </div>
                             <h2 class="font-display text-[1.7rem] leading-tight text-cream mt-2.5">${escapeHtml(loc(d,'name'))}</h2>
                         </div>
