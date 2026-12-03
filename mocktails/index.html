@@ -2,14 +2,15 @@
 <html lang="bg">
 <head>
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#FFF7EC">
     <meta name="apple-mobile-web-app-title" content="MixMaster">
 
     <link rel="apple-touch-icon" href="/mocktails/icon-192.png">
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>365 Mocktails · Atelier</title>
+    <title>365 Mocktails</title>
 
     <link rel="icon" href="/mocktails/icon-192.png" />
     <link rel="manifest" href="/mocktails/manifest.json">
@@ -18,31 +19,34 @@
     <script src="data.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Forum&family=Poiret+One&family=Cinzel:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        ink: '#0a0908',
-                        'ink-soft': '#161311',
+                        // Light theme: names kept from the old palette so every class still resolves
+                        ink: '#FFF7EC',          // page background (cream)
+                        'ink-soft': '#FFFFFF',   // cards
                         gold: {
-                            DEFAULT: '#c9a961',
-                            bright: '#e8c987',
-                            dim: '#7a6535',
-                            faint: 'rgba(201, 169, 97, 0.15)'
+                            DEFAULT: '#2E7D5B',  // dark mint accent
+                            bright: '#F28C28',   // citrus highlight
+                            dim: '#DDD0BC',      // lines and quiet borders
+                            faint: 'rgba(46, 125, 91, 0.12)'
                         },
                         cream: {
-                            DEFAULT: '#f0e4cf',
-                            dim: '#b9a98a',
-                            faint: 'rgba(240, 228, 207, 0.5)'
+                            DEFAULT: '#1C1B1A',  // main text
+                            dim: '#6B635A',      // secondary text
+                            faint: 'rgba(28, 27, 26, 0.5)'
                         },
+                        mint: { DEFAULT: '#D2ECDF', dark: '#2E7D5B' },
+                        citrus: '#F28C28',
                     },
                     fontFamily: {
-                        display: ['"Poiret One"', 'serif'],
-                        roman: ['Forum', 'serif'],
-                        body: ['"Cormorant Garamond"', 'serif'],
+                        display: ['Gelasio', 'Georgia', 'serif'],
+                        roman: ['Inter', 'system-ui', 'sans-serif'],
+                        body: ['Inter', 'system-ui', 'sans-serif'],
                     }
                 }
             }
@@ -51,307 +55,177 @@
 
     <style>
         :root {
-            --gold: #c9a961;
-            --gold-bright: #e8c987;
-            --gold-dim: #7a6535;
-            --cream: #f0e4cf;
-            --cream-dim: #b9a98a;
-            --ink: #0a0908;
-            --ink-soft: #161311;
+            --gold: #2E7D5B;
+            --gold-bright: #F28C28;
+            --gold-dim: #DDD0BC;
+            --cream: #1C1B1A;
+            --cream-dim: #6B635A;
+            --ink: #FFF7EC;
+            --ink-soft: #FFFFFF;
+            --mint: #D2ECDF;
+            --mint-dark: #2E7D5B;
+            --citrus: #F28C28;
+            --line: #EADFCF;
         }
 
         body {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Inter', system-ui, sans-serif;
             background-color: var(--ink);
             color: var(--cream);
             margin: 0;
-            /* Subtle radial vignette for depth */
-            background-image:
-                radial-gradient(ellipse at top, rgba(201, 169, 97, 0.05) 0%, transparent 50%),
-                radial-gradient(ellipse at bottom, rgba(74, 14, 14, 0.08) 0%, transparent 60%);
-            background-attachment: fixed;
+            -webkit-font-smoothing: antialiased;
         }
 
-        /* Subtle paper-grain noise overlay, super faint */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            opacity: 0.025;
-            mix-blend-mode: overlay;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        }
-
-        input { font-size: 16px; font-family: 'Cormorant Garamond', serif; }
-        ::placeholder { color: var(--cream-dim); opacity: 0.6; font-style: italic; }
+        input { font-size: 16px; font-family: 'Inter', system-ui, sans-serif; }
+        ::placeholder { color: var(--cream-dim); opacity: 0.85; }
 
         .hidden { display: none !important; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
 
-        /* === Deco ornaments === */
-        .deco-divider {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            color: var(--gold);
-        }
-        .deco-divider::before, .deco-divider::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--gold) 50%, transparent);
-        }
+        /* Calm letter spacing for Inter (old wide caps belonged to the bar look) */
+        [class*="tracking-["] { letter-spacing: 0.03em !important; }
+        .font-display { font-weight: 700; letter-spacing: 0 !important; }
 
-        /* Card frame with deco corners */
+        /* Hairline divider (used in sheets) */
+        .deco-divider { display: flex; align-items: center; gap: 0.75rem; color: var(--cream-dim); }
+        .deco-divider::before, .deco-divider::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+        /* Cards */
         .deco-card {
             position: relative;
-            background: var(--ink-soft);
-            border: 1px solid var(--gold-dim);
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(28, 27, 26, 0.05);
         }
-        .deco-card::before, .deco-card::after,
-        .deco-card > .corners::before, .deco-card > .corners::after {
-            content: '';
-            position: absolute;
-            width: 16px;
-            height: 16px;
-            border: 1.5px solid var(--gold);
-            pointer-events: none;
-            z-index: 2;
-        }
-        .deco-card::before { top: 6px; left: 6px; border-right: none; border-bottom: none; }
-        .deco-card::after { top: 6px; right: 6px; border-left: none; border-bottom: none; }
-        .deco-card > .corners::before { bottom: 6px; left: 6px; border-right: none; border-top: none; }
-        .deco-card > .corners::after { bottom: 6px; right: 6px; border-left: none; border-top: none; }
+        .deco-card > .corners { display: none; }
 
-        /* Image gold frame */
-        .image-frame {
-            position: relative;
-            border: 1px solid var(--gold);
-            outline: 1px solid var(--gold-dim);
-            outline-offset: 4px;
+        /* Photo sits in a white frame with soft corners */
+        .image-frame { position: relative; border-radius: 16px; overflow: hidden; }
+
+        .chip {
+            display: inline-block;
+            background: var(--mint);
+            color: var(--mint-dark);
+            font-weight: 600;
+            font-size: 13px;
+            line-height: 1;
+            padding: 6px 11px;
+            border-radius: 999px;
         }
 
-        /* Active filter underline */
-        .filter-active {
-            color: var(--gold-bright) !important;
+        /* Filter pills */
+        .filter-pill {
+            border: 1px solid var(--line);
+            background: #fff;
+            color: var(--cream);
+            border-radius: 999px;
+            padding: 8px 14px;
+            font-weight: 500;
+            font-size: 14px;
+            white-space: nowrap;
+            transition: background .2s, color .2s, border-color .2s;
         }
-        .filter-active .filter-underline {
-            transform: scaleX(1) !important;
-            opacity: 1 !important;
-        }
-        .filter-underline {
-            transform: scaleX(0);
-            opacity: 0;
-            transition: all 0.3s ease;
-        }
+        .filter-pill .n { color: var(--cream-dim); margin-left: 4px; }
+        .filter-pill.filter-active { background: var(--mint-dark); border-color: var(--mint-dark); color: #fff; }
+        .filter-pill.filter-active .n { color: var(--mint); }
 
-        /* Roman numeral medallion */
-        .numeral-medallion {
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--gold);
-            font-family: 'Forum', serif;
+        /* Round icon buttons in the header */
+        .round-btn {
+            width: 36px; height: 36px;
+            border-radius: 999px;
+            background: #fff;
+            border: 1px solid var(--line);
+            color: var(--cream);
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+            transition: transform .15s;
         }
+        .round-btn:active { transform: scale(0.92); }
 
-        /* Sunburst rays behind cocktail icon */
-        .sunburst {
-            position: absolute;
-            inset: 0;
-            opacity: 0.25;
-            background:
-                conic-gradient(from 0deg,
-                    transparent 0deg, var(--gold) 1deg, transparent 2deg,
-                    transparent 14deg, var(--gold) 15deg, transparent 16deg,
-                    transparent 28deg, var(--gold) 29deg, transparent 30deg,
-                    transparent 44deg, var(--gold) 45deg, transparent 46deg,
-                    transparent 58deg, var(--gold) 59deg, transparent 60deg,
-                    transparent 74deg, var(--gold) 75deg, transparent 76deg,
-                    transparent 88deg, var(--gold) 89deg, transparent 90deg,
-                    transparent 104deg, var(--gold) 105deg, transparent 106deg,
-                    transparent 118deg, var(--gold) 119deg, transparent 120deg,
-                    transparent 134deg, var(--gold) 135deg, transparent 136deg,
-                    transparent 148deg, var(--gold) 149deg, transparent 150deg,
-                    transparent 164deg, var(--gold) 165deg, transparent 166deg,
-                    transparent 178deg, var(--gold) 179deg, transparent 180deg,
-                    transparent 194deg, var(--gold) 195deg, transparent 196deg,
-                    transparent 208deg, var(--gold) 209deg, transparent 210deg,
-                    transparent 224deg, var(--gold) 225deg, transparent 226deg,
-                    transparent 238deg, var(--gold) 239deg, transparent 240deg,
-                    transparent 254deg, var(--gold) 255deg, transparent 256deg,
-                    transparent 268deg, var(--gold) 269deg, transparent 270deg,
-                    transparent 284deg, var(--gold) 285deg, transparent 286deg,
-                    transparent 298deg, var(--gold) 299deg, transparent 300deg,
-                    transparent 314deg, var(--gold) 315deg, transparent 316deg,
-                    transparent 328deg, var(--gold) 329deg, transparent 330deg,
-                    transparent 344deg, var(--gold) 345deg, transparent 346deg);
-            -webkit-mask: radial-gradient(circle, transparent 30%, black 35%, black 90%, transparent 100%);
-                    mask: radial-gradient(circle, transparent 30%, black 35%, black 90%, transparent 100%);
-            border-radius: 50%;
-        }
-
-        /* Gold button */
+        /* Main action button (citrus) */
         .btn-gold {
-            background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-dim) 100%);
-            color: var(--ink);
-            font-family: 'Forum', serif;
-            letter-spacing: 0.25em;
-            border: 1px solid var(--gold);
-            box-shadow:
-                inset 0 1px 0 rgba(255, 255, 255, 0.3),
-                inset 0 -1px 0 rgba(0, 0, 0, 0.2),
-                0 4px 20px rgba(201, 169, 97, 0.2);
+            background: var(--citrus);
+            color: #fff;
+            font-family: 'Inter', system-ui, sans-serif;
+            font-weight: 600;
+            border: none;
+            border-radius: 999px;
+            box-shadow: 0 8px 22px rgba(242, 140, 40, 0.28);
         }
         .btn-gold:active { transform: translateY(1px); }
+
+        /* Ingredient rows */
+        .ing-row { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--cream); }
+        .ing-amt { color: var(--mint-dark); font-weight: 600; min-width: 64px; white-space: nowrap; }
+
+        /* Bottom sheets */
+        .sheet-panel > div { border-radius: 24px 24px 0 0; border-top: none !important; }
+        .sheet-panel button.border, #ai-actions button, #settings-content button,
+        #shopping-items > div, #paywall-content, #stats-content > div > div, #stats-content > div { border-radius: 14px; }
+        .sheet-panel .sheet-handle { width: 40px; height: 4px; border-radius: 999px; background: var(--line); margin: 0 auto 1.25rem; }
+        #toast { border-radius: 999px; background: var(--cream); color: #fff; border: none; }
+        #back-to-top { border-radius: 999px; background: #fff; border-color: var(--line); }
 
         /* Animations */
         @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
         .cocktail-card { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 
-        @keyframes goldPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(232, 201, 135, 0.6), inset 0 0 0 1px var(--gold); }
-            50% { box-shadow: 0 0 0 18px rgba(232, 201, 135, 0), inset 0 0 0 2px var(--gold-bright); }
+        @keyframes mintPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(46, 125, 91, 0.45); }
+            50% { box-shadow: 0 0 0 14px rgba(46, 125, 91, 0); }
         }
-        .highlight { animation: goldPulse 1.6s ease-out 2; }
+        .highlight { animation: mintPulse 1.6s ease-out 2; }
 
         @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         .sheet-overlay { animation: fadeIn 0.25s ease-out; }
         .sheet-panel { animation: slideUp 0.4s cubic-bezier(0.32, 0.72, 0, 1); }
 
-        @keyframes diamondPop {
-            0%, 100% { transform: scale(1) rotate(0); }
-            45% { transform: scale(1.4) rotate(45deg); }
-        }
-        .star-pop { animation: diamondPop 0.45s ease-out; }
+        @keyframes heartPop { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.3); } }
+        .star-pop { animation: heartPop 0.45s ease-out; }
 
         @keyframes spin { to { transform: rotate(360deg); } }
-        .deco-spin { animation: spin 2s linear infinite; }
+        .deco-spin { animation: spin 1s linear infinite; }
 
-        /* Recipe content (rendered HTML from sheets) */
-        .recipe-content { font-family: 'Cormorant Garamond', serif; font-style: italic; line-height: 1.7; }
-        .recipe-content a { color: var(--gold-bright); text-decoration: underline; text-decoration-color: var(--gold-dim); }
-        .recipe-content strong, .recipe-content b { color: var(--cream); font-weight: 600; font-style: normal; }
-        .recipe-content p { margin: 0.4em 0; }
+        /* Recipe text */
+        .recipe-content { line-height: 1.65; }
+        .recipe-content a { color: var(--mint-dark); text-decoration: underline; }
+        .recipe-content strong, .recipe-content b { color: var(--cream); font-weight: 600; }
+        .recipe-content p { margin: 0.35em 0; }
         .recipe-content ul, .recipe-content ol { padding-left: 1.2em; margin: 0.4em 0; }
 
-        /* Safe area for iPhone notch / home bar */
+        /* Safe area for notch / home bar */
         .safe-bottom { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
-
-        /* Page edge frame (subtle gold rule on each side) */
-        .page-frame {
-            position: relative;
-        }
-        .page-frame::before {
-            content: '';
-            position: absolute;
-            top: 1.5rem;
-            bottom: 1.5rem;
-            left: 0.25rem;
-            right: 0.25rem;
-            border-left: 1px solid var(--gold-dim);
-            border-right: 1px solid var(--gold-dim);
-            opacity: 0.4;
-            pointer-events: none;
-        }
+        .page-frame { position: relative; }
     </style>
 </head>
 <body class="text-cream">
 
-    <!-- INTRO BAR LOADER -->
+    <!-- INTRO LOADER -->
     <div id="bar-loader">
         <div class="loader-content">
-            <svg class="shaker-svg" viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
-                <path class="shaker-outline" d="M35,25 L65,25 L62,38 L68,43 L68,55 L74,65 L64,130 L36,130 L26,65 L32,55 L32,43 L38,38 Z" fill="none" stroke="#e2be5a" stroke-width="1.2" stroke-linecap="round" />
-                <circle class="gold-drop" cx="50" cy="20" r="2.5" fill="#e2be5a" />
-            </svg>
-            <h1 class="loader-title">Mocktails</h1>
-            <p class="loader-subtitle" data-i18n="intro_subtitle">Ателие за вкусове</p>
-            <div class="loader-status" data-i18n="intro_status">Подготвяне на бара...</div>
+            <img src="icon-header.png" alt="" class="loader-icon">
+            <h1 class="loader-title">365 Mocktails</h1>
+            <p class="loader-subtitle" data-i18n="app_sub">Безалкохолни напитки</p>
         </div>
     </div>
 
     <style>
         #bar-loader {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background-color: #0c0b09;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            position: fixed; inset: 0;
+            background-color: #FFF7EC;
+            display: flex; justify-content: center; align-items: center;
             z-index: 99999;
-            transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.8s;
+            transition: opacity 0.6s ease, visibility 0.6s;
         }
-        .loader-content {
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .shaker-svg {
-            width: 90px;
-            height: 130px;
-            margin-bottom: 20px;
-        }
-        .shaker-outline {
-            stroke-dasharray: 450;
-            stroke-dashoffset: 450;
-            animation: drawLine 2.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-        }
-        .gold-drop {
-            animation: dropFall 2.2s cubic-bezier(0.55, 0.055, 0.675, 0.19) infinite;
-        }
-        .loader-title {
-            color: #e2be5a;
-            font-size: 26px;
-            font-weight: 400;
-            letter-spacing: 10px;
-            margin: 15px 0 8px 0;
-            text-transform: uppercase;
-            font-family: 'Cinzel', serif;
-            opacity: 0;
-            animation: fadeInElement 1.8s ease 1s forwards;
-        }
-        .loader-subtitle {
-            color: #9c8a70;
-            font-size: 10px;
-            letter-spacing: 6px;
-            margin: 0 0 25px 0;
-            text-transform: uppercase;
-            font-family: 'Cinzel', serif;
-            opacity: 0;
-            animation: fadeInElement 1.8s ease 1.6s forwards;
-        }
-        .loader-status {
-            color: #70614c;
-            font-size: 12px;
-            font-style: italic;
-            letter-spacing: 3px;
-            font-family: 'Cinzel', serif;
-            opacity: 0;
-            animation: fadeInElement 1.5s ease 2.2s forwards;
-        }
-        @keyframes drawLine {
-            to { stroke-dashoffset: 0; }
-        }
-        @keyframes dropFall {
-            0%         { cy: 15; opacity: 0; }
-            15%        { opacity: 1; }
-            70%        { cy: 115; opacity: 1; }
-            80%, 100%  { cy: 115; opacity: 0; }
-        }
-        @keyframes fadeInElement {
-            to { opacity: 1; }
-        }
-        #bar-loader.loaded {
-            opacity: 0;
-            visibility: hidden;
-            pointer-events: none;
-        }
+        .loader-content { text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .loader-icon { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 10px 30px rgba(28,27,26,.10); animation: fadeInElement .8s ease forwards; opacity: 0; }
+        .loader-title { color: #1C1B1A; font-family: 'Gelasio', Georgia, serif; font-weight: 700; font-size: 28px; margin: 22px 0 6px; opacity: 0; animation: fadeInElement .8s ease .3s forwards; }
+        .loader-subtitle { color: #6B635A; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; margin: 0; opacity: 0; animation: fadeInElement .8s ease .5s forwards; }
+        @keyframes fadeInElement { to { opacity: 1; } }
+        #bar-loader.loaded { opacity: 0; visibility: hidden; pointer-events: none; }
     </style>
 
     <script>
@@ -359,8 +233,8 @@
         setTimeout(function() {
             const loader = document.getElementById('bar-loader');
             loader.classList.add('loaded');
-            setTimeout(() => loader.remove(), 900);
-        }, 3500);
+            setTimeout(() => loader.remove(), 700);
+        }, 1600);
     </script>
 
     <!-- ============ I18N + UNITS CORE ============ -->
@@ -376,30 +250,30 @@
         const I18N = {
             bg: {
                 tab_cocktails:'Коктейли', tab_mocktails:'Безалкохолни',
-                cotd_title:'Безалкохолен на деня', cotd_see:'Виж рецептата',
+                cotd_title:'Напитка на деня', cotd_see:'Виж рецептата',
                 search_ph:'Търсене по име или съставка',
                 fav_selected:'Избрани', fav_all:'Всички',
                 age_question:'Навършили ли сте 18 години?', age_yes:'Да, навършил/а съм',
                 age_no:'Не — покажи безалкохолни',
                 age_disclaimer:'Този сайт съдържа алкохолно съдържание. Достъпът е разрешен само за пълнолетни.',
-                loader_text:'Подготвяне на бара', intro_subtitle:'Ателие за вкусове', intro_status:'Подготвяне на бара...',
+                loader_text:'Зареждане', app_sub:'Безалкохолни напитки', one_time_short:'еднократно',
                 scan_title:'АНАЛИЗ', scan_subtitle:'Разпознати бутилки', scan_loading:'Анализирам снимката...',
                 scan_detected:'Разпознати спиртове', scan_none:'Не разпознах алкохол на снимката. Опитай с по-ясна снимка.',
                 scan_suggestions:'Предложения', close:'Затвори',
-                ai_button:'Препоръка на бармана', ai_title:'ПРЕПОРЪКА', ai_subtitle:'Какво да приготвим?',
-                ai_scan_title:'Снимай бутилките', ai_scan_desc:'AI предлага коктейл от наличното', family_title:'Колекция 365', family_subtitle:'По една рецепта за всеки ден — от същото ателие', family_brunch:'бранч всеки ден', family_healthygut:'без глутен · без млечни', family_glutenfree:'без глутен', family_dairyfree:'без млечни', family_meatfree:'без месо', family_plantbased:'изцяло растителни',
-                ai_random_title:'Изненада', ai_random_desc:'Случаен коктейл от селекцията',
+                ai_button:'Изненадай ме', ai_title:'ПРЕПОРЪКА', ai_subtitle:'Какво да приготвим?',
+                ai_scan_title:'Снимай бутилките', ai_scan_desc:'AI предлага коктейл от наличното', family_title:'Колекция 365', family_subtitle:'По една рецепта за всеки ден, от същия екип', family_brunch:'бранч всеки ден', family_healthygut:'без глутен · без млечни', family_glutenfree:'без глутен', family_dairyfree:'без млечни', family_meatfree:'без месо', family_plantbased:'изцяло растителни',
+                ai_random_title:'Изненада', ai_random_desc:'Случайна напитка от селекцията',
                 ai_fav_show_all:'Покажи всички', ai_fav_title:'Избрани',
                 ai_fav_desc_off:'Изключи филтъра', ai_fav_desc_on:'Покажи запазените',
-                ai_stats_title:'Анализ на ателието', ai_stats_desc:'Статистика за колекцията',
-                stats_title:'АТЕЛИЕ', stats_subtitle:'Анализ на колекцията', stats_cocktails:'Коктейла',
+                ai_stats_title:'Колекцията в числа', ai_stats_desc:'Статистика за колекцията',
+                stats_title:'КОЛЕКЦИЯ', stats_subtitle:'Колекцията в числа', stats_cocktails:'Напитки',
                 stats_favorites:'Избрани', stats_distribution:'Разпределение', stats_rec_badge:'Препоръка',
                 stats_time_morning:'нещо освежаващо за бранч', stats_time_afternoon:'нещо леко и плодово',
-                stats_time_evening:'класика за вечер', stats_time_late:'нещо силно за късен час',
+                stats_time_evening:'класика за вечер', stats_time_late:'нещо спокойно за късен час',
                 stats_rec_line1:'Сега, около {hour}:00 ч., е подходящо за {rec}.',
                 stats_rec_line2:'Най-разнообразната ви категория е {base} с {count} опции.',
-                count_word_one:'коктейл', count_word_many:'коктейла', add_to_list:'Добави в списък', list_added:'Добавено ✓', list_already:'Вече е в списъка', list_title:'Списък', list_subtitle:'За пазаруване', list_desc:'Съставки за пазар', list_empty:'Списъкът е празен. Добавете съставки от рецепта.', list_share:'Сподели', list_clear:'Изчисти', rate_title:'Харесва ли ви?', rate_body:'Една оценка помага на други да ни открият.', rate_yes:'Оцени в Google Play', rate_later:'По-късно',
-                empty_fav:'Все още нямате избрани.', empty_fav_hint:'— ОТБЕЛЕЖЕТЕ С ◇ —',
+                count_word_one:'напитка', count_word_many:'напитки', add_to_list:'Добави в списък', list_added:'Добавено ✓', list_already:'Вече е в списъка', list_title:'Списък', list_subtitle:'За пазаруване', list_desc:'Съставки за пазар', list_empty:'Списъкът е празен. Добавете съставки от рецепта.', list_share:'Сподели', list_clear:'Изчисти', rate_title:'Харесва ли ви?', rate_body:'Една оценка помага на други да ни открият.', rate_yes:'Оцени в Google Play', rate_later:'По-късно',
+                empty_fav:'Все още нямате избрани.', empty_fav_hint:'Отбележете с ♡',
                 empty_search:'Няма съвпадение с «{q}»', empty_selection:'Тази селекция е празна.',
                 load_more:'Зареди още', alert_empty:'Селекцията е празна. Изчистете филтрите.',
                 error_connection:'Връзката прекъсна',
@@ -408,9 +282,9 @@
                 filter_juice:'Плодов сок', filter_citrus:'Цитрусов сок', filter_soda:'Газирана вода',
                 filter_tea:'Чай', filter_coconut:'Кокосова вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонада',
                 settings_title:'ЕЗИК', settings_subtitle:'Език и мерни единици', settings_units:'Мерни единици',
-                share_text:'365 безалкохолни коктейла', toast_link_copied:'Линкът е копиран ✓',
+                share_text:'365 безалкохолни напитки', toast_link_copied:'Линкът е копиран ✓',
                 aria_share:'Сподели', aria_top:'Нагоре', aria_settings:'Език',
-                paywall_title:'ПРЕМИУМ', paywall_subtitle:'Отключи цялото ателие',
+                paywall_title:'ПРЕМИУМ', paywall_subtitle:'Всички 365 рецепти завинаги',
                 paywall_b1:'Всички 365 безалкохолни рецепти', paywall_b2:'Пълна работа офлайн', paywall_b3:'Безплатни ъпдейти завинаги',
                 paywall_cta:'Отключи', paywall_restore:'Възстанови покупка', teaser_title:'30 от 365 рецепти са безплатни', teaser_btn:'Отключи всички 365', one_time:'Еднократно плащане · Без абонамент', msg_cancelled:'Покупката е отказана', msg_failed:'Плащането не мина. Опитай пак.', msg_no_purchase:'Няма предишна покупка',
                 locked_title:'Премиум рецепта', unlock_btn:'Отключи всички рецепти',
@@ -420,30 +294,30 @@
             },
             en: {
                 tab_cocktails:'Cocktails', tab_mocktails:'Mocktails',
-                cotd_title:'Mocktail of the Day', cotd_see:'View recipe',
+                cotd_title:'Drink of the day', cotd_see:'View recipe',
                 search_ph:'Search by name or ingredient',
                 fav_selected:'Favorites', fav_all:'All',
                 age_question:'Are you 18 or older?', age_yes:'Yes, I am',
                 age_no:'No — show mocktails',
                 age_disclaimer:'This site contains alcohol content. Access is for adults only.',
-                loader_text:'Preparing the bar', intro_subtitle:'Atelier of flavors', intro_status:'Preparing the bar...',
+                loader_text:'Loading', app_sub:'Alcohol-free drinks', one_time_short:'one time',
                 scan_title:'ANALYSIS', scan_subtitle:'Detected bottles', scan_loading:'Analyzing the photo...',
                 scan_detected:'Detected spirits', scan_none:'No alcohol detected. Try a clearer photo.',
                 scan_suggestions:'Suggestions', close:'Close',
-                ai_button:"Bartender's pick", ai_title:'SUGGESTION', ai_subtitle:'What shall we make?',
-                ai_scan_title:'Scan the bottles', ai_scan_desc:'AI suggests a cocktail from what you have', family_title:'The 365 Collection', family_subtitle:'One recipe for every day — from the same atelier', family_brunch:'everyday brunch', family_healthygut:'gluten free · dairy free', family_glutenfree:'gluten free', family_dairyfree:'dairy free', family_meatfree:'meat free', family_plantbased:'fully plant based',
-                ai_random_title:'Surprise me', ai_random_desc:'A random cocktail from the selection',
+                ai_button:'Surprise me', ai_title:'SUGGESTION', ai_subtitle:'What shall we make?',
+                ai_scan_title:'Scan the bottles', ai_scan_desc:'AI suggests a cocktail from what you have', family_title:'The 365 Collection', family_subtitle:'One recipe for every day, from the same team', family_brunch:'everyday brunch', family_healthygut:'gluten free · dairy free', family_glutenfree:'gluten free', family_dairyfree:'dairy free', family_meatfree:'meat free', family_plantbased:'fully plant based',
+                ai_random_title:'Surprise me', ai_random_desc:'A random drink from the selection',
                 ai_fav_show_all:'Show all', ai_fav_title:'Favorites',
                 ai_fav_desc_off:'Turn off the filter', ai_fav_desc_on:'Show your saved ones',
-                ai_stats_title:'Atelier analysis', ai_stats_desc:'Collection statistics',
-                stats_title:'ATELIER', stats_subtitle:'Collection analysis', stats_cocktails:'Mocktails',
+                ai_stats_title:'The collection in numbers', ai_stats_desc:'Collection statistics',
+                stats_title:'COLLECTION', stats_subtitle:'The collection in numbers', stats_cocktails:'Mocktails',
                 stats_favorites:'Favorites', stats_distribution:'Distribution', stats_rec_badge:'Recommendation',
                 stats_time_morning:'something refreshing for brunch', stats_time_afternoon:'something light and fruity',
-                stats_time_evening:'an evening classic', stats_time_late:'something strong for late hours',
+                stats_time_evening:'an evening classic', stats_time_late:'something soothing for late hours',
                 stats_rec_line1:"Right now, around {hour}:00, it's a good time for {rec}.",
                 stats_rec_line2:'Your most diverse category is {base} with {count} options.',
                 count_word_one:'mocktail', count_word_many:'mocktails', add_to_list:'Add to list', list_added:'Added ✓', list_already:'Already on the list', list_title:'List', list_subtitle:'Shopping list', list_desc:'Ingredients to buy', list_empty:'Your list is empty. Add ingredients from a recipe.', list_share:'Share', list_clear:'Clear', rate_title:'Enjoying the app?', rate_body:'A rating helps others discover us.', rate_yes:'Rate on Google Play', rate_later:'Later',
-                empty_fav:'You have no favorites yet.', empty_fav_hint:'— MARK WITH ◇ —',
+                empty_fav:'You have no favorites yet.', empty_fav_hint:'Tap ♡ to save',
                 empty_search:'No match for «{q}»', empty_selection:'This selection is empty.',
                 load_more:'Load more', alert_empty:'Selection is empty. Clear the filters.',
                 error_connection:'Connection lost',
@@ -454,7 +328,7 @@
                 settings_title:'LANGUAGE', settings_subtitle:'Language & units', settings_units:'Measurement units',
                 share_text:'365 alcohol-free mocktails', toast_link_copied:'Link copied ✓',
                 aria_share:'Share', aria_top:'Top', aria_settings:'Language',
-                paywall_title:'PREMIUM', paywall_subtitle:'Unlock the full atelier',
+                paywall_title:'PREMIUM', paywall_subtitle:'All 365 recipes, forever',
                 paywall_b1:'All 365 mocktail recipes', paywall_b2:'Full offline mode', paywall_b3:'Free updates forever',
                 paywall_cta:'Unlock', paywall_restore:'Restore purchase', teaser_title:'30 of 365 recipes are free', teaser_btn:'Unlock all 365', one_time:'One-time payment · No subscription', msg_cancelled:'Purchase cancelled', msg_failed:'Payment didn\'t go through. Please try again.', msg_no_purchase:'No previous purchase found',
                 locked_title:'Premium recipe', unlock_btn:'Unlock all recipes',
@@ -464,30 +338,30 @@
             },
             de: {
                 tab_cocktails:'Cocktails', tab_mocktails:'Alkoholfrei',
-                cotd_title:'Mocktail des Tages', cotd_see:'Rezept ansehen',
+                cotd_title:'Drink des Tages', cotd_see:'Rezept ansehen',
                 search_ph:'Suche nach Name oder Zutat',
                 fav_selected:'Favoriten', fav_all:'Alle',
                 age_question:'Bist du 18 oder älter?', age_yes:'Ja, bin ich',
                 age_no:'Nein — Alkoholfreies zeigen',
                 age_disclaimer:'Diese Seite enthält Alkoholinhalte. Zugang nur für Erwachsene.',
-                loader_text:'Bar wird vorbereitet', intro_subtitle:'Atelier der Aromen', intro_status:'Bar wird vorbereitet...',
+                loader_text:'Wird geladen', app_sub:'Alkoholfreie Drinks', one_time_short:'einmalig',
                 scan_title:'ANALYSE', scan_subtitle:'Erkannte Flaschen', scan_loading:'Foto wird analysiert...',
                 scan_detected:'Erkannte Spirituosen', scan_none:'Kein Alkohol erkannt. Versuche ein klareres Foto.',
                 scan_suggestions:'Vorschläge', close:'Schließen',
-                ai_button:'Empfehlung des Barkeepers', ai_title:'EMPFEHLUNG', ai_subtitle:'Was sollen wir machen?',
-                ai_scan_title:'Flaschen scannen', ai_scan_desc:'KI schlägt einen Cocktail vor', family_title:'Die 365 Kollektion', family_subtitle:'Ein Rezept für jeden Tag — aus demselben Atelier', family_brunch:'Brunch für jeden Tag', family_healthygut:'glutenfrei · laktosefrei', family_glutenfree:'glutenfrei', family_dairyfree:'ohne Milchprodukte', family_meatfree:'fleischfrei', family_plantbased:'rein pflanzlich',
-                ai_random_title:'Überrasch mich', ai_random_desc:'Zufälliger Cocktail aus der Auswahl',
+                ai_button:'Überrasch mich', ai_title:'EMPFEHLUNG', ai_subtitle:'Was sollen wir machen?',
+                ai_scan_title:'Flaschen scannen', ai_scan_desc:'KI schlägt einen Cocktail vor', family_title:'Die 365 Kollektion', family_subtitle:'Ein Rezept für jeden Tag, vom selben Team', family_brunch:'Brunch für jeden Tag', family_healthygut:'glutenfrei · laktosefrei', family_glutenfree:'glutenfrei', family_dairyfree:'ohne Milchprodukte', family_meatfree:'fleischfrei', family_plantbased:'rein pflanzlich',
+                ai_random_title:'Überrasch mich', ai_random_desc:'Zufälliger Drink aus der Auswahl',
                 ai_fav_show_all:'Alle zeigen', ai_fav_title:'Favoriten',
                 ai_fav_desc_off:'Filter ausschalten', ai_fav_desc_on:'Gespeicherte zeigen',
-                ai_stats_title:'Atelier-Analyse', ai_stats_desc:'Sammlungsstatistik',
-                stats_title:'ATELIER', stats_subtitle:'Sammlungsanalyse', stats_cocktails:'Mocktails',
+                ai_stats_title:'Die Sammlung in Zahlen', ai_stats_desc:'Sammlungsstatistik',
+                stats_title:'SAMMLUNG', stats_subtitle:'Die Sammlung in Zahlen', stats_cocktails:'Mocktails',
                 stats_favorites:'Favoriten', stats_distribution:'Verteilung', stats_rec_badge:'Empfehlung',
                 stats_time_morning:'etwas Erfrischendes zum Brunch', stats_time_afternoon:'etwas Leichtes und Fruchtiges',
-                stats_time_evening:'ein Abendklassiker', stats_time_late:'etwas Starkes für späte Stunden',
+                stats_time_evening:'ein Abendklassiker', stats_time_late:'etwas Beruhigendes für späte Stunden',
                 stats_rec_line1:'Jetzt, gegen {hour}:00 Uhr, passt {rec}.',
                 stats_rec_line2:'Deine vielfältigste Kategorie ist {base} mit {count} Optionen.',
                 count_word_one:'Mocktail', count_word_many:'Mocktails', add_to_list:'Zur Liste', list_added:'Hinzugefügt ✓', list_already:'Bereits auf der Liste', list_title:'Liste', list_subtitle:'Einkaufsliste', list_desc:'Zutaten zum Einkaufen', list_empty:'Liste ist leer. Füge Zutaten aus einem Rezept hinzu.', list_share:'Teilen', list_clear:'Leeren', rate_title:'Gefällt es dir?', rate_body:'Eine Bewertung hilft anderen, uns zu finden.', rate_yes:'Bei Google Play bewerten', rate_later:'Später',
-                empty_fav:'Noch keine Favoriten.', empty_fav_hint:'— MIT ◇ MARKIEREN —',
+                empty_fav:'Noch keine Favoriten.', empty_fav_hint:'Mit ♡ speichern',
                 empty_search:'Kein Treffer für «{q}»', empty_selection:'Diese Auswahl ist leer.',
                 load_more:'Mehr laden', alert_empty:'Auswahl ist leer. Filter zurücksetzen.',
                 error_connection:'Verbindung unterbrochen',
@@ -498,7 +372,7 @@
                 settings_title:'SPRACHE', settings_subtitle:'Sprache & Einheiten', settings_units:'Maßeinheiten',
                 share_text:'365 alkoholfreie Mocktails', toast_link_copied:'Link kopiert ✓',
                 aria_share:'Teilen', aria_top:'Nach oben', aria_settings:'Sprache',
-                paywall_title:'PREMIUM', paywall_subtitle:'Schalte das ganze Atelier frei',
+                paywall_title:'PREMIUM', paywall_subtitle:'Alle 365 Rezepte, für immer',
                 paywall_b1:'Alle 365 Mocktail-Rezepte', paywall_b2:'Voller Offline-Modus', paywall_b3:'Kostenlose Updates für immer',
                 paywall_cta:'Freischalten', paywall_restore:'Kauf wiederherstellen', teaser_title:'30 von 365 Rezepten sind kostenlos', teaser_btn:'Alle 365 freischalten', one_time:'Einmalzahlung · Kein Abo', msg_cancelled:'Kauf abgebrochen', msg_failed:'Zahlung fehlgeschlagen. Bitte erneut versuchen.', msg_no_purchase:'Kein früherer Kauf gefunden',
                 locked_title:'Premium-Rezept', unlock_btn:'Alle Rezepte freischalten',
@@ -508,30 +382,30 @@
             },
             es: {
                 tab_cocktails:'Cócteles', tab_mocktails:'Sin alcohol',
-                cotd_title:'Mocktail del día', cotd_see:'Ver receta',
+                cotd_title:'Bebida del día', cotd_see:'Ver receta',
                 search_ph:'Buscar por nombre o ingrediente',
                 fav_selected:'Favoritos', fav_all:'Todos',
                 age_question:'¿Tienes 18 años o más?', age_yes:'Sí, los tengo',
                 age_no:'No — ver sin alcohol',
                 age_disclaimer:'Este sitio contiene contenido con alcohol. Acceso solo para adultos.',
-                loader_text:'Preparando la barra', intro_subtitle:'Taller de sabores', intro_status:'Preparando la barra...',
+                loader_text:'Cargando', app_sub:'Bebidas sin alcohol', one_time_short:'pago único',
                 scan_title:'ANÁLISIS', scan_subtitle:'Botellas detectadas', scan_loading:'Analizando la foto...',
                 scan_detected:'Licores detectados', scan_none:'No se detectó alcohol. Prueba con una foto más clara.',
                 scan_suggestions:'Sugerencias', close:'Cerrar',
-                ai_button:'Recomendación del barman', ai_title:'SUGERENCIA', ai_subtitle:'¿Qué preparamos?',
-                ai_scan_title:'Escanea las botellas', ai_scan_desc:'La IA sugiere un cóctel con lo que tienes', family_title:'La Colección 365', family_subtitle:'Una receta para cada día — del mismo taller', family_brunch:'brunch de cada día', family_healthygut:'sin gluten · sin lácteos', family_glutenfree:'sin gluten', family_dairyfree:'sin lácteos', family_meatfree:'sin carne', family_plantbased:'totalmente vegetal',
-                ai_random_title:'Sorpréndeme', ai_random_desc:'Un cóctel al azar de la selección',
+                ai_button:'Sorpréndeme', ai_title:'SUGERENCIA', ai_subtitle:'¿Qué preparamos?',
+                ai_scan_title:'Escanea las botellas', ai_scan_desc:'La IA sugiere un cóctel con lo que tienes', family_title:'La Colección 365', family_subtitle:'Una receta para cada día, del mismo equipo', family_brunch:'brunch de cada día', family_healthygut:'sin gluten · sin lácteos', family_glutenfree:'sin gluten', family_dairyfree:'sin lácteos', family_meatfree:'sin carne', family_plantbased:'totalmente vegetal',
+                ai_random_title:'Sorpréndeme', ai_random_desc:'Una bebida al azar de la selección',
                 ai_fav_show_all:'Mostrar todos', ai_fav_title:'Favoritos',
                 ai_fav_desc_off:'Quitar el filtro', ai_fav_desc_on:'Ver los guardados',
-                ai_stats_title:'Análisis del taller', ai_stats_desc:'Estadísticas de la colección',
-                stats_title:'TALLER', stats_subtitle:'Análisis de la colección', stats_cocktails:'Mocktails',
+                ai_stats_title:'La colección en cifras', ai_stats_desc:'Estadísticas de la colección',
+                stats_title:'COLECCIÓN', stats_subtitle:'La colección en cifras', stats_cocktails:'Mocktails',
                 stats_favorites:'Favoritos', stats_distribution:'Distribución', stats_rec_badge:'Recomendación',
                 stats_time_morning:'algo refrescante para el brunch', stats_time_afternoon:'algo ligero y afrutado',
-                stats_time_evening:'un clásico de noche', stats_time_late:'algo fuerte para la noche',
+                stats_time_evening:'un clásico de noche', stats_time_late:'algo suave para la noche',
                 stats_rec_line1:'Ahora, sobre las {hour}:00, es buen momento para {rec}.',
                 stats_rec_line2:'Tu categoría más variada es {base} con {count} opciones.',
                 count_word_one:'mocktail', count_word_many:'mocktails', add_to_list:'Añadir a la lista', list_added:'Añadido ✓', list_already:'Ya está en la lista', list_title:'Lista', list_subtitle:'Lista de compra', list_desc:'Ingredientes para comprar', list_empty:'Tu lista está vacía. Añade ingredientes de una receta.', list_share:'Compartir', list_clear:'Vaciar', rate_title:'¿Te gusta la app?', rate_body:'Una valoración ayuda a que otros nos descubran.', rate_yes:'Valorar en Google Play', rate_later:'Más tarde',
-                empty_fav:'Aún no tienes favoritos.', empty_fav_hint:'— MARCA CON ◇ —',
+                empty_fav:'Aún no tienes favoritos.', empty_fav_hint:'Marca con ♡',
                 empty_search:'Sin coincidencias para «{q}»', empty_selection:'Esta selección está vacía.',
                 load_more:'Cargar más', alert_empty:'La selección está vacía. Borra los filtros.',
                 error_connection:'Conexión perdida',
@@ -540,9 +414,9 @@
                 filter_juice:'Zumo de fruta', filter_citrus:'Zumo cítrico', filter_soda:'Agua con gas',
                 filter_tea:'Té', filter_coconut:'Agua de coco', filter_kombucha:'Kombucha', filter_lemonade:'Limonada',
                 settings_title:'IDIOMA', settings_subtitle:'Idioma y unidades', settings_units:'Unidades de medida',
-                share_text:'365 cócteles sin alcohol', toast_link_copied:'Enlace copiado ✓',
+                share_text:'365 bebidas sin alcohol', toast_link_copied:'Enlace copiado ✓',
                 aria_share:'Compartir', aria_top:'Arriba', aria_settings:'Idioma',
-                paywall_title:'PREMIUM', paywall_subtitle:'Desbloquea todo el taller',
+                paywall_title:'PREMIUM', paywall_subtitle:'Las 365 recetas, para siempre',
                 paywall_b1:'Las 365 recetas sin alcohol', paywall_b2:'Modo offline completo', paywall_b3:'Actualizaciones gratis para siempre',
                 paywall_cta:'Desbloquear', paywall_restore:'Restaurar compra', teaser_title:'30 de 365 recetas son gratis', teaser_btn:'Desbloquear las 365', one_time:'Pago único · Sin suscripción', msg_cancelled:'Compra cancelada', msg_failed:'El pago no se completó. Inténtalo de nuevo.', msg_no_purchase:'No se encontró ninguna compra anterior',
                 locked_title:'Receta premium', unlock_btn:'Desbloquear todas las recetas',
@@ -552,30 +426,30 @@
             },
             ru: {
                 tab_cocktails:'Коктейли', tab_mocktails:'Безалкогольные',
-                cotd_title:'Мокти́л дня', cotd_see:'Смотреть рецепт',
+                cotd_title:'Напиток дня', cotd_see:'Смотреть рецепт',
                 search_ph:'Поиск по названию или ингредиенту',
                 fav_selected:'Избранное', fav_all:'Все',
                 age_question:'Вам есть 18 лет?', age_yes:'Да, есть',
                 age_no:'Нет — показать безалкогольные',
                 age_disclaimer:'Сайт содержит информацию об алкоголе. Доступ только для совершеннолетних.',
-                loader_text:'Готовим бар', intro_subtitle:'Ателье вкусов', intro_status:'Готовим бар...',
+                loader_text:'Загрузка', app_sub:'Безалкогольные напитки', one_time_short:'разово',
                 scan_title:'АНАЛИЗ', scan_subtitle:'Распознанные бутылки', scan_loading:'Анализирую фото...',
                 scan_detected:'Распознанные напитки', scan_none:'Алкоголь не распознан. Попробуйте более чёткое фото.',
                 scan_suggestions:'Предложения', close:'Закрыть',
-                ai_button:'Совет бармена', ai_title:'ПОДБОР', ai_subtitle:'Что приготовим?',
-                ai_scan_title:'Сфотографируй бутылки', ai_scan_desc:'ИИ предложит коктейль из наличного', family_title:'Коллекция 365', family_subtitle:'Один рецепт на каждый день — из того же ателье', family_brunch:'бранч на каждый день', family_healthygut:'без глютена · без молочного', family_glutenfree:'без глютена', family_dairyfree:'без молочного', family_meatfree:'без мяса', family_plantbased:'полностью растительное',
-                ai_random_title:'Сюрприз', ai_random_desc:'Случайный коктейль из подборки',
+                ai_button:'Удиви меня', ai_title:'ПОДБОР', ai_subtitle:'Что приготовим?',
+                ai_scan_title:'Сфотографируй бутылки', ai_scan_desc:'ИИ предложит коктейль из наличного', family_title:'Коллекция 365', family_subtitle:'Один рецепт на каждый день, от той же команды', family_brunch:'бранч на каждый день', family_healthygut:'без глютена · без молочного', family_glutenfree:'без глютена', family_dairyfree:'без молочного', family_meatfree:'без мяса', family_plantbased:'полностью растительное',
+                ai_random_title:'Сюрприз', ai_random_desc:'Случайный напиток из подборки',
                 ai_fav_show_all:'Показать все', ai_fav_title:'Избранное',
                 ai_fav_desc_off:'Выключить фильтр', ai_fav_desc_on:'Показать сохранённые',
-                ai_stats_title:'Анализ ателье', ai_stats_desc:'Статистика коллекции',
-                stats_title:'АТЕЛЬЕ', stats_subtitle:'Анализ коллекции', stats_cocktails:'Коктейли',
+                ai_stats_title:'Коллекция в цифрах', ai_stats_desc:'Статистика коллекции',
+                stats_title:'КОЛЛЕКЦИЯ', stats_subtitle:'Коллекция в цифрах', stats_cocktails:'Напитки',
                 stats_favorites:'Избранное', stats_distribution:'Распределение', stats_rec_badge:'Рекомендация',
                 stats_time_morning:'что-то освежающее к бранчу', stats_time_afternoon:'что-то лёгкое и фруктовое',
-                stats_time_evening:'классика на вечер', stats_time_late:'что-то крепкое на поздний час',
+                stats_time_evening:'классика на вечер', stats_time_late:'что-то мягкое на поздний час',
                 stats_rec_line1:'Сейчас, около {hour}:00, подходит {rec}.',
                 stats_rec_line2:'Самая разнообразная категория — {base}, {count} вариантов.',
-                count_word_one:'коктейль', count_word_many:'коктейлей', add_to_list:'Добавить в список', list_added:'Добавлено ✓', list_already:'Уже в списке', list_title:'Список', list_subtitle:'Для покупок', list_desc:'Ингредиенты для покупки', list_empty:'Список пуст. Добавьте ингредиенты из рецепта.', list_share:'Поделиться', list_clear:'Очистить', rate_title:'Нравится?', rate_body:'Оценка помогает другим нас найти.', rate_yes:'Оценить в Google Play', rate_later:'Позже',
-                empty_fav:'Пока нет избранного.', empty_fav_hint:'— ОТМЕТЬТЕ ◇ —',
+                count_word_one:'напиток', count_word_many:'напитков', add_to_list:'Добавить в список', list_added:'Добавлено ✓', list_already:'Уже в списке', list_title:'Список', list_subtitle:'Для покупок', list_desc:'Ингредиенты для покупки', list_empty:'Список пуст. Добавьте ингредиенты из рецепта.', list_share:'Поделиться', list_clear:'Очистить', rate_title:'Нравится?', rate_body:'Оценка помогает другим нас найти.', rate_yes:'Оценить в Google Play', rate_later:'Позже',
+                empty_fav:'Пока нет избранного.', empty_fav_hint:'Отметьте ♡',
                 empty_search:'Нет совпадений с «{q}»', empty_selection:'Этот раздел пуст.',
                 load_more:'Показать ещё', alert_empty:'Раздел пуст. Сбросьте фильтры.',
                 error_connection:'Соединение прервано',
@@ -584,9 +458,9 @@
                 filter_juice:'Фруктовый сок', filter_citrus:'Цитрусовый сок', filter_soda:'Газированная вода',
                 filter_tea:'Чай', filter_coconut:'Кокосовая вода', filter_kombucha:'Комбуча', filter_lemonade:'Лимонад',
                 settings_title:'ЯЗЫК', settings_subtitle:'Язык и единицы', settings_units:'Единицы измерения',
-                share_text:'365 безалкогольных коктейлей', toast_link_copied:'Ссылка скопирована ✓',
+                share_text:'365 безалкогольных напитков', toast_link_copied:'Ссылка скопирована ✓',
                 aria_share:'Поделиться', aria_top:'Наверх', aria_settings:'Язык',
-                paywall_title:'ПРЕМИУМ', paywall_subtitle:'Откройте всё ателье',
+                paywall_title:'ПРЕМИУМ', paywall_subtitle:'Все 365 рецептов навсегда',
                 paywall_b1:'Все 365 безалкогольных рецептов', paywall_b2:'Полный офлайн-режим', paywall_b3:'Бесплатные обновления навсегда',
                 paywall_cta:'Открыть', paywall_restore:'Восстановить покупку', teaser_title:'30 из 365 рецептов бесплатно', teaser_btn:'Открыть все 365', one_time:'Разовый платёж · Без подписки', msg_cancelled:'Покупка отменена', msg_failed:'Платёж не прошёл. Попробуйте ещё раз.', msg_no_purchase:'Предыдущая покупка не найдена',
                 locked_title:'Премиум-рецепт', unlock_btn:'Открыть все рецепты',
@@ -726,17 +600,17 @@
         // --- Settings sheet (language + units) ---
         function openSettings() {
             const langGrid = LANGS.map(l => `
-                <button onclick="setLang('${l.code}')" class="border ${l.code===LANG?'border-gold text-gold-bright bg-ink-soft':'border-gold-dim text-cream-dim'} hover:border-gold hover:text-gold active:scale-[0.98] transition p-3 flex items-center gap-3">
-                    <span class="font-roman text-xs tracking-[0.2em] text-gold border border-gold-dim w-9 h-7 flex items-center justify-center shrink-0">${l.code.toUpperCase()}</span>
-                    <span class="font-roman text-sm tracking-[0.1em]">${l.name}</span>
+                <button onclick="setLang('${l.code}')" class="bg-white border ${l.code===LANG?'border-gold text-cream':'border-gold-dim text-cream-dim'} active:scale-[0.98] transition p-3 flex items-center gap-3">
+                    <span class="text-xs font-semibold rounded-md ${l.code===LANG?'bg-gold text-white':'bg-mint text-gold'} w-9 h-7 flex items-center justify-center shrink-0">${l.code.toUpperCase()}</span>
+                    <span class="text-[15px] font-medium">${l.name}</span>
                 </button>`).join('');
             const unitBtn = (u, label) => `
-                <button onclick="setUnit('${u}')" class="flex-1 py-3 font-roman text-xs tracking-[0.3em] uppercase transition border ${u===UNIT?'border-gold bg-gold text-ink':'border-gold-dim text-cream-dim hover:text-gold hover:border-gold'}">${label}</button>`;
+                <button onclick="setUnit('${u}')" class="flex-1 py-3 text-sm font-semibold transition border ${u===UNIT?'border-gold bg-gold text-white':'border-gold-dim bg-white text-cream-dim'}">${label}</button>`;
             document.getElementById('settings-content').innerHTML = `
                 <div class="grid grid-cols-1 gap-2.5">${langGrid}</div>
                 <div class="mt-7">
                     <div class="deco-divider mb-4">
-                        <span class="font-roman text-gold text-[0.6rem] tracking-[0.4em] uppercase whitespace-nowrap">${t('settings_units')}</span>
+                        <span class="text-cream-dim text-xs font-semibold uppercase whitespace-nowrap">${t('settings_units')}</span>
                     </div>
                     <div class="flex gap-2">
                         ${unitBtn('ml','ml')}
@@ -745,8 +619,8 @@
                 </div>
                 <div class="mt-7">
                     ${ isPremium
-                        ? `<div class="border border-gold text-gold-bright py-3 text-center font-roman text-xs tracking-[0.3em] uppercase">✦ ${escapeHtml(t('settings_premium_on'))} ✦</div>`
-                        : `<button onclick="closeSettings(); openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">✦ ${escapeHtml(t('settings_unlock'))}${premiumPriceSuffix()} ✦</button>` }
+                        ? `<div class="rounded-full bg-mint text-gold py-3 text-center text-sm font-semibold">${escapeHtml(t('settings_premium_on'))}</div>`
+                        : `<button onclick="closeSettings(); openPaywall()" class="btn-gold w-full py-3 text-sm">${escapeHtml(t('settings_unlock'))}${premiumPriceSuffix()}</button>` }
                 </div>`;
             document.getElementById('settings-modal').classList.remove('hidden');
         }
@@ -780,8 +654,8 @@
             closeSettings && closeSettings();
             const benefit = (txt) => `
                 <div class="flex items-center gap-3 py-1.5">
-                    <span class="text-gold text-sm">◆</span>
-                    <span class="font-roman text-cream text-sm tracking-[0.06em]">${txt}</span>
+                    <span class="w-5 h-5 rounded-full bg-mint text-gold text-xs flex items-center justify-center shrink-0">✓</span>
+                    <span class="text-cream text-[15px]">${txt}</span>
                 </div>`;
             document.getElementById('paywall-content').innerHTML =
                 benefit(t('paywall_b1')) + benefit(t('paywall_b2')) + benefit(t('paywall_b3'));
@@ -868,31 +742,27 @@
     <div class="page-frame max-w-md mx-auto min-h-screen px-5 pb-44 relative" style="z-index: 2;">
 
         <!-- HEADER -->
-        <header class="pt-10 pb-6 text-center relative">
-            <button onclick="openSettings()" data-i18n-aria="aria_settings" aria-label="Език"
-                class="absolute left-0 top-10 w-9 h-9 border border-gold-dim text-gold-dim hover:text-gold hover:border-gold flex items-center justify-center transition active:scale-90">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+        <header class="pt-8 pb-5 flex items-center gap-3">
+            <img src="icon-header.png" alt="" class="w-11 h-11 rounded-xl shrink-0 shadow-sm">
+            <div class="flex-1 min-w-0">
+                <h1 class="font-display text-[clamp(1.25rem,5.6vw,1.6rem)] leading-tight text-cream whitespace-nowrap">365 Mocktails</h1>
+                <p class="text-[13px] text-cream-dim leading-tight" data-i18n="app_sub">Безалкохолни напитки</p>
+            </div>
+            <button onclick="openShopping()" aria-label="Списък за пазаруване" class="round-btn relative">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                <span id="shopping-badge" class="hidden absolute -top-1 -right-1 min-w-[17px] h-[17px] px-1 bg-citrus text-white text-[0.62rem] font-semibold flex items-center justify-center rounded-full">0</span>
+            </button>
+            <button onclick="openSettings()" data-i18n-aria="aria_settings" aria-label="Език" class="round-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                     <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/>
                 </svg>
             </button>
-            <button onclick="shareApp()" data-i18n-aria="aria_share" aria-label="Сподели"
-                class="absolute right-0 top-10 w-9 h-9 border border-gold-dim text-gold-dim hover:text-gold hover:border-gold flex items-center justify-center transition active:scale-90">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <button onclick="shareApp()" data-i18n-aria="aria_share" aria-label="Сподели" class="round-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                     <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
                     <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
                 </svg>
             </button>
-            <button onclick="openShopping()" aria-label="Списък за пазаруване"
-                class="absolute right-11 top-10 w-9 h-9 border border-gold-dim text-gold-dim hover:text-gold hover:border-gold flex items-center justify-center transition active:scale-90">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-                <span id="shopping-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[16px] h-4 px-1 bg-gold text-ink text-[0.6rem] font-roman flex items-center justify-center rounded-full">0</span>
-            </button>
-            <div class="flex items-center justify-center mb-3 px-20">
-                <h1 class="font-display text-[clamp(1.4rem,5.6vw,2.2rem)] leading-none text-gold tracking-[0.25em] pl-[0.25em] whitespace-nowrap">MOCKTAILS</h1>
-            </div>
-            <div class="deco-divider mx-auto max-w-[280px]">
-                <span class="font-roman text-cream-dim text-[0.65rem] tracking-[0.4em] uppercase whitespace-nowrap">Mocktail Atelier · MMXXIV</span>
-            </div>
         </header>
 
         <!-- UNLOCK STRIP (hidden for premium) -->
@@ -912,71 +782,56 @@
             </button>
         </div>
 
-        <!-- COCKTAIL OF THE DAY -->
-        <section id="cotd-section" class="hidden mb-10">
-            <div class="deco-divider mb-5">
-                <span class="font-roman text-gold text-[0.6rem] tracking-[0.45em] uppercase whitespace-nowrap">✦ <span data-i18n="cotd_title">Коктейл на Деня</span> ✦</span>
-            </div>
-            <div id="cotd-card" class="deco-card relative overflow-hidden cursor-pointer active:scale-[0.99] transition-transform" style="height:300px" onclick="goToCOTD()">
-                <div class="corners"></div>
-                <img id="cotd-img" src="" alt="" class="absolute inset-0 w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/10"></div>
-
-                <!-- Date badge -->
-                <div class="absolute top-4 left-4 border border-gold-dim bg-ink/80 backdrop-blur-sm px-3 py-2 text-center min-w-[44px]">
-                    <div id="cotd-day" class="font-display text-2xl text-gold-bright leading-none"></div>
-                    <div id="cotd-month" class="font-roman text-gold-dim text-[0.55rem] tracking-[0.25em] uppercase mt-0.5"></div>
-                </div>
-
-                <!-- Icon sunburst top-right -->
-                <div class="absolute top-4 right-4 w-14 h-14 flex items-center justify-center opacity-80">
-                    <div class="sunburst"></div>
-                    <span id="cotd-icon" class="text-2xl text-gold relative z-10">✦</span>
-                </div>
-
-                <!-- Content bottom -->
-                <div class="absolute bottom-0 left-0 right-0 p-6">
-                    <div id="cotd-base" class="font-roman text-gold-dim text-[0.6rem] tracking-[0.45em] uppercase mb-2"></div>
-                    <h2 id="cotd-name" class="font-display text-[2rem] leading-tight text-cream tracking-[0.04em] mb-4"></h2>
-                    <div class="flex items-center gap-2 text-gold font-roman text-xs tracking-[0.3em] uppercase">
-                        <span data-i18n="cotd_see">Виж рецептата</span>
-                        <span>›</span>
+        <!-- DRINK OF THE DAY -->
+        <section id="cotd-section" class="hidden mb-7">
+            <div class="text-[13px] font-semibold uppercase text-gold mb-2.5 tracking-[0.08em]" data-i18n="cotd_title">Напитка на деня</div>
+            <div id="cotd-card" class="deco-card cursor-pointer active:scale-[0.99] transition-transform" onclick="goToCOTD()">
+                <div class="relative h-[200px] bg-ink">
+                    <img id="cotd-img" src="" alt="" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute top-3 left-3 bg-white rounded-xl px-2.5 py-1.5 text-center min-w-[46px] shadow-sm">
+                        <div id="cotd-day" class="font-display text-xl text-cream leading-none"></div>
+                        <div id="cotd-month" class="text-[10px] font-semibold text-cream uppercase mt-1"></div>
                     </div>
+                </div>
+                <div class="p-4 pt-3.5">
+                    <span id="cotd-base" class="chip"></span>
+                    <h2 id="cotd-name" class="font-display text-[1.6rem] leading-tight text-cream mt-2 mb-1.5"></h2>
+                    <div class="text-[15px] font-semibold text-citrus"><span data-i18n="cotd_see">Виж рецептата</span> →</div>
                 </div>
             </div>
         </section>
 
         <!-- SEARCH -->
-        <div class="mb-8 relative">
-            <div class="border border-gold-dim relative">
+        <div class="mb-4 relative">
+            <div class="relative bg-white border border-gold-dim rounded-2xl overflow-hidden">
                 <input
                     type="text"
                     id="search-input"
                     oninput="onSearch(this.value)"
                     placeholder="Търсене по име или съставка"
                     data-i18n-ph="search_ph"
-                    class="w-full bg-transparent text-cream pl-12 pr-12 py-4 outline-none focus:bg-ink-soft transition"
+                    class="w-full bg-transparent text-cream pl-11 pr-12 py-3.5 outline-none"
                 />
-                <span id="search-icon" class="absolute left-4 top-1/2 -translate-y-1/2 text-gold pointer-events-none">
+                <span id="search-icon" class="absolute left-4 top-1/2 -translate-y-1/2 text-cream-dim pointer-events-none">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></svg>
                 </span>
-                <button id="search-clear" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-7 h-7 border border-gold-dim text-gold-dim hover:text-gold hover:border-gold flex items-center justify-center text-xs transition">✕</button>
+                <button id="search-clear" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-ink text-cream-dim flex items-center justify-center text-xs transition">✕</button>
             </div>
         </div>
 
         <!-- FILTERS (menu sections) -->
         <div class="relative mb-6">
             <nav class="overflow-x-auto no-scrollbar">
-                <div class="flex gap-7 px-1 pb-1 pr-10 min-w-min" id="filters-container"></div>
+                <div class="flex gap-2 pb-1 pr-10 min-w-min" id="filters-container"></div>
             </nav>
             <div class="pointer-events-none absolute inset-y-0 right-0 w-12" style="background:linear-gradient(to left, var(--ink), transparent);"></div>
         </div>
 
         <!-- META BAR: count + favorites toggle -->
-        <div class="mb-8 flex justify-between items-center pt-3 border-t border-gold-dim/50">
-            <span id="result-count" class="font-roman text-cream-dim text-xs tracking-[0.3em] uppercase"></span>
-            <button id="fav-toggle" onclick="toggleFavoritesView()" class="flex items-center gap-2 font-roman text-xs tracking-[0.25em] uppercase text-cream-dim hover:text-gold transition active:scale-95">
-                <span id="fav-icon" class="text-base leading-none">◇</span>
+        <div class="mb-5 flex justify-between items-center">
+            <span id="result-count" class="text-cream-dim text-[13px]"></span>
+            <button id="fav-toggle" onclick="toggleFavoritesView()" class="flex items-center gap-1.5 text-[13px] font-medium text-cream-dim transition active:scale-95">
+                <span id="fav-icon" class="text-base leading-none">♡</span>
                 <span id="fav-label">Избрани</span>
                 <span id="fav-count" class="opacity-70">·  0</span>
             </button>
@@ -1013,20 +868,13 @@
 
 
         <div id="loader" class="fixed inset-0 z-50 bg-ink flex flex-col items-center justify-center p-8 hidden">
-            <div class="flex items-center gap-4 mb-6">
-                <span class="text-gold text-3xl">◆</span>
-                <h2 class="font-display text-3xl text-gold tracking-[0.25em]">MOCKTAILS</h2>
-                <span class="text-gold text-3xl">◆</span>
-            </div>
-            <div class="relative w-12 h-12 mb-4">
-                <div class="absolute inset-0 border border-gold-dim deco-spin" style="clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);"></div>
-                <div class="absolute inset-2 border border-gold deco-spin" style="animation-direction: reverse; animation-duration: 3s;"></div>
-            </div>
-            <p id="loader-text" data-i18n="loader_text" class="font-roman text-xs tracking-[0.4em] uppercase text-cream-dim">Подготвяне на бара</p>
+            <h2 class="font-display text-3xl text-cream mb-6">365 Mocktails</h2>
+            <div class="w-9 h-9 mb-4 rounded-full border-[3px] border-mint border-t-gold deco-spin"></div>
+            <p id="loader-text" data-i18n="loader_text" class="text-sm text-cream-dim">Зареждане</p>
         </div>
 
         <!-- COCKTAIL LIST -->
-        <div id="cocktail-list" class="space-y-12 min-h-[40vh]"></div>
+        <div id="cocktail-list" class="space-y-6 min-h-[40vh]"></div>
 
         <!-- GET ON GOOGLE PLAY (web only) -->
         <a id="play-badge" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.twa"
@@ -1038,67 +886,53 @@
 
         <!-- THE 365 COLLECTION (cross-promotion) -->
         <section class="mt-16">
-            <div class="deco-divider mx-auto max-w-[300px] mb-2">
-                <span class="font-roman text-gold text-[0.65rem] tracking-[0.4em] uppercase whitespace-nowrap" data-i18n="family_title">Колекция 365</span>
-            </div>
-            <p class="text-center font-body italic text-cream-dim text-sm mb-6" data-i18n="family_subtitle">По една рецепта за всеки ден — от същото ателие</p>
+            <h3 class="font-display text-xl text-cream text-center mb-1" data-i18n="family_title">Колекция 365</h3>
+            <p class="text-center text-cream-dim text-sm mb-5" data-i18n="family_subtitle">По една рецепта за всеки ден, от същия екип</p>
             <div class="grid grid-cols-2 gap-3">
                 <a href="https://brunch.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Brunch 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_brunch">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Brunch 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_brunch">…</div>
                 </a>
                 <a href="https://healthy-gut.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Healthy Gut 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_healthygut">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Healthy Gut 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_healthygut">…</div>
                 </a>
                 <a href="https://gluten-free.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Gluten Free 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_glutenfree">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Gluten Free 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_glutenfree">…</div>
                 </a>
                 <a href="https://dairy-free.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Dairy Free 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_dairyfree">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Dairy Free 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_dairyfree">…</div>
                 </a>
                 <a href="https://meat-free.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Vegetarian 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_meatfree">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Vegetarian 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_meatfree">…</div>
                 </a>
                 <a href="https://plant-based.freefrom365.com" target="_blank" rel="noopener"
-                   class="border border-gold-dim hover:border-gold p-4 text-center transition active:scale-95 group">
-                    <div class="text-gold text-lg mb-1">◇</div>
-                    <div class="font-roman text-xs tracking-[0.2em] uppercase text-cream group-hover:text-gold transition">Vegan 365</div>
-                    <div class="font-body italic text-cream-dim text-xs mt-1" data-i18n="family_plantbased">…</div>
+                   class="bg-white border border-gold-dim rounded-2xl p-4 text-center transition active:scale-95">
+                                        <div class="text-sm font-semibold text-cream">Vegan 365</div>
+                    <div class="text-cream-dim text-xs mt-1" data-i18n="family_plantbased">…</div>
                 </a>
             </div>
         </section>
 
-        <!-- FOOTER ORNAMENT -->
-        <div class="deco-divider mt-16 mb-2 max-w-[200px] mx-auto">
-            <span class="text-gold text-xs">❦</span>
-        </div>
     </div>
 
 
     <!-- SCAN RESULTS MODAL -->
     <div id="scan-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="closeScan()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="closeScan()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto max-h-[90vh] overflow-y-auto no-scrollbar">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5">
-                    <span class="text-gold text-sm">◆</span>
-                </div>
-                <h2 data-i18n="scan_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">АНАЛИЗ</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-6">— <span data-i18n="scan_subtitle">Разпознати бутилки</span> —</p>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="scan_title" class="font-display text-2xl text-cream text-center mb-1">АНАЛИЗ</h2>
+                <p class="text-cream-dim text-sm text-center mb-6"><span data-i18n="scan_subtitle">Разпознати бутилки</span></p>
 
                 <!-- Preview image -->
                 <div id="scan-preview-wrap" class="hidden mb-6">
@@ -1131,7 +965,7 @@
                     <p data-i18n="scan_none" class="font-body italic text-cream-dim">Не разпознах алкохол на снимката. Опитай с по-ясна снимка.</p>
                 </div>
 
-                <button onclick="closeScan()" data-i18n="close" class="w-full mt-6 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
+                <button onclick="closeScan()" data-i18n="close" class="w-full mt-6 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">
                     Затвори
                 </button>
             </div>
@@ -1140,40 +974,36 @@
 
     <!-- BACK TO TOP -->
     <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" data-i18n-aria="aria_top" aria-label="Нагоре"
-        class="hidden fixed bottom-24 right-4 z-40 w-10 h-10 border border-gold text-gold bg-ink hover:bg-ink-soft active:scale-90 flex items-center justify-center transition">
+        class="hidden fixed bottom-28 right-4 z-40 w-10 h-10 border text-cream shadow active:scale-90 flex items-center justify-center transition">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <polyline points="18 15 12 9 6 15"/>
         </svg>
     </button>
 
     <!-- TOAST -->
-    <div id="toast" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-[70] bg-ink border border-gold px-5 py-3 font-roman text-xs tracking-[0.3em] uppercase text-gold whitespace-nowrap">
+    <div id="toast" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-[70] px-5 py-3 text-sm font-medium whitespace-nowrap shadow-lg">
         Копирано ✓
     </div>
 
     <!-- BOTTOM AI BUTTON -->
     <div class="fixed bottom-0 left-0 right-0 px-5 pt-5 bg-gradient-to-t from-ink via-ink to-ink/0 z-40 safe-bottom">
         <div class="max-w-md mx-auto">
-            <button onclick="openAISheet()" class="btn-gold w-full py-4 px-6 flex items-center justify-center gap-3 text-sm uppercase active:scale-[0.98] transition relative">
-                <span>✦</span>
-                <span data-i18n="ai_button">Препоръка на бармана</span>
-                <span>✦</span>
+            <button onclick="pickRandom()" class="btn-gold w-full py-4 px-6 flex items-center justify-center text-base active:scale-[0.98] transition relative">
+                <span data-i18n="ai_button">Изненадай ме</span>
             </button>
         </div>
     </div>
 
     <!-- AI ACTION SHEET -->
     <div id="ai-sheet" class="fixed inset-0 z-50 hidden">
-        <div onclick="closeAISheet()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="closeAISheet()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5">
-                    <span class="text-gold text-sm">◆</span>
-                </div>
-                <h2 data-i18n="ai_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">ПРЕПОРЪКА</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-7">— <span data-i18n="ai_subtitle">Какво да приготвим?</span> —</p>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="ai_title" class="font-display text-2xl text-cream text-center mb-1">ПРЕПОРЪКА</h2>
+                <p class="text-cream-dim text-sm text-center mb-7"><span data-i18n="ai_subtitle">Какво да приготвим?</span></p>
                 <div class="space-y-3" id="ai-actions"></div>
-                <button onclick="closeAISheet()" data-i18n="close" class="w-full mt-5 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
+                <button onclick="closeAISheet()" data-i18n="close" class="w-full mt-5 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">
                     Затвори
                 </button>
             </div>
@@ -1182,48 +1012,46 @@
 
     <!-- SHOPPING LIST MODAL -->
     <div id="shopping-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="closeShopping()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="closeShopping()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto max-h-[88vh] overflow-y-auto no-scrollbar">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5"><span class="text-gold text-sm">◈</span></div>
-                <h2 data-i18n="list_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">СПИСЪК</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-7">— <span data-i18n="list_subtitle">За пазаруване</span> —</p>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="list_title" class="font-display text-2xl text-cream text-center mb-1">СПИСЪК</h2>
+                <p class="text-cream-dim text-sm text-center mb-7"><span data-i18n="list_subtitle">За пазаруване</span></p>
                 <div id="shopping-items" class="space-y-2 mb-6"></div>
                 <div id="shopping-actions" class="flex gap-3">
-                    <button onclick="shareShopping()" class="flex-1 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.2em] uppercase transition" data-i18n="list_share">Сподели</button>
-                    <button onclick="clearShopping()" class="flex-1 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.2em] uppercase transition" data-i18n="list_clear">Изчисти</button>
+                    <button onclick="shareShopping()" class="flex-1 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition" data-i18n="list_share">Сподели</button>
+                    <button onclick="clearShopping()" class="flex-1 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition" data-i18n="list_clear">Изчисти</button>
                 </div>
-                <button onclick="closeShopping()" data-i18n="close" class="w-full mt-3 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">Затвори</button>
+                <button onclick="closeShopping()" data-i18n="close" class="w-full mt-3 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">Затвори</button>
             </div>
         </div>
     </div>
 
     <!-- RATING MODAL -->
     <div id="rating-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="dismissRating()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="dismissRating()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom text-center">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5"><span class="text-gold text-lg">✦</span></div>
-                <h2 data-i18n="rate_title" class="font-display text-3xl text-gold tracking-[0.15em] mb-2">ХАРЕСВА ЛИ ВИ?</h2>
-                <p class="font-body italic text-cream-dim text-sm mb-7" data-i18n="rate_body">Една оценка помага на други да ни открият.</p>
-                <button onclick="goRate()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase mb-3" data-i18n="rate_yes">Оцени в Google Play</button>
-                <button onclick="dismissRating()" class="w-full border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition" data-i18n="rate_later">По-късно</button>
+            <div class="bg-ink p-6 pb-10 safe-bottom text-center">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="rate_title" class="font-display text-2xl text-cream mb-2">ХАРЕСВА ЛИ ВИ?</h2>
+                <p class="text-cream-dim text-sm mb-7" data-i18n="rate_body">Една оценка помага на други да ни открият.</p>
+                <button onclick="goRate()" class="btn-gold w-full py-3 text-sm mb-3" data-i18n="rate_yes">Оцени в Google Play</button>
+                <button onclick="dismissRating()" class="w-full border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition" data-i18n="rate_later">По-късно</button>
             </div>
         </div>
     </div>
 
     <!-- STATS MODAL -->
     <div id="stats-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="closeStats()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="closeStats()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto max-h-[88vh] overflow-y-auto no-scrollbar">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5">
-                    <span class="text-gold text-sm">◆</span>
-                </div>
-                <h2 data-i18n="stats_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">АТЕЛИЕ</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-7">— <span data-i18n="stats_subtitle">Анализ на колекцията</span> —</p>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="stats_title" class="font-display text-2xl text-cream text-center mb-1">АТЕЛИЕ</h2>
+                <p class="text-cream-dim text-sm text-center mb-7"><span data-i18n="stats_subtitle">Анализ на колекцията</span></p>
                 <div id="stats-content" class="space-y-5"></div>
-                <button onclick="closeStats()" data-i18n="close" class="w-full mt-6 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
+                <button onclick="closeStats()" data-i18n="close" class="w-full mt-6 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">
                     Затвори
                 </button>
             </div>
@@ -1232,16 +1060,14 @@
 
     <!-- SETTINGS MODAL (language + units) -->
     <div id="settings-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="closeSettings()" class="sheet-overlay absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+        <div onclick="closeSettings()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto max-h-[88vh] overflow-y-auto no-scrollbar">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5">
-                    <span class="text-gold text-sm">◆</span>
-                </div>
-                <h2 data-i18n="settings_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">ЕЗИК</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-7">— <span data-i18n="settings_subtitle">Език и мерни единици</span> —</p>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <h2 data-i18n="settings_title" class="font-display text-2xl text-cream text-center mb-1">ЕЗИК</h2>
+                <p class="text-cream-dim text-sm text-center mb-7"><span data-i18n="settings_subtitle">Език и мерни единици</span></p>
                 <div id="settings-content" class="space-y-2"></div>
-                <button onclick="closeSettings()" data-i18n="close" class="w-full mt-6 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
+                <button onclick="closeSettings()" data-i18n="close" class="w-full mt-6 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">
                     Затвори
                 </button>
             </div>
@@ -1250,23 +1076,21 @@
 
     <!-- PAYWALL MODAL -->
     <div id="paywall-modal" class="fixed inset-0 z-[55] hidden">
-        <div onclick="closePaywall()" class="sheet-overlay absolute inset-0 bg-black/85 backdrop-blur-sm"></div>
+        <div onclick="closePaywall()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
         <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto">
-            <div class="bg-ink border-t border-gold p-6 pb-10 safe-bottom">
-                <div class="deco-divider mx-auto max-w-[100px] mb-5">
-                    <span class="text-gold text-sm">◆</span>
-                </div>
-                <div class="text-gold text-4xl text-center mb-2">✦</div>
-                <h2 data-i18n="paywall_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">ПРЕМИУМ</h2>
-                <p class="font-body italic text-cream-dim text-sm text-center mb-6">— <span data-i18n="paywall_subtitle">Отключи цялото ателие</span> —</p>
-                <div id="paywall-content" class="border border-gold-dim p-5 mb-6"></div>
-                <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи · €3.99</button>
-                <p id="paywall-onetime" class="text-center font-roman text-cream-dim text-[0.7rem] tracking-[0.2em] uppercase mt-3" data-i18n="one_time">Еднократно плащане · Без абонамент</p>
-                <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-3 text-cream-dim hover:text-gold py-2 font-roman text-[0.7rem] tracking-[0.25em] uppercase transition">Възстанови покупка</button>
+            <div class="bg-ink p-6 pb-10 safe-bottom">
+                <div class="sheet-handle"></div>
+                <img src="icon-header.png" alt="" class="w-16 h-16 rounded-2xl mx-auto mb-3 shadow-sm">
+                <h2 data-i18n="paywall_title" class="font-display text-2xl text-cream text-center mb-1">ПРЕМИУМ</h2>
+                <p class="text-cream-dim text-sm text-center mb-6"><span data-i18n="paywall_subtitle">Всички 365 рецепти завинаги</span></p>
+                <div id="paywall-content" class="bg-white border border-gold-dim p-5 mb-6"></div>
+                <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 text-base">Отключи</button>
+                <p id="paywall-onetime" class="text-center text-cream-dim text-xs mt-3" data-i18n="one_time">Еднократно плащане · Без абонамент</p>
+                <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-2 text-cream-dim py-2 text-sm underline transition">Възстанови покупка</button>
                 <a id="paywall-play" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.twa" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="w-full" loading="lazy">
                 </a>
-                <button onclick="closePaywall()" data-i18n="close" class="w-full mt-2 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.3em] uppercase transition">
+                <button onclick="closePaywall()" data-i18n="close" class="w-full mt-2 border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition">
                     Затвори
                 </button>
             </div>
@@ -1331,6 +1155,13 @@
         let showFavoritesOnly = false;
         let favorites = [];
         try { favorites = JSON.parse(localStorage.getItem('mock365-favorites') || '[]'); } catch (e) { favorites = []; }
+        // 12.2026: six recipes were renamed from "Коктейл" to "Напитка"; keep saved favorites
+        (function migrateFavorites() {
+            const RENAMED = { 'Фин Флорал Коктейл':'Фина Флорална Напитка', 'Жълт Флорал Коктейл':'Жълта Флорална Напитка', 'Кристален Флорал Коктейл':'Кристална Флорална Напитка', 'Балансиран Флорал Коктейл':'Балансирана Флорална Напитка', 'Лилав Флорал Коктейл':'Лилава Флорална Напитка', 'Пролетен Флорал Коктейл':'Пролетна Флорална Напитка' };
+            if (!favorites.some(f => RENAMED[f])) return;
+            favorites = favorites.map(f => RENAMED[f] || f);
+            try { localStorage.setItem('mock365-favorites', JSON.stringify(favorites)); } catch (e) {}
+        })();
 
         // Shopping list (offline, on-device)
         let shopping = [];
@@ -1362,13 +1193,17 @@
             return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
         }
 
-        function toRoman(num) {
-            const lookup = [['M',1000],['CM',900],['D',500],['CD',400],['C',100],['XC',90],['L',50],['XL',40],['X',10],['IX',9],['V',5],['IV',4],['I',1]];
-            let result = '';
-            for (const [letter, value] of lookup) {
-                while (num >= value) { result += letter; num -= value; }
-            }
-            return result || 'I';
+        function fmtNum(num) { return String(num || 0); }
+
+        // "120 ml Coconut water" -> ["120 ml", "Coconut water"]
+        function splitIng(text) {
+            const m = String(text).match(/^(\d+(?:[.,\/]\d+)?(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(?:мл|ml|oz|cl|гр|г|g|kg|кг|см|cm|ч\.\s?л\.|с\.\s?л\.|tsp|tbsp|EL|TL|бр\.?|шт\.?|cda\.?|cdta\.?)?\.?)\s+(.+)$/i);
+            const cap = x => x ? x.charAt(0).toUpperCase() + x.slice(1) : x;
+            return m ? [m[1], cap(m[2])] : ['', cap(String(text))];
+        }
+
+        function favBtnClass(isFav) {
+            return `fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-white/95 shadow flex items-center justify-center text-lg ${isFav ? 'text-citrus' : 'text-cream-dim'} active:scale-90 transition`;
         }
 
         function activeList()    { return currentMode === 'mocktails' ? allMocktails : allCocktails; }
@@ -1456,10 +1291,12 @@
 
             document.getElementById('cotd-img').src   = getDriveImg(cotdCocktail.image);
             document.getElementById('cotd-name').textContent  = loc(cotdCocktail,'name');
-            document.getElementById('cotd-base').textContent  = cotdCocktail.base ? '— ' + loc(cotdCocktail,'base') + ' —' : '';
+            const cb = document.getElementById('cotd-base');
+            cb.textContent = cotdCocktail.base ? loc(cotdCocktail,'base') : '';
+            cb.classList.toggle('hidden', !cotdCocktail.base);
             // COTD seal stays a fixed deco glyph
             document.getElementById('cotd-day').textContent   = today.getDate();
-            document.getElementById('cotd-month').textContent = months[today.getMonth()];
+            document.getElementById('cotd-month').textContent = months[today.getMonth()].slice(0, 3);
 
             document.getElementById('cotd-section').classList.remove('hidden');
         }
@@ -1525,26 +1362,22 @@
                     : list.filter(c => c && c.name).length;
                 if (count === 0 && f.match) return '';
                 const isActive = currentFilter === f.key;
-                return `<button onclick="filterBy('${f.key}')" class="${isActive ? 'filter-active' : ''} group relative flex flex-col items-center gap-1 py-1 text-cream-dim hover:text-gold transition whitespace-nowrap">
-                    <span class="font-roman text-sm tracking-[0.2em] uppercase">${escapeHtml(t(f.key))}</span>
-                    <span class="text-[0.65rem] opacity-60">${toRoman(count)}</span>
-                    <span class="filter-underline absolute bottom-0 left-0 right-0 h-px bg-gold"></span>
-                </button>`;
+                return `<button onclick="filterBy('${f.key}')" class="filter-pill ${isActive ? 'filter-active' : ''}">${escapeHtml(t(f.key))}<span class="n">${fmtNum(count)}</span></button>`;
             }).join('');
         }
 
         function updateFavBar() {
-            document.getElementById('fav-count').textContent = `· ${toRoman(favorites.length) || '–'}`;
+            document.getElementById('fav-count').textContent = `· ${fmtNum(favorites.length) || '–'}`;
             const btn = document.getElementById('fav-toggle');
             const icon = document.getElementById('fav-icon');
             const label = document.getElementById('fav-label');
             if (showFavoritesOnly) {
-                btn.classList.add('!text-gold-bright');
-                icon.textContent = '◆';
+                btn.classList.add('!text-citrus');
+                icon.textContent = '♥';
                 label.textContent = t('fav_all');
             } else {
-                btn.classList.remove('!text-gold-bright');
-                icon.textContent = '◇';
+                btn.classList.remove('!text-citrus');
+                icon.textContent = '♡';
                 label.textContent = t('fav_selected');
             }
         }
@@ -1554,79 +1387,50 @@
             const cardId = `card-${d._idx}`;
             const number = i + 1;
             const delay = Math.min(i * 0.06, 0.4);
+            const ings = d.ingredients ? String(loc(d,'ingredients')).split(',').map(x => x.trim()).filter(Boolean) : [];
 
             return `
-                    <article class="cocktail-card deco-card" id="${cardId}" style="animation-delay: ${delay}s">
+                    <article class="cocktail-card deco-card p-3" id="${cardId}" style="animation-delay: ${delay}s">
                         <div class="corners"></div>
 
-                        <!-- Number header -->
-                        <div class="flex items-center justify-center gap-4 pt-7 pb-5 px-8">
-                            <span class="h-px flex-1 bg-gradient-to-r from-transparent via-gold-dim to-gold"></span>
-                            <span class="font-roman text-gold text-xs tracking-[0.3em]">Nº</span>
-                            <span class="font-roman text-gold-bright text-2xl tracking-[0.1em]">${number}</span>
-                            <span class="h-px flex-1 bg-gradient-to-l from-transparent via-gold-dim to-gold"></span>
+                        <!-- Photo in a white frame -->
+                        <div class="image-frame h-60 bg-ink">
+                            <img src="${getDriveImg(d.image)}" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600'">
+                            <button data-cocktail="${escapeHtml(d.name)}" onclick="toggleFavorite(this, event)"
+                                    aria-label="Toggle favorite" class="${favBtnClass(isFav)}">${isFav ? '♥' : '♡'}</button>
                         </div>
 
-                        <!-- Image with gold frame -->
-                        <div class="px-7 pb-6">
-                            <div class="image-frame relative h-56 bg-ink overflow-hidden">
-                                <img src="${getDriveImg(d.image)}" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600'">
-                                <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent opacity-60"></div>
-
-                                <!-- Sunburst + icon -->
-                                <div class="absolute bottom-3 right-3 w-16 h-16 flex items-center justify-center">
-                                    <div class="sunburst"></div>
-                                    <span class="text-3xl text-gold relative z-10">◆</span>
-                                </div>
-
-                                <!-- Favorite diamond -->
-                                <button data-cocktail="${escapeHtml(d.name)}" onclick="toggleFavorite(this, event)"
-                                        aria-label="Toggle favorite"
-                                        class="fav-btn absolute top-3 right-3 w-10 h-10 bg-ink/70 backdrop-blur-sm border ${isFav ? 'border-gold-bright text-gold-bright' : 'border-gold-dim text-cream-dim'} flex items-center justify-center text-base hover:border-gold hover:text-gold active:scale-90 transition">
-                                    ${isFav ? '◆' : '◇'}
-                                </button>
+                        <!-- Title -->
+                        <div class="px-2 pt-4">
+                            <div class="flex items-center justify-between gap-3">
+                                ${d.base ? `<span class="chip">${escapeHtml(loc(d,'base'))}</span>` : '<span></span>'}
+                                <span class="text-[13px] font-medium text-cream-dim">№ ${number}</span>
                             </div>
-                        </div>
-
-                        <!-- Title block -->
-                        <div class="px-8 pb-4 text-center">
-                            ${d.base ? `<div class="font-roman text-gold-dim text-[0.65rem] tracking-[0.45em] uppercase mb-3">— ${escapeHtml(loc(d,'base'))} —</div>` : ''}
-                            <h2 class="font-display text-[1.85rem] leading-tight text-cream tracking-[0.05em] mb-3">${escapeHtml(loc(d,'name'))}</h2>
-                            <div class="deco-divider max-w-[140px] mx-auto">
-                                <span class="text-gold text-xs">◆</span>
-                            </div>
+                            <h2 class="font-display text-[1.7rem] leading-tight text-cream mt-2.5">${escapeHtml(loc(d,'name'))}</h2>
                         </div>
 
                         ${ isLocked(d) ? `
                         <!-- Locked (premium) -->
-                        <div class="px-8 pb-9 pt-6 border-t border-gold-dim/30 text-center">
-                            <div class="text-gold mb-3 opacity-80 flex justify-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-                            <div class="font-roman text-gold text-xs tracking-[0.3em] uppercase mb-5">${escapeHtml(t('locked_title'))}</div>
-                            <button onclick="openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">
+                        <div class="px-2 pt-5 pb-2 text-center">
+                            <div class="text-gold mb-2 flex justify-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+                            <div class="text-sm font-semibold text-cream mb-4">${escapeHtml(t('locked_title'))}</div>
+                            <button onclick="openPaywall()" class="btn-gold w-full py-3 text-sm">
                                 ${escapeHtml(t('unlock_btn'))}${premiumPriceSuffix()}
                             </button>
                         </div>` : `
+                        ${ings.length ? `
                         <!-- Ingredients -->
-                        ${d.ingredients ? `
-                        <div class="px-8 pb-5 pt-2">
-                            <ul class="space-y-1.5">
-                                ${String(loc(d,'ingredients')).split(',').map(ing => ing.trim()).filter(Boolean).map(ing => `
-                                <li class="flex items-baseline gap-3">
-                                    <span class="text-gold text-[0.5rem] shrink-0 mt-1">◆</span>
-                                    <span class="font-roman text-cream-dim text-sm tracking-[0.08em]">${escapeHtml(convertUnits(ing))}</span>
-                                </li>`).join('')}
-                            </ul>
-                            <div class="text-center mt-4">
-                                <button onclick="addRecipeToShopping('${escapeHtml(d.name).replace(/'/g, "\\'")}', this)" class="inline-flex items-center gap-2 border border-gold-dim text-cream-dim hover:text-gold hover:border-gold active:scale-95 transition py-2 px-5 font-roman text-[0.7rem] tracking-[0.2em] uppercase">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-                                    <span data-i18n="add_to_list">${escapeHtml(t('add_to_list'))}</span>
-                                </button>
-                            </div>
+                        <div class="px-2 pt-3">
+                            ${ings.map(ing => { const [amt, what] = splitIng(convertUnits(ing)); return `
+                            <div class="ing-row"><span class="ing-amt">${escapeHtml(amt)}</span><span>${escapeHtml(what)}</span></div>`; }).join('')}
+                            <button onclick="addRecipeToShopping('${escapeHtml(d.name).replace(/'/g, "\\'")}', this)" class="w-full mt-4 border-[1.5px] border-gold text-gold rounded-full py-3 text-sm font-semibold active:scale-[0.98] transition">
+                                + <span data-i18n="add_to_list">${escapeHtml(t('add_to_list'))}</span>
+                            </button>
                         </div>` : ''}
 
-                        <!-- Recipe -->
-                        <div class="px-8 pb-9 pt-2 border-t border-gold-dim/30">
-                            <div class="recipe-content text-cream/80 text-sm text-center pt-4">
+                        <!-- Method -->
+                        <div class="px-2 pb-2 pt-4 mt-4 border-t border-gold-dim/70">
+                            <div class="recipe-content text-cream-dim text-[15px]">
                                 ${convertUnits(loc(d,'recipe') || '')}
                             </div>
                         </div>` }
@@ -1640,7 +1444,7 @@
             const countEl = document.getElementById('result-count');
 
             const word = data.length === 1 ? t('count_word_one') : t('count_word_many');
-            countEl.textContent = `${toRoman(data.length) || '–'} · ${word}`;
+            countEl.textContent = `${fmtNum(data.length) || '–'} · ${word}`;
             updateFavBar();
 
             if (resetPage) currentPage = 1;
@@ -1648,16 +1452,15 @@
             if (data.length === 0) {
                 let msg;
                 if (showFavoritesOnly && favorites.length === 0) {
-                    msg = `${t('empty_fav')}<br><span class="font-roman text-xs tracking-widest text-cream-dim/70 mt-3 inline-block">${t('empty_fav_hint')}</span>`;
+                    msg = `${t('empty_fav')}<br><span class="text-sm text-cream-dim/80 mt-3 inline-block">${t('empty_fav_hint')}</span>`;
                 } else if (searchQuery) {
-                    msg = t('empty_search', { q: `<span class="text-gold italic">${escapeHtml(searchQuery)}</span>` });
+                    msg = t('empty_search', { q: `<span class="text-cream font-semibold">${escapeHtml(searchQuery)}</span>` });
                 } else {
                     msg = t('empty_selection');
                 }
                 container.innerHTML = `
                     <div class="text-center py-20">
-                        <div class="text-gold text-4xl mb-6 opacity-30">✦ ◆ ✦</div>
-                        <p class="font-body italic text-cream-dim">${msg}</p>
+                        <p class="text-cream-dim">${msg}</p>
                     </div>`;
                 return;
             }
@@ -1668,8 +1471,8 @@
             container.innerHTML = page.map((d, i) => renderCard(d, i) + (i === 4 ? renderTeaser() : '')).join('') +
                 (hasMore ? `
                 <div class="text-center py-8">
-                    <button onclick="loadMore()" class="border border-gold-dim text-cream-dim hover:text-gold hover:border-gold font-roman text-xs tracking-[0.3em] uppercase py-3 px-8 transition">
-                        ${t('load_more')} · ${toRoman(data.length - page.length)}
+                    <button onclick="loadMore()" class="bg-white border border-gold-dim text-cream rounded-full text-sm font-semibold py-3 px-8 active:scale-95 transition">
+                        ${t('load_more')} · ${fmtNum(data.length - page.length)}
                     </button>
                 </div>` : '');
         }
@@ -1677,19 +1480,19 @@
         function renderTeaser() {
             if (isPremium) return '';
             return `
-                <div class="border border-gold p-7 mb-10 text-center bg-ink-soft">
-                    <div class="text-gold text-2xl mb-3">✦</div>
-                    <div class="font-roman text-cream text-sm tracking-[0.15em] mb-2">${escapeHtml(t('teaser_title'))}</div>
-                    <div class="font-body italic text-cream-dim text-sm mb-5">${escapeHtml(t('one_time'))}</div>
-                    <button onclick="openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">${escapeHtml(t('teaser_btn'))}${premiumPriceSuffix()}</button>
+                <div class="rounded-[22px] bg-mint p-6 text-center">
+                    <div class="font-display text-xl text-cream mb-1">${escapeHtml(t('teaser_title'))}</div>
+                    <div class="text-sm text-cream-dim mb-4">${escapeHtml(t('one_time'))}</div>
+                    <button onclick="openPaywall()" class="btn-gold w-full py-3 text-sm">${escapeHtml(t('teaser_btn'))}${premiumPriceSuffix()}</button>
                 </div>`;
         }
         function renderUnlockStrip() {
             const el = document.getElementById('unlock-strip');
             if (!el) return;
             el.innerHTML = isPremium ? '' : `
-                <button onclick="openPaywall()" class="w-full mb-8 border border-gold-dim text-gold hover:border-gold py-3 font-roman text-xs tracking-[0.2em] uppercase transition">
-                    ✦ ${escapeHtml(t('teaser_btn'))}${premiumPriceSuffix()} ✦
+                <button onclick="openPaywall()" class="w-full mb-6 rounded-full bg-cream text-white px-5 py-3.5 flex items-center justify-between gap-3 active:scale-[0.99] transition">
+                    <span class="font-semibold text-[15px] text-left">${escapeHtml(t('teaser_btn'))}</span>
+                    <span class="font-semibold text-[14px] whitespace-nowrap" style="color:#FFC98F">${premiumPriceLabel ? escapeHtml(premiumPriceLabel) + ' · ' : ''}${escapeHtml(t('one_time_short'))}</span>
                 </button>`;
         }
 
@@ -1737,8 +1540,8 @@
             try { localStorage.setItem('mock365-favorites', JSON.stringify(favorites)); } catch (e) {}
 
             const isFav = !wasFav;
-            btn.innerHTML = isFav ? '◆' : '◇';
-            btn.className = `fav-btn absolute top-3 right-3 w-10 h-10 bg-ink/70 backdrop-blur-sm border ${isFav ? 'border-gold-bright text-gold-bright' : 'border-gold-dim text-cream-dim'} flex items-center justify-center text-base hover:border-gold hover:text-gold active:scale-90 transition`;
+            btn.innerHTML = isFav ? '♥' : '♡';
+            btn.className = favBtnClass(isFav);
 
             updateFavBar();
             if (showFavoritesOnly && !isFav) render();
@@ -1757,18 +1560,18 @@
         // === AI ACTION SHEET ===
         function openAISheet() {
             const actions = [
-                { icon: '✦', title: t('ai_random_title'), desc: t('ai_random_desc'), action: 'pickRandom()' },
-                { icon: showFavoritesOnly ? '◇' : '◆', title: showFavoritesOnly ? t('ai_fav_show_all') : `${t('ai_fav_title')} · ${toRoman(favorites.length) || '–'}`, desc: showFavoritesOnly ? t('ai_fav_desc_off') : t('ai_fav_desc_on'), action: 'fromSheetFavorites()' },
-                { icon: '❦', title: t('ai_stats_title'), desc: t('ai_stats_desc'), action: 'showStats()' },
+                { icon: '↻', title: t('ai_random_title'), desc: t('ai_random_desc'), action: 'pickRandom()' },
+                { icon: showFavoritesOnly ? '♡' : '♥', title: showFavoritesOnly ? t('ai_fav_show_all') : `${t('ai_fav_title')} · ${fmtNum(favorites.length) || '–'}`, desc: showFavoritesOnly ? t('ai_fav_desc_off') : t('ai_fav_desc_on'), action: 'fromSheetFavorites()' },
+                { icon: '#', title: t('ai_stats_title'), desc: t('ai_stats_desc'), action: 'showStats()' },
                 { icon: '◈', title: t('list_title'), desc: t('list_desc'), action: 'closeAISheet(); openShopping()' },
             ];
 
             document.getElementById('ai-actions').innerHTML = actions.map(a => `
-                <button onclick="${a.action}" class="w-full border border-gold-dim hover:border-gold hover:bg-ink-soft active:scale-[0.99] transition p-4 flex items-center gap-4 text-left group">
-                    <span class="text-2xl text-gold w-8 text-center">${a.icon}</span>
+                <button onclick="${a.action}" class="w-full bg-white border border-gold-dim active:scale-[0.99] transition p-4 flex items-center gap-4 text-left">
+                    <span class="text-xl text-gold w-8 text-center">${a.icon}</span>
                     <div class="flex-1 min-w-0">
-                        <div class="font-roman text-cream tracking-[0.15em] uppercase text-sm group-hover:text-gold-bright transition">${escapeHtml(a.title)}</div>
-                        <div class="font-body italic text-xs text-cream-dim truncate">${escapeHtml(a.desc)}</div>
+                        <div class="text-cream font-semibold text-[15px]">${escapeHtml(a.title)}</div>
+                        <div class="text-xs text-cream-dim truncate">${escapeHtml(a.desc)}</div>
                     </div>
                     <span class="text-gold-dim group-hover:text-gold transition">›</span>
                 </button>
@@ -1826,9 +1629,9 @@
             }
             actions.classList.remove('hidden');
             box.innerHTML = shopping.map((s, i) => `
-                <div class="flex items-center gap-3 border border-gold-dim/40 px-3 py-2.5">
-                    <button onclick="toggleShoppingItem(${i})" class="w-6 h-6 shrink-0 border ${s.done ? 'border-gold-bright text-gold-bright' : 'border-gold-dim text-transparent'} flex items-center justify-center text-xs transition">◆</button>
-                    <span class="flex-1 font-roman text-sm tracking-[0.05em] ${s.done ? 'line-through text-cream-dim/50' : 'text-cream-dim'}">${escapeHtml(s.text)}</span>
+                <div class="flex items-center gap-3 bg-white border border-gold-dim/70 px-3 py-2.5">
+                    <button onclick="toggleShoppingItem(${i})" class="w-6 h-6 shrink-0 rounded-full border-[1.5px] ${s.done ? 'border-gold bg-gold text-white' : 'border-gold-dim text-transparent'} flex items-center justify-center text-xs transition">✓</button>
+                    <span class="flex-1 text-[15px] ${s.done ? 'line-through text-cream-dim/50' : 'text-cream'}">${escapeHtml(s.text)}</span>
                     <button onclick="removeShoppingItem(${i})" class="text-gold-dim hover:text-gold text-lg leading-none px-1 transition">×</button>
                 </div>`).join('');
         }
@@ -1919,11 +1722,11 @@
                 <!-- Two big numbers -->
                 <div class="grid grid-cols-2 gap-4">
                     <div class="border border-gold-dim p-5 text-center">
-                        <div class="font-display text-5xl text-gold-bright leading-none mb-2">${toRoman(total)}</div>
+                        <div class="font-display text-5xl text-gold-bright leading-none mb-2">${fmtNum(total)}</div>
                         <div class="font-roman text-cream-dim text-[0.65rem] tracking-[0.4em] uppercase">${t('stats_cocktails')}</div>
                     </div>
                     <div class="border border-gold-dim p-5 text-center">
-                        <div class="font-display text-5xl text-gold-bright leading-none mb-2">${toRoman(favorites.length) || '–'}</div>
+                        <div class="font-display text-5xl text-gold-bright leading-none mb-2">${fmtNum(favorites.length) || '–'}</div>
                         <div class="font-roman text-cream-dim text-[0.65rem] tracking-[0.4em] uppercase">${t('stats_favorites')}</div>
                     </div>
                 </div>
@@ -1939,7 +1742,7 @@
                             <div class="mb-4 last:mb-0">
                                 <div class="flex justify-between items-baseline mb-1.5">
                                     <span class="font-roman text-cream text-sm tracking-[0.1em] uppercase">${escapeHtml(baseLabel[base] || base)}</span>
-                                    <span class="font-body italic text-cream-dim text-xs">${toRoman(count)} · ${pct}%</span>
+                                    <span class="font-body italic text-cream-dim text-xs">${fmtNum(count)} · ${pct}%</span>
                                 </div>
                                 <div class="h-px bg-gold-dim/40 relative overflow-hidden">
                                     <div class="absolute inset-y-0 left-0 bg-gradient-to-r from-gold-dim via-gold to-gold-bright" style="width: ${pct}%; height: 2px; top: -0.5px;"></div>
@@ -1955,8 +1758,8 @@
                     <p class="font-body italic text-cream text-base leading-relaxed text-center">
                         ${t('stats_rec_line1', { hour: `<span class="text-gold-bright">${hour}</span>`, rec: `<span class="text-gold-bright">${timeRec}</span>` })}
                     </p>
-                    <p class="font-body italic text-cream-dim text-sm leading-relaxed text-center mt-3">
-                        ${t('stats_rec_line2', { base: `<span class="text-gold not-italic font-roman tracking-[0.1em] uppercase">${escapeHtml(baseLabel[topBase[0]] || topBase[0])}</span>`, count: `<span class="text-gold-bright">${toRoman(topBase[1])}</span>` })}
+                    <p class="text-cream-dim text-sm leading-relaxed text-center mt-3">
+                        ${t('stats_rec_line2', { base: `<span class="text-gold not-italic font-roman tracking-[0.1em] uppercase">${escapeHtml(baseLabel[topBase[0]] || topBase[0])}</span>`, count: `<span class="text-gold-bright">${fmtNum(topBase[1])}</span>` })}
                     </p>
                 </div>
             `;
@@ -1970,7 +1773,7 @@
         // === SHARE ===
         async function shareApp() {
             const url  = window.location.href;
-            const data = { title: 'MixMaster · Cocktail Atelier', text: t('share_text'), url };
+            const data = { title: '365 Mocktails', text: t('share_text'), url };
             if (navigator.share) {
                 try { await navigator.share(data); return; } catch (e) {}
             }

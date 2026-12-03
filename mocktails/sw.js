@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mock365-v4';
+const CACHE_NAME = 'mock365-v5';
 const STATIC = [
   '/mocktails/',
   '/mocktails/index.html',
@@ -6,6 +6,7 @@ const STATIC = [
   '/mocktails/manifest.json',
   '/mocktails/icon-192.png',
   '/mocktails/icon-512.png',
+  '/mocktails/icon-header.png',
   'https://cdn.tailwindcss.com'
 ];
 

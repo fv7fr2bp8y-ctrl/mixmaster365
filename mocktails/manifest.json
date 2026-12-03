@@ -1,12 +1,12 @@
 {
-  "name": "365 Mocktails · Atelier",
+  "name": "365 Mocktails",
   "short_name": "365 Mocktails",
-  "description": "365 безалкохолни коктейла с рецепти и снимки — за всяка възраст.",
+  "description": "365 безалкохолни напитки с рецепти и снимки, за всяка възраст.",
   "start_url": "/mocktails/",
   "scope": "/mocktails/",
   "display": "standalone",
-  "background_color": "#0a0908",
-  "theme_color": "#6fae83",
+  "background_color": "#FFF7EC",
+  "theme_color": "#FFF7EC",
   "orientation": "portrait-primary",
   "lang": "bg",
   "icons": [
