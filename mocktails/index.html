@@ -1161,8 +1161,10 @@
         // 12.2026: six recipes were renamed from "Коктейл" to "Напитка"; keep saved favorites
         (function migrateFavorites() {
             const RENAMED = { 'Фин Флорал Коктейл':'Фина Флорална Напитка', 'Жълт Флорал Коктейл':'Жълта Флорална Напитка', 'Кристален Флорал Коктейл':'Кристална Флорална Напитка', 'Балансиран Флорал Коктейл':'Балансирана Флорална Напитка', 'Лилав Флорал Коктейл':'Лилава Флорална Напитка', 'Пролетен Флорал Коктейл':'Пролетна Флорална Напитка' };
-            if (!favorites.some(f => RENAMED[f])) return;
-            favorites = favorites.map(f => RENAMED[f] || f);
+            // 12.2026: all 365 names in plain Bulgarian (old name -> new name in data.js "renamed")
+            const RENAMED2 = (window.MIXMASTER_DATA && window.MIXMASTER_DATA.renamed) || {};
+            if (!favorites.some(f => RENAMED[f] || RENAMED2[f])) return;
+            favorites = favorites.map(f => { f = RENAMED[f] || f; return RENAMED2[f] || f; });
             try { localStorage.setItem('mock365-favorites', JSON.stringify(favorites)); } catch (e) {}
         })();
 
