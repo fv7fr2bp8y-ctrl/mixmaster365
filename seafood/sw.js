@@ -1,4 +1,4 @@
-const CACHE_NAME = "seafood-365-v1";
+const CACHE_NAME = "seafood-365-v2";
 const APP_ROOT = self.location.hostname.endsWith(".freefrom365.com") ? "" : "/seafood";
 const APP_SHELL = [
   `${APP_ROOT}/`,

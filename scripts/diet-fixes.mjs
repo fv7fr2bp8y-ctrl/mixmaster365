@@ -34,6 +34,8 @@ export function allowedIn(dir, row) {
   if (dir === "free-from") return CHECKED_FOR_HEALTHY_GUT.has(id) || (glutenFree && dairyFree);
   if (dir === "meat-free") return isTrue(row.is_meat_free) && !NOT_MEAT_FREE.has(id);
   if (dir === "plant-based") return isTrue(row.is_plant_based);
+  // The same paella as SEA-C065.
+  if (dir === "seafood") return id !== "GF-C008";
   return true;
 }
 

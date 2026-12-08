@@ -88,7 +88,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Menemen con pimientos asados ​​y tomates",
     "base_es": "clásicos turcos",
     "ingredients_es": "2 huevos, 250 g tomates, 1 pimiento rojo asado, 1/2 cebolla, 1 diente de ajo, 1 cda aceite de oliva, 1/2 cdta comino, 1/2 cdta pimentón ahumado, 1 cda perejil opcional",
-    "recipe_es": "<p>Sofríe la cebolla y el ajo en aceite de oliva.</p><p>Agrega los tomates, los pimientos, el comino y la pimienta y cocina durante 8 minutos.</p><p>Haz huecos en la masa, casca los huevos y cocina hasta que las claras estén cuajadas.</p><p>Sirve caliente.</p>",
+    "recipe_es": "<p>Sofríe la cebolla y el ajo en aceite de oliva.</p><p>Agrega los tomates, los pimientos, el comino y la pimienta y cocina durante 8 minutos.</p><p>Haz huecos en el centro, casca los huevos y cocina hasta que las claras estén cuajadas.</p><p>Sirve caliente.</p>",
     "difficulty_es": "Fácil",
     "country_es": "Turquía",
     "tag_es": "clásicos turcos",
@@ -275,7 +275,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "лёгкая веганская миска с лапшой"
   },
   {
-    "id": 7,
+    "id": 6,
     "source_id": "PB-C003",
     "name": "Грузински патладжанени рулца с орехи и нар",
     "base": "елегантно веган предястие",
@@ -330,7 +330,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "элегантная веганская закуска"
   },
   {
-    "id": 8,
+    "id": 7,
     "source_id": "BR-C004",
     "name": "Фул медамес с тахан, лимон и билки",
     "base": "левантийска закуска",
@@ -385,7 +385,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Левантийский завтрак"
   },
   {
-    "id": 9,
+    "id": 8,
     "source_id": "BR-C005",
     "name": "Мексикански чилакилес вердес с яйце",
     "base": "мексикански brunch",
@@ -410,7 +410,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Mexikanische Chilaquiles Verdes mit Ei",
     "base_de": "Mexikanischer Brunch",
     "ingredients_de": "120 g Maistortillas, 250 ml Salsa Verde, 2 Eier, 160 g schwarze Bohnen, 1 Avocado, 2 EL Koriander, 1 Limette, 1/4 Zwiebel",
-    "recipe_de": "<p>Die Tortillas knusprig rösten.</p><p>Die Salsa Verde mit den Bohnen erhitzen und die Tortillas kurz unterrühren.</p><p>Mit Ei, Avocado, Limette und Koriander servieren.</p>",
+    "recipe_de": "<p>Die Tortillas knusprig rösten.</p><p>Die Salsa verde mit den Bohnen erhitzen und die Tortillas kurz unterrühren.</p><p>Mit Ei, Avocado, Limette und Koriander servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Mexiko",
     "tag_de": "Mexikanischer Brunch",
@@ -440,7 +440,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Мексиканский бранч"
   },
   {
-    "id": 10,
+    "id": 9,
     "source_id": "PB-C005",
     "name": "Картофена яхния с грах и моркови",
     "base": "домашна яхния",
@@ -495,7 +495,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "домашнее рагу"
   },
   {
-    "id": 11,
+    "id": 10,
     "source_id": "BR-C006",
     "name": "Елдена каша с печени сливи, орехи и канела",
     "base": "източноевропейска каша",
@@ -550,7 +550,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Восточноевропейская каша"
   },
   {
-    "id": 12,
+    "id": 11,
     "source_id": "PB-C006",
     "name": "Ориз с гъби и грах в един тиган",
     "base": "един тиган",
@@ -605,7 +605,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блюдо в одной сковороде"
   },
   {
-    "id": 13,
+    "id": 12,
     "source_id": "FF-C001",
     "name": "Чана масала с басмати ориз и кисел лук",
     "base": "индийска растителна класика",
@@ -660,7 +660,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийская растительная классика"
   },
   {
-    "id": 14,
+    "id": 13,
     "source_id": "PB-C007",
     "name": "Салата с хрупкав нахут, домати и краставици",
     "base": "бърза салата",
@@ -715,7 +715,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрый салат"
   },
   {
-    "id": 15,
+    "id": 14,
     "source_id": "FF-C002",
     "name": "Етиопски мисир ват с теф и краставична салата",
     "base": "етиопска леща",
@@ -770,7 +770,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "эфиопское блюдо из чечевицы"
   },
   {
-    "id": 16,
+    "id": 15,
     "source_id": "FF-C003",
     "name": "Тайландско зелено къри с тофу и жасминов ориз",
     "base": "тайландско къри",
@@ -825,7 +825,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тайское зелёное карри"
   },
   {
-    "id": 17,
+    "id": 16,
     "source_id": "PB-C009",
     "name": "Крем супа от червена леща и моркови",
     "base": "лесна супа",
@@ -880,7 +880,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой суп"
   },
   {
-    "id": 18,
+    "id": 17,
     "source_id": "FF-C004",
     "name": "Марокански тажин с нахут, тиква и сушени кайсии",
     "base": "марокански тажин",
@@ -935,7 +935,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "марокканский тажин"
   },
   {
-    "id": 19,
+    "id": 18,
     "source_id": "FF-C005",
     "name": "Гръцки гигантес плаки с копър и лимон",
     "base": "гръцки боб на фурна",
@@ -990,7 +990,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "греческая запечённая фасоль"
   },
   {
-    "id": 20,
+    "id": 19,
     "source_id": "PB-C011",
     "name": "Картофено пюре с гъбен сос",
     "base": "домашна вечеря",
@@ -1045,7 +1045,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "домашний ужин"
   },
   {
-    "id": 21,
+    "id": 20,
     "source_id": "FF-C006",
     "name": "Корейски бибимбап с тофу, кимчи и сусам",
     "base": "корейска купа",
@@ -1100,7 +1100,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "корейская рисовая чаша"
   },
   {
-    "id": 22,
+    "id": 21,
     "source_id": "BR-C007",
     "name": "Индийско поха с фъстъци, лайм и къри листа",
     "base": "индийска закуска",
@@ -1155,7 +1155,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийский завтрак"
   },
   {
-    "id": 23,
+    "id": 22,
     "source_id": "PB-C013",
     "name": "Оризови нудли с фъстъчен сос и моркови",
     "base": "бързи нудли",
@@ -1210,7 +1210,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрая лапша"
   },
   {
-    "id": 24,
+    "id": 23,
     "source_id": "BR-C008",
     "name": "Испанска тортиля с картофи, лук и пушен пипер",
     "base": "испанска класика",
@@ -1243,7 +1243,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Tortilla española con patatas, cebolla y pimiento ahumado",
     "base_es": "clásicos españoles",
     "ingredients_es": "4 huevos, 450 g patatas, 1 cebolla grande, 4 cdas aceite de oliva, 1/2 cdta pimentón ahumado, 1/2 cdta sal, 1/4 cdta pimienta negra, 60 g ensalada verde",
-    "recipe_es": "<p>Sofríe las patatas y las cebollas lentamente en aceite de oliva.</p><p>Mezcla con los huevos batidos y vuelve a poner en la sartén.</p><p>Fríe por ambos lados hasta que estén cremosas por dentro.</p>",
+    "recipe_es": "<p>Cocine las papas y las cebollas lentamente en aceite de oliva.</p><p>Mezcle con los huevos batidos y vuelva a poner en la sartén.</p><p>Fría por ambos lados hasta que estén cremosas en el centro.</p>",
     "difficulty_es": "Media",
     "country_es": "España",
     "tag_es": "clásicos españoles",
@@ -1265,7 +1265,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Испанская классика"
   },
   {
-    "id": 25,
+    "id": 24,
     "source_id": "PB-C014",
     "name": "Бърза бобена яхния с царевица",
     "base": "лесна яхния",
@@ -1320,7 +1320,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простое рагу"
   },
   {
-    "id": 26,
+    "id": 25,
     "source_id": "BR-C009",
     "name": "Виетнамска оризова супа с гъби, джинджифил и билки",
     "base": "виетнамска купа",
@@ -1375,7 +1375,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Вьетнамская чашка"
   },
   {
-    "id": 27,
+    "id": 26,
     "source_id": "PB-C015",
     "name": "Зеленчукова супа с оризово фиде и бял боб",
     "base": "лесна супа",
@@ -1430,7 +1430,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой суп"
   },
   {
-    "id": 28,
+    "id": 27,
     "source_id": "BR-C010",
     "name": "Гръцка страпацада с домати, яйца и риган",
     "base": "гръцка закуска",
@@ -1485,7 +1485,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "греческий завтрак"
   },
   {
-    "id": 29,
+    "id": 28,
     "source_id": "PB-C016",
     "name": "Печен карфиол с картофи и къри",
     "base": "лесна тава",
@@ -1540,7 +1540,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простое блюдо в духовке"
   },
   {
-    "id": 30,
+    "id": 29,
     "source_id": "BR-C011",
     "name": "Перуанска киноа каша с какао, банан и амарант",
     "base": "андска закуска",
@@ -1595,7 +1595,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Андский завтрак"
   },
   {
-    "id": 31,
+    "id": 30,
     "source_id": "BR-C012",
     "name": "Скандинавска картофена закуска със сьомга, копър и краставица",
     "base": "северна закуска",
@@ -1650,7 +1650,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "северный завтрак"
   },
   {
-    "id": 32,
+    "id": 31,
     "source_id": "PB-C018",
     "name": "Топла салата с броколи, картофи и горчичен дресинг",
     "base": "топла салата",
@@ -1705,7 +1705,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тёплый салат"
   },
   {
-    "id": 33,
+    "id": 32,
     "source_id": "FF-C007",
     "name": "Виетнамска бун купа с оризови нудли, тофу и билки",
     "base": "виетнамска салатна купа",
@@ -1760,7 +1760,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Вьетнамский салат в миске"
   },
   {
-    "id": 34,
+    "id": 33,
     "source_id": "FF-C008",
     "name": "Мексиканска купа с черен боб, киноа, авокадо и лайм",
     "base": "мексиканска купа",
@@ -1815,7 +1815,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Мексиканский кубок"
   },
   {
-    "id": 35,
+    "id": 34,
     "source_id": "FF-C009",
     "name": "Японски насу денгаку с тамари и кафяв ориз",
     "base": "японски патладжан",
@@ -1870,7 +1870,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "японский баклажан"
   },
   {
-    "id": 36,
+    "id": 35,
     "source_id": "PB-C021",
     "name": "Шоколадов крем с тофу и банан",
     "base": "бърз десерт",
@@ -1925,7 +1925,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрый десерт"
   },
   {
-    "id": 37,
+    "id": 36,
     "source_id": "FF-C010",
     "name": "Ливанска муджадара с карамелизиран лук и зелена салата",
     "base": "левантийска леща",
@@ -1980,7 +1980,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Левантийская чечевица"
   },
   {
-    "id": 38,
+    "id": 37,
     "source_id": "FF-C011",
     "name": "Перуанско локро от тиква с киноа и кориандър",
     "base": "андска яхния",
@@ -2035,7 +2035,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Андское рагу"
   },
   {
-    "id": 39,
+    "id": 38,
     "source_id": "FF-C012",
     "name": "Грузинско лобио с орехи, кориандър и нар",
     "base": "грузински боб",
@@ -2090,7 +2090,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "грузинские бобы"
   },
   {
-    "id": 40,
+    "id": 39,
     "source_id": "BR-C013",
     "name": "Френска сока с хумус, печени чушки и рукола",
     "base": "средиземноморска закуска",
@@ -2145,7 +2145,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Средиземноморский завтрак"
   },
   {
-    "id": 41,
+    "id": 40,
     "source_id": "BR-C014",
     "name": "Турска супа от червена леща с лимон и мента",
     "base": "топла сутрешна супа",
@@ -2200,7 +2200,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "горячий утренний суп"
   },
   {
-    "id": 42,
+    "id": 41,
     "source_id": "BR-C015",
     "name": "Арепас с черен боб, авокадо и лайм",
     "base": "латиноамериканска закуска",
@@ -2230,7 +2230,7 @@ window.BREAKFAST_DATA = [
     "country_de": "Lateinamerika",
     "tag_de": "Lateinamerikanisches Frühstück",
     "description_es": "Arepas de maíz con frijoles negros picantes, aguacate cremoso y lima fresca.",
-    "name_es": "Arepas con frijoles negros, aguacate y lima",
+    "name_es": "Arepas con frijoles negros, aguacate y lima.",
     "base_es": "desayuno latinoamericano",
     "ingredients_es": "160 g masarepa, 220 ml agua tibia, 160 g frijoles negros, 1 aguacate, 1 lima, 1/2 cdta comino, 1/4 cebolla roja, 2 cdas cilantro, 1 cda aceite de oliva",
     "recipe_es": "<p>Mezcla la masarepa con agua y sal, dales forma de arepa y hornéalas.</p><p>Calienta los frijoles con comino.</p><p>Rellena con frijoles, aguacate, cebolla, lima y cilantro.</p>",
@@ -2255,7 +2255,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Латиноамериканский завтрак"
   },
   {
-    "id": 43,
+    "id": 42,
     "source_id": "BR-C016",
     "name": "Китайски конджи с тофу, джинджифил и зелен лук",
     "base": "азиатска оризова каша",
@@ -2280,7 +2280,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Chinesischer Reisbrei mit Tofu, Ingwer und Frühlingszwiebeln",
     "base_de": "Asiatischer Reisbrei",
     "ingredients_de": "90 g Jasminreis, 180 g Tofu, 20 g Ingwer, 2 Frühlingszwiebeln, 1 EL Tamari, 1 TL Sesamöl, 120 g Pilze, 1/4 TL weißer Pfeffer",
-    "recipe_de": "<p>Den Reis in reichlich Wasser kochen, bis ein cremiger Brei entsteht.</p><p>Den Tofu separat anbraten.</p><p>Pilze und Ingwer hinzufügen und mit Tamari, Zwiebeln und Sesamöl servieren.</p>",
+    "recipe_de": "<p>Den Reis in reichlich Wasser zu einem cremigen Brei kochen.</p><p>Den Tofu separat anbraten.</p><p>Pilze und Ingwer hinzufügen und mit Tamari, Zwiebeln und Sesamöl servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "China",
     "tag_de": "Asiatischer Reisbrei",
@@ -2288,7 +2288,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Gachas de arroz chinas con tofu, jengibre y cebolletas.",
     "base_es": "Gachas de arroz asiáticas",
     "ingredients_es": "90 g arroz jazmín, 180 g tofu, 20 g jengibre, 2 cebolletas, 1 cda tamari, 1 cdta aceite de sésamo, 120 g champiñones, 1/4 cdta pimienta blanca",
-    "recipe_es": "<p>Cueza el arroz en más agua hasta que se convierta en una papilla cremosa.</p><p>Fría el tofu por separado.</p><p>Añada los champiñones y el jengibre, y sirva con tamari, cebolla y aceite de sésamo.</p>",
+    "recipe_es": "<p>Cueza el arroz con más agua hasta que quede una papilla cremosa.</p><p>Fría el tofu por separado.</p><p>Añada los champiñones y el jengibre, y sirva con tamari, cebolla y aceite de sésamo.</p>",
     "difficulty_es": "Media",
     "country_es": "China",
     "tag_es": "Gachas de arroz asiáticas",
@@ -2310,7 +2310,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Азиатская рисовая каша"
   },
   {
-    "id": 44,
+    "id": 43,
     "source_id": "BR-C017",
     "name": "Овесени палачинки с банан, боровинки и тахан",
     "base": "сладка закуска",
@@ -2365,7 +2365,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "сладкая закуска"
   },
   {
-    "id": 45,
+    "id": 44,
     "source_id": "BR-C018",
     "name": "Българска качамак купа с гъби, праз и орехи",
     "base": "балканска закуска",
@@ -2420,7 +2420,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Балканский завтрак"
   },
   {
-    "id": 46,
+    "id": 45,
     "source_id": "FF-C013",
     "name": "Испанска ескаливада с бял боб и бадеми",
     "base": "каталунски зеленчуци",
@@ -2475,7 +2475,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "каталонские овощи"
   },
   {
-    "id": 47,
+    "id": 46,
     "source_id": "FF-C014",
     "name": "Индонезийски гадо-гадо с бадемово-лайм сос",
     "base": "индонезийска салата",
@@ -2530,7 +2530,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Индонезийский салат"
   },
   {
-    "id": 48,
+    "id": 47,
     "source_id": "FF-C015",
     "name": "Турски mercimek kofte с киноа, лимон и маруля",
     "base": "лещени кюфтенца",
@@ -2585,7 +2585,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "чечевичные фрикадельки"
   },
   {
-    "id": 49,
+    "id": 48,
     "source_id": "FF-C016",
     "name": "Мароканска харира с леща, нахут и ориз",
     "base": "мароканска супа",
@@ -2640,7 +2640,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Марокканский суп"
   },
   {
-    "id": 50,
+    "id": 49,
     "source_id": "FF-C017",
     "name": "Сицилианска капоната с нахут и кедрови ядки",
     "base": "сицилианска зеленчукова яхния",
@@ -2695,7 +2695,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Сицилийское овощное рагу"
   },
   {
-    "id": 51,
+    "id": 50,
     "source_id": "FF-C018",
     "name": "Шри Ланка дал с кокос, спанак и лайм",
     "base": "шриланкийска леща",
@@ -2750,7 +2750,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Шри-ланкийская чечевица"
   },
   {
-    "id": 52,
+    "id": 51,
     "source_id": "BR-C019",
     "name": "Тайвански дан бинг с оризова палачинка и тофу",
     "base": "тайванска закуска",
@@ -2805,7 +2805,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Тайваньский завтрак"
   },
   {
-    "id": 53,
+    "id": 52,
     "source_id": "BR-C020",
     "name": "Египетска таамия купа с боб, тахан и туршии",
     "base": "египетска закуска",
@@ -2834,7 +2834,7 @@ window.BREAKFAST_DATA = [
     "difficulty_de": "Mittel",
     "country_de": "Ägypten",
     "tag_de": "Ägyptisches Frühstück",
-    "description_es": "Falafels crujientes elaborados con habas, tahini, tomates, pepinos y verduras encurtidas.",
+    "description_es": "Falafel crujiente elaborado con habas, tahini, tomates, pepinos y verduras encurtidas.",
     "name_es": "Taamia bowl egipcio con frijoles, tahini y encurtidos.",
     "base_es": "Desayuno egipcio",
     "ingredients_es": "220 g habas remojadas, 25 g perejil, 25 g cilantro, 2 dientes de ajo, 1 cdta comino, 3 cdas tahini, 1 limón, 2 tomates, 1 pepino, 80 g encurtidos",
@@ -2850,17 +2850,17 @@ window.BREAKFAST_DATA = [
     "difficulty_fr": "Moyen",
     "country_fr": "Égypte",
     "tag_fr": "Petit-déjeuner égyptien",
-    "description_ru": "Хрустящие фалафели из бобов фава с тахини, помидорами, огурцами и маринованными овощами.",
+    "description_ru": "Хрустящий фалафель из бобов фава с тахини, помидорами, огурцами и маринованными овощами.",
     "name_ru": "Египетская таамия в миске с фасолью, тахини и соленьями.",
     "base_ru": "Египетский завтрак",
     "ingredients_ru": "220 г замоченных бобов фава, 25 г петрушки, 25 г кинзы, 2 зубчика чеснока, 1 ч. л. кумина, 3 ст. л. тахини, 1 лимон, 2 помидора, 1 огурец, 80 г солений",
-    "recipe_ru": "<p>Приправьте замоченные бобы травами и специями.</p><p>Сформируйте небольшие мии и запеките или обжарьте.</p><p>Подавайте с тахини, овощами и соленьями.</p>",
+    "recipe_ru": "<p>Приправьте замоченные бобы травами и специями.</p><p>Сформируйте из них небольшие мии и запеките или обжарьте.</p><p>Подавайте с тахини, овощами и соленьями.</p>",
     "difficulty_ru": "Средне",
     "country_ru": "Египет",
     "tag_ru": "Египетский завтрак"
   },
   {
-    "id": 54,
+    "id": 53,
     "source_id": "BR-C021",
     "name": "Шведска елдена каша с боровинки и кардамон",
     "base": "северна каша",
@@ -2893,7 +2893,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Gachas suecas de trigo sarraceno con arándanos y cardamomo.",
     "base_es": "gachas de avena del norte",
     "ingredients_es": "120 g trigo sarraceno, 100 g arándanos, 1/2 cdta cardamomo, 1 cda semillas de lino, 30 g avellanas, 320 ml leche vegetal, 1 cda sirope de arce, 1 cdta ralladura de limón",
-    "recipe_es": "<p>Hierve el trigo sarraceno con leche vegetal y cardamomo.</p><p>Añade algunos arándanos para que suelten su jugo.</p><p>Sirve con avellanas, semillas de lino y ralladura de limón.</p>",
+    "recipe_es": "<p>Hierve el trigo sarraceno con leche vegetal y cardamomo.</p><p>Añade algunos arándanos para que suelten su jugo.</p><p>Sirve con avellanas, linaza y ralladura de limón.</p>",
     "difficulty_es": "Fácil",
     "country_es": "Suecia",
     "tag_es": "gachas de avena del norte",
@@ -2915,7 +2915,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "северная каша"
   },
   {
-    "id": 55,
+    "id": 54,
     "source_id": "BR-C022",
     "name": "Колумбийски болон де верде с боб и авокадо",
     "base": "латино закуска",
@@ -2970,7 +2970,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Латинский завтрак"
   },
   {
-    "id": 56,
+    "id": 55,
     "source_id": "BR-C023",
     "name": "Левантийски хумус фатте без хляб с хрупкав нахут",
     "base": "левантийски brunch",
@@ -3008,7 +3008,7 @@ window.BREAKFAST_DATA = [
     "country_es": "Líbano",
     "tag_es": "brunch levantino",
     "description_fr": "Houmous chaud au citron, tahini, pois chiches croustillants, concombre et sumac.",
-    "name_fr": "Houmous levantin sans pain avec des pois chiches croustillants",
+    "name_fr": "Houmous levantin fatte sans pain avec des pois chiches croustillants",
     "base_fr": "Brunch levantin",
     "ingredients_fr": "260 g pois chiches, 3 c. à soupe tahini, 1 citron, 1 gousse d'ail, 2 c. à soupe huile d'olive, 1 concombre, 1 c. à café sumac, 1/2 c. à café cumin, 2 c. à soupe persil",
     "recipe_fr": "<p>Écrasez une partie des pois chiches avec du tahini, du citron et de l'ail.</p><p>Faites rôtir le reste des pois chiches avec du cumin.</p><p>Servez le houmous chaud avec du concombre, du sumac et de l'huile d'olive.</p>",
@@ -3025,7 +3025,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Левантийский бранч"
   },
   {
-    "id": 57,
+    "id": 56,
     "source_id": "BR-C024",
     "name": "Кенийска угали закуска със сукума уики и боб",
     "base": "източноафриканска закуска",
@@ -3080,7 +3080,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Восточноафриканский завтрак"
   },
   {
-    "id": 58,
+    "id": 57,
     "source_id": "BR-C025",
     "name": "Филипински чеснов ориз с тофу и атчара",
     "base": "филипинска закуска",
@@ -3135,7 +3135,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Филиппинский завтрак"
   },
   {
-    "id": 59,
+    "id": 58,
     "source_id": "BR-C026",
     "name": "Мароканска бадемова хрира каша с портокал",
     "base": "мароканска сладка закуска",
@@ -3190,7 +3190,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "марокканская сладкая закуска"
   },
   {
-    "id": 60,
+    "id": 59,
     "source_id": "BR-C027",
     "name": "Корейски нокду биндеток с мунг боб и кимчи",
     "base": "корейска палачинка",
@@ -3231,7 +3231,7 @@ window.BREAKFAST_DATA = [
     "name_fr": "Nokdu bindetok coréen aux haricots mungo et au kimchi",
     "base_fr": "crêpe coréenne",
     "ingredients_fr": "150 g haricots mungo, 30 g riz, 100 g pousses, 3 oignons verts, 120 g kimchi sans sauce de poisson, 1 c. à soupe tamari, 1 c. à café sésame, 1 c. à soupe vinaigre de riz",
-    "recipe_fr": "<p>Faites tremper les haricots mungo et le riz, puis réduisez-les en une pâte grossière.</p><p>Mélangez avec des germes et des oignons verts, faites cuire les crêpes et servez avec une sauce tamari-sésame.</p>",
+    "recipe_fr": "<p>Faites tremper les haricots mungo et le riz, puis réduisez-les en une pâte grossière.</p><p>Mélangez avec des germes et des oignons verts, faites cuire des crêpes et servez avec une sauce tamari-sésame.</p>",
     "difficulty_fr": "Moyen",
     "country_fr": "Corée",
     "tag_fr": "crêpe coréenne",
@@ -3245,7 +3245,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "корейский блинчик"
   },
   {
-    "id": 61,
+    "id": 60,
     "source_id": "BR-C028",
     "name": "Италианска панисе с розмарин, домати и маслини",
     "base": "лигурийска нахутена закуска",
@@ -3260,47 +3260,47 @@ window.BREAKFAST_DATA = [
     "tag": "лигурийска нахутена закуска",
     "description_en": "Golden roasted slices of chickpea polenta with rosemary, tomatoes and olives.",
     "name_en": "Italian Panisse with rosemary, tomatoes and olives",
-    "base_en": "Ligurian chickpea snack",
+    "base_en": "Ligurian chickpea breakfast",
     "ingredients_en": "120 g chickpea flour, 360 ml water, 1 tsp rosemary, 150 g cherry tomatoes, 60 g olives, 2 tbsp olive oil, 40 g arugula, 1/2 lemon",
     "recipe_en": "<p>Cook the chickpea flour with water until it becomes a thick polenta.</p><p>Cool, slice and bake the slices.</p><p>Serve with tomatoes, olives, arugula and lemon.</p>",
     "difficulty_en": "Medium",
     "country_en": "Italy",
-    "tag_en": "Ligurian chickpea snack",
+    "tag_en": "Ligurian chickpea breakfast",
     "description_de": "Goldbraun geröstete Scheiben Kichererbsenpolenta mit Rosmarin, Tomaten und Oliven.",
     "name_de": "Italienische Panisse mit Rosmarin, Tomaten und Oliven",
-    "base_de": "Ligurischer Kichererbsen-Snack",
+    "base_de": "Ligurisches Kichererbsenfrühstück",
     "ingredients_de": "120 g Kichererbsenmehl, 360 ml Wasser, 1 TL Rosmarin, 150 g Cherrytomaten, 60 g Oliven, 2 EL Olivenöl, 40 g Rucola, 1/2 Zitrone",
     "recipe_de": "<p>Kichererbsenmehl mit Wasser zu einem dicken Polenta-Teig kochen.</p><p>Abkühlen lassen, in Scheiben schneiden und backen.</p><p>Mit Tomaten, Oliven, Rucola und Zitrone servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Italien",
-    "tag_de": "Ligurischer Kichererbsen-Snack",
+    "tag_de": "Ligurisches Kichererbsenfrühstück",
     "description_es": "Rebanadas doradas de polenta de garbanzos asada con romero, tomates y aceitunas.",
-    "name_es": "Panisse italiano con romero, tomates y aceitunas",
-    "base_es": "Aperitivo de garbanzos de Liguria",
+    "name_es": "Panisse italiano con romero, tomates y aceitunas.",
+    "base_es": "desayuno ligur de garbanzos",
     "ingredients_es": "120 g harina de garbanzo, 360 ml agua, 1 cdta romero, 150 g tomates cherry, 60 g aceitunas, 2 cdas aceite de oliva, 40 g rúcula, 1/2 limón",
     "recipe_es": "<p>Cocine la harina de garbanzos con agua hasta obtener una polenta espesa.</p><p>Deje enfriar, corte en rodajas y hornee.</p><p>Sirva con tomates, aceitunas, rúcula y limón.</p>",
     "difficulty_es": "Media",
     "country_es": "Italia",
-    "tag_es": "Aperitivo de garbanzos de Liguria",
+    "tag_es": "desayuno ligur de garbanzos",
     "description_fr": "Tranches dorées et rôties de polenta aux pois chiches, romarin, tomates et olives.",
     "name_fr": "Panisse italienne au romarin, aux tomates et aux olives",
-    "base_fr": "collation de pois chiches ligure",
+    "base_fr": "petit-déjeuner ligure aux pois chiches",
     "ingredients_fr": "120 g farine de pois chiches, 360 ml eau, 1 c. à café romarin, 150 g tomates cerises, 60 g olives, 2 c. à soupe huile d'olive, 40 g roquette, 1/2 citron",
     "recipe_fr": "<p>Faites cuire la farine de pois chiches avec de l'eau jusqu'à obtenir une polenta épaisse.</p><p>Laissez refroidir, puis tranchez et faites cuire les tranches au four.</p><p>Servez avec des tomates, des olives, de la roquette et du citron.</p>",
     "difficulty_fr": "Moyen",
     "country_fr": "Italie",
-    "tag_fr": "collation de pois chiches ligure",
+    "tag_fr": "petit-déjeuner ligure aux pois chiches",
     "description_ru": "Обжаренные до золотистой корочки ломтики поленты из нута с розмарином, помидорами и оливками.",
     "name_ru": "Итальянский паниссе с розмарином, помидорами и оливками",
-    "base_ru": "Лигурийская закуска из нута",
+    "base_ru": "Лигурийский завтрак из нута",
     "ingredients_ru": "120 г нутовой муки, 360 мл воды, 1 ч. л. розмарина, 150 г помидоров черри, 60 г оливок, 2 ст. л. оливкового масла, 40 г рукколы, 1/2 лимона",
     "recipe_ru": "<p>Отварите нутовую муку с водой до получения густой поленты.</p><p>Остудите, нарежьте ломтиками и запеките.</p><p>Подавайте с помидорами, оливками, рукколой и лимоном.</p>",
     "difficulty_ru": "Средне",
     "country_ru": "Италия",
-    "tag_ru": "Лигурийская закуска из нута"
+    "tag_ru": "Лигурийский завтрак из нута"
   },
   {
-    "id": 62,
+    "id": 61,
     "source_id": "BR-C029",
     "name": "Бразилска тапиока с кокос, манго и лайм",
     "base": "тропическа закуска",
@@ -3355,7 +3355,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тропический завтрак"
   },
   {
-    "id": 63,
+    "id": 62,
     "source_id": "BR-C030",
     "name": "Полска просена каша с ябълка, мак и канела",
     "base": "централноевропейска каша",
@@ -3410,7 +3410,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Центральноевропейская каша"
   },
   {
-    "id": 64,
+    "id": 63,
     "source_id": "FF-C019",
     "name": "Малайзийска лакса с оризови нудли, тофу и кокос",
     "base": "югоизточноазиатска супа",
@@ -3465,7 +3465,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "суп Юго-Восточной Азии"
   },
   {
-    "id": 65,
+    "id": 64,
     "source_id": "FF-C020",
     "name": "Аржентинска салата от киноа, бял боб и чимичури",
     "base": "южноамериканска салата",
@@ -3520,7 +3520,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Южноамериканский салат"
   },
   {
-    "id": 66,
+    "id": 65,
     "source_id": "FF-C021",
     "name": "Ирански адaси с леща, сушен лайм и билки",
     "base": "персийска леща",
@@ -3575,7 +3575,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "персидская чечевица"
   },
   {
-    "id": 67,
+    "id": 66,
     "source_id": "FF-C022",
     "name": "Мексикански позоле верде с гъби и хомини",
     "base": "мексиканска супа",
@@ -3630,7 +3630,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Мексиканский суп"
   },
   {
-    "id": 68,
+    "id": 67,
     "source_id": "FF-C023",
     "name": "Сенегалско мафе с сладък картоф и фъстъчен сос",
     "base": "западноафриканска яхния",
@@ -3685,7 +3685,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Западноафриканское рагу"
   },
   {
-    "id": 69,
+    "id": 68,
     "source_id": "FF-C024",
     "name": "Френско рататуй с бял боб и босилек",
     "base": "провансалска класика",
@@ -3740,7 +3740,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Провансальская классика"
   },
   {
-    "id": 70,
+    "id": 69,
     "source_id": "FF-C025",
     "name": "Индийско баинган бхарта с просо и кориандър",
     "base": "печен патладжан",
@@ -3795,7 +3795,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запеченный баклажан"
   },
   {
-    "id": 71,
+    "id": 70,
     "source_id": "FF-C026",
     "name": "Кубински черен боб с ориз, портокал и кимион",
     "base": "карибска класика",
@@ -3850,7 +3850,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "карибская классика"
   },
   {
-    "id": 72,
+    "id": 71,
     "source_id": "FF-C027",
     "name": "Китайски мапо тофу с гъби и сечуански пипер",
     "base": "сечуанско тофу",
@@ -3905,7 +3905,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Сычуаньский тофу"
   },
   {
-    "id": 73,
+    "id": 72,
     "source_id": "FF-C028",
     "name": "Португалска фейжоада от бял боб, тиква и кейл",
     "base": "португалска бобена яхния",
@@ -3960,7 +3960,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Португальское рагу из фасоли"
   },
   {
-    "id": 74,
+    "id": 73,
     "source_id": "FF-C029",
     "name": "Израелска сабих купа с печен патладжан и амба",
     "base": "близкоизточна купа",
@@ -4015,7 +4015,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Кубок Ближнего Востока"
   },
   {
-    "id": 75,
+    "id": 74,
     "source_id": "FF-C030",
     "name": "Ямайско ital къри с нахут, калалу и кокос",
     "base": "карибско растително къри",
@@ -4070,7 +4070,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "карибское овощное карри"
   },
   {
-    "id": 76,
+    "id": 75,
     "source_id": "BR-C031",
     "name": "Австралийска сладка картофена рости с авокадо",
     "base": "модерен brunch",
@@ -4125,7 +4125,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "современный бранч"
   },
   {
-    "id": 77,
+    "id": 76,
     "source_id": "BR-C032",
     "name": "Сирийска мухамара купа с нахут и краставици",
     "base": "левантийска паста",
@@ -4142,15 +4142,15 @@ window.BREAKFAST_DATA = [
     "name_en": "Syrian muhammara bowl with chickpeas and cucumbers",
     "base_en": "Levantine pasta",
     "ingredients_en": "180 g roasted red peppers, 60 g walnuts, 220 g chickpeas, 1 tbsp pomegranate molasses, 1 lemon, 1/2 tsp cumin, 1 cucumber, 2 tbsp olive oil",
-    "recipe_en": "<p>Puree peppers, walnuts, lemon, cumin, and pomegranate molasses.</p><p>Serve with warm chickpeas, cucumber, and olive oil for a refreshing morning bowl.</p>",
+    "recipe_en": "<p>Blend peppers, walnuts, lemon, cumin, and pomegranate molasses.</p><p>Serve with warm chickpeas, cucumber, and olive oil for a refreshing morning bowl.</p>",
     "difficulty_en": "Easy",
     "country_en": "Lebanon",
     "tag_en": "Levantine pasta",
-    "description_de": "Geröstete Paprika, Walnüsse und Granatapfelmelasse, serviert mit Kichererbsen und frischen Gurken.",
+    "description_de": "Geschmack nach gerösteter Paprika, Walnüssen und Granatapfelmelasse, serviert mit Kichererbsen und frischen Gurken.",
     "name_de": "Syrische Muhammara-Schüssel mit Kichererbsen und Gurken",
     "base_de": "Levantische Pasta",
     "ingredients_de": "180 g geröstete rote Paprika, 60 g Walnüsse, 220 g Kichererbsen, 1 EL Granatapfelmelasse, 1 Zitrone, 1/2 TL Kreuzkümmel, 1 Gurke, 2 EL Olivenöl",
-    "recipe_de": "<p>Paprika, Walnüsse, Zitrone, Kreuzkümmel und Granatapfelmelasse pürieren.</p><p>Mit warmen Kichererbsen, Gurke und Olivenöl servieren – ein erfrischendes Frühstück.</p>",
+    "recipe_de": "<p>Paprika, Walnüsse, Zitrone, Kreuzkümmel und Granatapfelmelasse pürieren.</p><p>Mit warmen Kichererbsen, Gurke und Olivenöl servieren – ein erfrischendes Frühstück!</p>",
     "difficulty_de": "Einfach",
     "country_de": "Libanon",
     "tag_de": "Levantische Pasta",
@@ -4158,7 +4158,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Bol de muhammara sirio con garbanzos y pepinos",
     "base_es": "Pasta levantina",
     "ingredients_es": "180 g pimientos rojos asados, 60 g nueces, 220 g garbanzos, 1 cda melaza de granada, 1 limón, 1/2 cdta comino, 1 pepino, 2 cdas aceite de oliva",
-    "recipe_es": "<p>Tritura los pimientos, las nueces, el limón, el comino y la melaza de granada.</p><p>Sírvelo con garbanzos calientes, pepino y aceite de oliva para un desayuno refrescante.</p>",
+    "recipe_es": "<p>Mezcla pimientos, nueces, limón, comino y melaza de granada.</p><p>Sírvelo con garbanzos calientes, pepino y aceite de oliva para un desayuno refrescante.</p>",
     "difficulty_es": "Fácil",
     "country_es": "Líbano",
     "tag_es": "Pasta levantina",
@@ -4166,7 +4166,7 @@ window.BREAKFAST_DATA = [
     "name_fr": "Bol de muhammara syrien aux pois chiches et concombres",
     "base_fr": "pâtes levantines",
     "ingredients_fr": "180 g poivrons rouges grillés, 60 g noix, 220 g pois chiches, 1 c. à soupe mélasse de grenade, 1 citron, 1/2 c. à café cumin, 1 concombre, 2 c. à soupe huile d'olive",
-    "recipe_fr": "<p>Réduisez en purée les poivrons, les noix, le citron, le cumin et la mélasse de grenade.</p><p>Servez avec des pois chiches chauds, du concombre et de l'huile d'olive pour un bol matinal rafraîchissant.</p>",
+    "recipe_fr": "<p>Mélangez les poivrons, les noix, le citron, le cumin et la mélasse de grenade.</p><p>Servez avec des pois chiches chauds, du concombre et de l'huile d'olive pour un bol matinal rafraîchissant.</p>",
     "difficulty_fr": "Facile",
     "country_fr": "Liban",
     "tag_fr": "pâtes levantines",
@@ -4174,13 +4174,13 @@ window.BREAKFAST_DATA = [
     "name_ru": "Сирийская мухаммара с нутом и огурцами.",
     "base_ru": "Левантийская паста",
     "ingredients_ru": "180 г запеченного красного перца, 60 г грецких орехов, 220 г нута, 1 ст. л. гранатовой мелассы, 1 лимон, 1/2 ч. л. кумина, 1 огурец, 2 ст. л. оливкового масла",
-    "recipe_ru": "<p>Измельчите перец, грецкие орехи, лимон, тмин и гранатовый сироп.</p><p>Подавайте с теплым нутом, огурцом и оливковым маслом для освежающего утреннего блюда.</p>",
+    "recipe_ru": "<p>Смешайте перец, грецкие орехи, лимон, тмин и гранатовый сироп.</p><p>Подавайте с теплым нутом, огурцом и оливковым маслом для освежающего утреннего напитка.</p>",
     "difficulty_ru": "Легко",
     "country_ru": "Ливан",
     "tag_ru": "Левантийская паста"
   },
   {
-    "id": 78,
+    "id": 77,
     "source_id": "BR-C033",
     "name": "Японски онигири с едамаме, сусам и умебоши",
     "base": "японска закуска",
@@ -4235,7 +4235,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "японский завтрак"
   },
   {
-    "id": 79,
+    "id": 78,
     "source_id": "BR-C034",
     "name": "Мексиканска тамал купа с червен боб и салса роха",
     "base": "царевична закуска",
@@ -4260,7 +4260,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Mexikanische Tamale-Schüssel mit roten Bohnen und Salsa Roja",
     "base_de": "Maissnack",
     "ingredients_de": "140 g Masarepa oder Maisgrieß, 180 g rote Bohnen, 180 g Salsa Roja, 1 Avocado, 1 Limette, 1/2 TL Kreuzkümmel, 2 EL Koriander",
-    "recipe_de": "<p>Die Maisbasis einkochen lassen, bis sie dick und cremig ist.</p><p>Die Bohnen mit Kreuzkümmel erhitzen.</p><p>In einer Schüssel mit Salsa Roja, Avocado, Limette und Koriander anrichten.</p>",
+    "recipe_de": "<p>Die Maisbasis einkochen lassen, bis sie dickflüssig und cremig ist.</p><p>Die Bohnen mit Kreuzkümmel erhitzen.</p><p>Zusammen mit Salsa Roja, Avocado, Limette und Koriander in einer Schüssel anrichten.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Mexiko",
     "tag_de": "Maissnack",
@@ -4281,7 +4281,7 @@ window.BREAKFAST_DATA = [
     "country_fr": "Mexique",
     "tag_fr": "snack au maïs",
     "description_ru": "Нежная кукурузная полента с красной фасолью, сальсой роха, авокадо и лаймом.",
-    "name_ru": "Мексиканские тамале с красной фасолью и соусом сальса роха.",
+    "name_ru": "Мексиканская миска тамале с красной фасолью и сальсой роха.",
     "base_ru": "кукурузная закуска",
     "ingredients_ru": "140 г масарепы или кукурузной крупы, 180 г красной фасоли, 180 г сальсы роха, 1 авокадо, 1 лайм, 1/2 ч. л. кумина, 2 ст. л. кинзы",
     "recipe_ru": "<p>Варите кукурузную основу до загустения и кремообразного состояния.</p><p>Подогрейте фасоль с тмином.</p><p>Выложите в миску с сальсой роха, авокадо, лаймом и кинзой.</p>",
@@ -4290,7 +4290,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "кукурузная закуска"
   },
   {
-    "id": 80,
+    "id": 79,
     "source_id": "BR-C035",
     "name": "Индийски идли с доматено чътни и самбар",
     "base": "южноиндийска пара",
@@ -4345,7 +4345,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "южноиндийский паровоз"
   },
   {
-    "id": 81,
+    "id": 80,
     "source_id": "BR-C036",
     "name": "Тосканска риболита закуска с бял боб и кейл",
     "base": "италианска сутрешна супа",
@@ -4375,13 +4375,13 @@ window.BREAKFAST_DATA = [
     "country_de": "Italien",
     "tag_de": "Italienische Morgensuppe",
     "description_es": "Sopa espesa con alubias blancas, col rizada, tomate, romero y aceite de oliva.",
-    "name_es": "Desayuno toscano de ribollita con judías blancas y col rizada",
-    "base_es": "Sopa italiana de desayuno",
+    "name_es": "Desayuno toscano ribollita con judías blancas y col rizada",
+    "base_es": "sopa italiana de desayuno",
     "ingredients_es": "220 g alubias blancas, 120 g kale, 2 tomates, 1 zanahoria, 1 tallo de apio, 1 cebolla, 1 cdta romero, 2 dientes de ajo, 2 cdas aceite de oliva",
     "recipe_es": "<p>Sofríe las verduras con romero y ajo.</p><p>Agrega las judías, los tomates y el agua, y cocina a fuego lento hasta que espese.</p><p>Termina con aceite de oliva y pimienta negra.</p>",
     "difficulty_es": "Media",
     "country_es": "Italia",
-    "tag_es": "Sopa italiana de desayuno",
+    "tag_es": "sopa italiana de desayuno",
     "description_fr": "Soupe épaisse aux haricots blancs, chou frisé, tomates, romarin et huile d'olive.",
     "name_fr": "Petit-déjeuner toscan à la ribollita avec haricots blancs et chou frisé",
     "base_fr": "Soupe du matin italienne",
@@ -4400,7 +4400,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Итальянский утренний суп"
   },
   {
-    "id": 82,
+    "id": 81,
     "source_id": "BR-C037",
     "name": "Ганайско waakye с ориз, боб и пикантна салса",
     "base": "западноафриканска купа",
@@ -4455,7 +4455,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Кубок Западной Африки"
   },
   {
-    "id": 83,
+    "id": 82,
     "source_id": "FF-C067",
     "name": "Гръцка лещена супа с лимон и спанак",
     "base": "достъпна средиземноморска супа",
@@ -4510,7 +4510,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "доступный средиземноморский суп"
   },
   {
-    "id": 84,
+    "id": 83,
     "source_id": "BR-C038",
     "name": "Непалска гречана роти с картофи и доматен ачар",
     "base": "хималайска закуска",
@@ -4565,7 +4565,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Гималайский завтрак"
   },
   {
-    "id": 85,
+    "id": 84,
     "source_id": "FF-C068",
     "name": "Мексиканска купа с черен боб, сладък картоф и лайм",
     "base": "достъпна бобена купа",
@@ -4620,7 +4620,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "доступная миска с фасолью"
   },
   {
-    "id": 86,
+    "id": 85,
     "source_id": "BR-C039",
     "name": "Калифорнийска купа с киноа, темпе и ферментирали зеленчуци",
     "base": "модерна clean bowl",
@@ -4675,7 +4675,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "современная чистая миска"
   },
   {
-    "id": 87,
+    "id": 86,
     "source_id": "FF-C069",
     "name": "Виетнамска оризова салата с тофу, краставица и билки",
     "base": "свежа азиатска салата",
@@ -4730,7 +4730,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "свежий азиатский салат"
   },
   {
-    "id": 88,
+    "id": 87,
     "source_id": "BR-C040",
     "name": "Гръцка фасолада купа с лимон и целина",
     "base": "гръцка бобена супа",
@@ -4785,7 +4785,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "греческий фасолевый суп"
   },
   {
-    "id": 89,
+    "id": 88,
     "source_id": "BR-C041",
     "name": "Виетнамски банх куон с гъби и билки",
     "base": "оризови рулца",
@@ -4840,7 +4840,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовые рулеты"
   },
   {
-    "id": 90,
+    "id": 89,
     "source_id": "BR-C042",
     "name": "Етиопска теф каша с банан, сусам и бербере меджул",
     "base": "етиопска каша",
@@ -4889,13 +4889,13 @@ window.BREAKFAST_DATA = [
     "name_ru": "Эфиопская каша из теффа с бананом, кунжутом и бербере меджул",
     "base_ru": "Эфиопская каша",
     "ingredients_ru": "100 г тефа, 1 банан, 1 ст. л. кунжута, 3 финика меджул, 1/2 ч. л. корицы, 320 мл растительного молока, 1 щепотка бербере, 30 г грецких орехов",
-    "recipe_ru": "<p>Отварите тефф с растительным молоком и корицей.</p><p>Добавьте банан и нарезанные финики.</p><p>Подавайте с кунжутом, грецкими орехами и небольшим количеством бербере.</p>",
+    "recipe_ru": "<p>Отварите тефф на растительном молоке с корицей.</p><p>Добавьте банан и нарезанные финики.</p><p>Подавайте с кунжутом, грецкими орехами и небольшим количеством бербере.</p>",
     "difficulty_ru": "Легко",
     "country_ru": "Эфиопия",
     "tag_ru": "Эфиопская каша"
   },
   {
-    "id": 91,
+    "id": 90,
     "source_id": "FF-C031",
     "name": "Бирманска салата от оризови нудли, нахутено тофу и лайм",
     "base": "бирманска салата",
@@ -4950,7 +4950,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Бирманский салат"
   },
   {
-    "id": 92,
+    "id": 91,
     "source_id": "FF-C032",
     "name": "Нигерийски ориз jollof с черноок боб и зеленчуци",
     "base": "западноафрикански ориз",
@@ -5005,7 +5005,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рис Западной Африки"
   },
   {
-    "id": 93,
+    "id": 92,
     "source_id": "FF-C033",
     "name": "Турска имам баялдъ с бобена салата",
     "base": "османски патладжан",
@@ -5060,7 +5060,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Османский баклажан"
   },
   {
-    "id": 94,
+    "id": 93,
     "source_id": "FF-C034",
     "name": "Тайландска салата лааб с гъби, оризов прах и мента",
     "base": "тайландска салата",
@@ -5115,7 +5115,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тайский салат"
   },
   {
-    "id": 95,
+    "id": 94,
     "source_id": "FF-C035",
     "name": "Хавайска поке купа с диня, едамаме и кафяв ориз",
     "base": "растително поке",
@@ -5170,7 +5170,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощной поке"
   },
   {
-    "id": 96,
+    "id": 95,
     "source_id": "FF-C036",
     "name": "Унгарски лечо с боб, чушки и пушен пипер",
     "base": "централноевропейска яхния",
@@ -5225,7 +5225,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Центральноевропейское рагу"
   },
   {
-    "id": 97,
+    "id": 96,
     "source_id": "FF-C037",
     "name": "Пакистански алоо чоле с тамаринд и кориандър",
     "base": "пикантен нахут",
@@ -5280,7 +5280,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "острый нут"
   },
   {
-    "id": 98,
+    "id": 97,
     "source_id": "FF-C038",
     "name": "Баска пиперада с нахут и печени чушки",
     "base": "баски зеленчуци",
@@ -5335,7 +5335,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Овощи по-баскски"
   },
   {
-    "id": 99,
+    "id": 98,
     "source_id": "FF-C039",
     "name": "Камбоджански амок с тофу, тиква и бананов лист",
     "base": "кокосово къри на пара",
@@ -5390,7 +5390,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "паровое кокосовое карри"
   },
   {
-    "id": 100,
+    "id": 99,
     "source_id": "FF-C040",
     "name": "Руски винегрет с боб, цвекло и кисели краставички",
     "base": "източноевропейска салата",
@@ -5445,7 +5445,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "восточноевропейский салат"
   },
   {
-    "id": 101,
+    "id": 100,
     "source_id": "FF-C041",
     "name": "Палестински мусахан с карфиол, сумак и бадеми",
     "base": "сумак карфиол",
@@ -5500,7 +5500,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "сумах цветная капуста"
   },
   {
-    "id": 102,
+    "id": 101,
     "source_id": "FF-C042",
     "name": "Чилийска поротос гранадос с тиква и босилек",
     "base": "чилийска яхния",
@@ -5555,7 +5555,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Чилийское рагу"
   },
   {
-    "id": 103,
+    "id": 102,
     "source_id": "BR-C043",
     "name": "Индонезийски bubur manado с тиква, царевица и спанак",
     "base": "индонезийска оризова каша",
@@ -5610,7 +5610,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Индонезийская рисовая каша"
   },
   {
-    "id": 104,
+    "id": 103,
     "source_id": "BR-C044",
     "name": "Сомалийска canjeero с лещен сос и банан",
     "base": "източноафриканска палачинка",
@@ -5665,7 +5665,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Восточноафриканский блин"
   },
   {
-    "id": 105,
+    "id": 104,
     "source_id": "BR-C045",
     "name": "Критска нахутена салата с портокал и маслини",
     "base": "средиземноморска закуска",
@@ -5698,7 +5698,7 @@ window.BREAKFAST_DATA = [
     "name_es": "Ensalada cretense de garbanzos con naranja y aceitunas",
     "base_es": "desayuno mediterráneo",
     "ingredients_es": "240 g garbanzos, 1 naranja, 60 g aceitunas, 1 pepino, 1/4 cebolla roja, 1 cdta orégano, 1 limón, 2 cdas aceite de oliva, 2 cdas perejil",
-    "recipe_es": "<p>Mezcla los garbanzos con naranja, aceitunas y pepino.</p><p>Prepara una vinagreta con limón, aceite de oliva y orégano.</p><p>Deja reposar durante 10 minutos para que se infusionen los sabores.</p>",
+    "recipe_es": "<p>Mezcla los garbanzos con naranja, aceitunas y pepino.</p><p>Prepara una vinagreta con limón, aceite de oliva y orégano.</p><p>Deja reposar durante 10 minutos para que se infusionen.</p>",
     "difficulty_es": "Fácil",
     "country_es": "Mediterráneo",
     "tag_es": "desayuno mediterráneo",
@@ -5720,7 +5720,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Средиземноморский завтрак"
   },
   {
-    "id": 106,
+    "id": 105,
     "source_id": "BR-C046",
     "name": "Канадска див ориз каша с круша и пекани",
     "base": "северноамериканска каша",
@@ -5766,7 +5766,7 @@ window.BREAKFAST_DATA = [
     "country_fr": "Canada",
     "tag_fr": "Porridge nord-américain",
     "description_ru": "Дикий рис с грушей, пеканом, корицей и кленовым сиропом.",
-    "name_ru": "Канадская каша из дикого риса с грушей и пеканом.",
+    "name_ru": "Канадская каша из дикого риса с грушей и пеканом",
     "base_ru": "Североамериканская каша",
     "ingredients_ru": "120 г дикого риса, 1 груша, 30 г пекана, 1/2 ч. л. корицы, 1 ст. л. кленового сиропа, 320 мл растительного молока, 1/2 ч. л. ванили, 1 щепотка соли",
     "recipe_ru": "<p>Отварите дикий рис до полуготовности.</p><p>Добавьте растительное молоко, грушу и корицу.</p><p>Подавайте с орехами пекан и кленовым сиропом.</p>",
@@ -5775,7 +5775,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Североамериканская каша"
   },
   {
-    "id": 107,
+    "id": 106,
     "source_id": "BR-C047",
     "name": "Арменска лещена кюфта с орехи и нар",
     "base": "кавказка закуска",
@@ -5830,7 +5830,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Кавказский завтрак"
   },
   {
-    "id": 108,
+    "id": 107,
     "source_id": "BR-C048",
     "name": "Перуански тамал от киноа, царевица и жълт чили",
     "base": "андска закуска",
@@ -5885,7 +5885,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Андский завтрак"
   },
   {
-    "id": 109,
+    "id": 108,
     "source_id": "BR-C049",
     "name": "Лаоски лепкав ориз с кокос, манго и черен сусам",
     "base": "азиатска сладка закуска",
@@ -5940,7 +5940,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Азиатская сладкая закуска"
   },
   {
-    "id": 110,
+    "id": 109,
     "source_id": "BR-C050",
     "name": "Португалска супа caldo verde с бял боб и кейл",
     "base": "лека сутрешна супа",
@@ -5957,7 +5957,7 @@ window.BREAKFAST_DATA = [
     "name_en": "Portuguese caldo verde soup with white beans and kale",
     "base_en": "light morning soup",
     "ingredients_en": "350 g potatoes, 180 g white beans, 120 g kale, 1 onion, 2 garlic cloves, 2 tbsp olive oil, 1 lemon, 1/4 tsp black pepper",
-    "recipe_en": "<p>Boil the potatoes with onion and garlic, add beans and partially puree.</p><p>Add thinly sliced ​​kale and finish with olive oil and lemon.</p>",
+    "recipe_en": "<p>Boil the potatoes with onion and garlic, add the beans and partially puree.</p><p>Add thinly sliced ​​kale and finish with olive oil and lemon.</p>",
     "difficulty_en": "Medium",
     "country_en": "Portugal",
     "tag_en": "light morning soup",
@@ -5969,7 +5969,7 @@ window.BREAKFAST_DATA = [
     "difficulty_de": "Mittel",
     "country_de": "Portugal",
     "tag_de": "leichte Morgensuppe",
-    "description_es": "Sopa aterciopelada de patatas y judías con col rizada, ajo y aceite de oliva.",
+    "description_es": "Sopa cremosa de patatas y judías con col rizada, ajo y aceite de oliva.",
     "name_es": "Sopa portuguesa de caldo verde con judías blancas y col rizada",
     "base_es": "sopa ligera de desayuno",
     "ingredients_es": "350 g patatas, 180 g alubias blancas, 120 g kale, 1 cebolla, 2 dientes de ajo, 2 cdas aceite de oliva, 1 limón, 1/4 cdta pimienta negra",
@@ -5995,7 +5995,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "легкий утренний суп"
   },
   {
-    "id": 111,
+    "id": 110,
     "source_id": "BR-C051",
     "name": "Грузински мчади с лобио и кориандър",
     "base": "кавказка царевична закуска",
@@ -6050,7 +6050,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Кавказская кукурузная закуска"
   },
   {
-    "id": 112,
+    "id": 111,
     "source_id": "BR-C052",
     "name": "Шри Ланка string hoppers с кокосов самбол и дал",
     "base": "оризови нудли на пара",
@@ -6067,7 +6067,7 @@ window.BREAKFAST_DATA = [
     "name_en": "Sri Lankan string hoppers with coconut sambol and dal",
     "base_en": "steamed rice noodles",
     "ingredients_en": "120 g rice flour, 160 g red lentils, 60 g coconut, 1 lime, 1 chili, 8 curry leaves, 1/2 tsp turmeric, 1 onion",
-    "recipe_en": "<p>Make string hoppers from rice batter or use rice noodles.</p><p>Cook dal with turmeric and curry leaves.</p><p>Serve with coconut sambol.</p>",
+    "recipe_en": "<p>Make string hoppers from rice dough or use rice noodles.</p><p>Cook dal with turmeric and curry leaves.</p><p>Serve with coconut sambol.</p>",
     "difficulty_en": "Hard",
     "country_en": "Sri Lanka",
     "tag_en": "steamed rice noodles",
@@ -6083,7 +6083,7 @@ window.BREAKFAST_DATA = [
     "name_es": "String hoppers de Sri Lanka con sambol de coco y dal",
     "base_es": "fideos de arroz al vapor",
     "ingredients_es": "120 g harina de arroz, 160 g lentejas rojas, 60 g coco, 1 lima, 1 chile, 8 hojas de curry, 1/2 cdta cúrcuma, 1 cebolla",
-    "recipe_es": "<p>Prepara fideos de arroz o dales a los fideos.</p><p>Cocina las lentejas con cúrcuma y hojas de curry.</p><p>Sírvelas con sambol de coco.</p>",
+    "recipe_es": "<p>Prepara fideos de arroz o fideos de arroz.</p><p>Cocina las lentejas con cúrcuma y hojas de curry.</p><p>Sírvelas con sambol de coco.</p>",
     "difficulty_es": "Difícil",
     "country_es": "Sri Lanka",
     "tag_es": "fideos de arroz al vapor",
@@ -6091,7 +6091,7 @@ window.BREAKFAST_DATA = [
     "name_fr": "String hoppers sri-lankais avec sambol à la noix de coco et dal",
     "base_fr": "nouilles de riz cuites à la vapeur",
     "ingredients_fr": "120 g farine de riz, 160 g lentilles corail, 60 g noix de coco, 1 citron vert, 1 piment, 8 feuilles de curry, 1/2 c. à café curcuma, 1 oignon",
-    "recipe_fr": "<p>Préparez des string hoppers avec de la pâte à riz ou utilisez des nouilles de riz.</p><p>Cuisinez le dal avec du curcuma et des feuilles de curry.</p><p>Servez avec du sambol à la noix de coco.</p>",
+    "recipe_fr": "<p>Préparez des string hoppers avec de la pâte de riz ou utilisez des nouilles de riz.</p><p>Cuisinez le dal avec du curcuma et des feuilles de curry.</p><p>Servez avec du sambol à la noix de coco.</p>",
     "difficulty_fr": "Difficile",
     "country_fr": "Sri Lanka",
     "tag_fr": "nouilles de riz cuites à la vapeur",
@@ -6099,13 +6099,13 @@ window.BREAKFAST_DATA = [
     "name_ru": "Шри-ланкийские рисовые лепешки с кокосовым самболом и далом",
     "base_ru": "отварная рисовая лапша",
     "ingredients_ru": "120 г рисовой муки, 160 г красной чечевицы, 60 г кокоса, 1 лайм, 1 чили, 8 листьев карри, 1/2 ч. л. куркумы, 1 луковица",
-    "recipe_ru": "<p>Приготовьте рисовую лапшу или рисовые лепешки (стринг хопперс).</p><p>Приготовьте дал с куркумой и листьями карри.</p><p>Подавайте с кокосовым самболом.</p>",
+    "recipe_ru": "<p>Приготовьте рисовые лепешки (стринг хопперс) из рисового теста или используйте рисовую лапшу.</p><p>Приготовьте дал с куркумой и листьями карри.</p><p>Подавайте с кокосовым самболом.</p>",
     "difficulty_ru": "Сложно",
     "country_ru": "Шри-Ланка",
     "tag_ru": "отварная рисовая лапша"
   },
   {
-    "id": 113,
+    "id": 112,
     "source_id": "BR-C053",
     "name": "Мароканска zaalouk купа с яйчен заместител от нахут",
     "base": "магребски brunch",
@@ -6160,7 +6160,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бранч в Магрибе"
   },
   {
-    "id": 114,
+    "id": 113,
     "source_id": "BR-C054",
     "name": "Българска бобена разядка с печен пипер и орехи",
     "base": "балканска разядка",
@@ -6215,7 +6215,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Балканская закуска"
   },
   {
-    "id": 115,
+    "id": 114,
     "source_id": "FF-C043",
     "name": "Кенийско гитери с царевица, боб и авокадо",
     "base": "източноафриканска купа",
@@ -6270,7 +6270,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Кубок Восточной Африки"
   },
   {
-    "id": 116,
+    "id": 115,
     "source_id": "FF-C044",
     "name": "Корейско доенджанг чиге с тофу и тиквичка",
     "base": "ферментирала корейска супа",
@@ -6325,7 +6325,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ферментированный корейский суп"
   },
   {
-    "id": 117,
+    "id": 116,
     "source_id": "FF-C045",
     "name": "Италианска минестроне с боб борлоти и песто без сирене",
     "base": "италианска супа",
@@ -6380,7 +6380,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Итальянский суп"
   },
   {
-    "id": 118,
+    "id": 117,
     "source_id": "FF-C046",
     "name": "Мароканска салата от моркови, нахут и хариса",
     "base": "магребска салата",
@@ -6435,7 +6435,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Магрибский салат"
   },
   {
-    "id": 119,
+    "id": 118,
     "source_id": "FF-C047",
     "name": "Индийско rajma с червен боб и кафяв ориз",
     "base": "северноиндийски боб",
@@ -6490,7 +6490,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Северо-индийские бобы"
   },
   {
-    "id": 120,
+    "id": 119,
     "source_id": "FF-C048",
     "name": "Мексиканско пипиан верде с тиквени семки и зеленчуци",
     "base": "семков зелен сос",
@@ -6545,7 +6545,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "зеленый соус с семенами"
   },
   {
-    "id": 121,
+    "id": 120,
     "source_id": "FF-C049",
     "name": "Филипински munggo guisado със спанак и домати",
     "base": "мунг боб яхния",
@@ -6600,7 +6600,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тушеное мясо из бобов мунг"
   },
   {
-    "id": 122,
+    "id": 121,
     "source_id": "FF-C050",
     "name": "Полска бигос версия с гъби, кисело зеле и сливи",
     "base": "източноевропейска яхния",
@@ -6655,7 +6655,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Восточноевропейское рагу"
   },
   {
-    "id": 123,
+    "id": 122,
     "source_id": "FF-C051",
     "name": "Гръцка салата от леща, каперси и печено цвекло",
     "base": "средиземноморска леща",
@@ -6710,7 +6710,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "средиземноморская чечевица"
   },
   {
-    "id": 124,
+    "id": 123,
     "source_id": "FF-C052",
     "name": "Туниска шакшука от нахут и тиквички без яйце",
     "base": "северноафрикански тиган",
@@ -6765,7 +6765,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Североафриканская сковорода"
   },
   {
-    "id": 125,
+    "id": 124,
     "source_id": "FF-C053",
     "name": "Бразилска moqueca с банан, палмово сърце и кокос",
     "base": "бахийско кокосово ястие",
@@ -6820,7 +6820,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Баийское блюдо из кокоса"
   },
   {
-    "id": 126,
+    "id": 125,
     "source_id": "FF-C054",
     "name": "Китайска салата от черен ориз, едамаме и портокал",
     "base": "азиатска зърнена салата",
@@ -6875,7 +6875,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Азиатский салат из злаков"
   },
   {
-    "id": 127,
+    "id": 126,
     "source_id": "FF-C055",
     "name": "Овесени палачинки с банан и тахан",
     "base": "лесна закуска",
@@ -6930,7 +6930,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой завтрак"
   },
   {
-    "id": 128,
+    "id": 127,
     "source_id": "BR-C176",
     "name": "Шриланкски яйчени хопъри с кокосов самбол и дал",
     "base": "шриланкска оризова закуска",
@@ -6985,7 +6985,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "шри-ланкийский рисовый завтрак"
   },
   {
-    "id": 129,
+    "id": 128,
     "source_id": "FF-C056",
     "name": "Оризова каша с ябълка, канела и орехи",
     "base": "домашна каша",
@@ -7040,7 +7040,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "домашняя каша"
   },
   {
-    "id": 130,
+    "id": 129,
     "source_id": "FF-C057",
     "name": "Тост от сладък картоф с авокадо и домат",
     "base": "без хляб",
@@ -7095,7 +7095,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "без хлеба"
   },
   {
-    "id": 131,
+    "id": 130,
     "source_id": "FF-C058",
     "name": "Солена елда с гъби и спанак",
     "base": "солена каша",
@@ -7150,7 +7150,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "соленая каша"
   },
   {
-    "id": 132,
+    "id": 131,
     "source_id": "FF-C059",
     "name": "Леща яхния с моркови и домати",
     "base": "евтина тенджера",
@@ -7205,7 +7205,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "дешевая кастрюля"
   },
   {
-    "id": 133,
+    "id": 132,
     "source_id": "FF-C060",
     "name": "Ориз с нахут, лимон и магданоз",
     "base": "бърза купа",
@@ -7260,7 +7260,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрая миска"
   },
   {
-    "id": 134,
+    "id": 133,
     "source_id": "FF-C061",
     "name": "Картофена тава с броколи и чеснов тахан",
     "base": "тава за вечеря",
@@ -7315,7 +7315,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "поднос с ужином"
   },
   {
-    "id": 135,
+    "id": 134,
     "source_id": "FF-C062",
     "name": "Бобена салата с печени чушки и червен лук",
     "base": "българска салата",
@@ -7370,7 +7370,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Болгарский салат"
   },
   {
-    "id": 136,
+    "id": 135,
     "source_id": "FF-C063",
     "name": "Паста от царевица с доматен сос и маслини",
     "base": "бърза паста",
@@ -7425,7 +7425,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрая паста"
   },
   {
-    "id": 137,
+    "id": 136,
     "source_id": "FF-C064",
     "name": "Крем супа от моркови, джинджифил и кокос",
     "base": "крем супа",
@@ -7480,7 +7480,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "крем-суп"
   },
   {
-    "id": 138,
+    "id": 137,
     "source_id": "FF-C065",
     "name": "Просо табуле с краставица, домат и мента",
     "base": "безглутеново табуле",
@@ -7535,7 +7535,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "табуле без глютена"
   },
   {
-    "id": 139,
+    "id": 138,
     "source_id": "FF-C066",
     "name": "Печени ябълки с орехи и канела",
     "base": "лесен десерт",
@@ -7590,7 +7590,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой десерт"
   },
   {
-    "id": 140,
+    "id": 139,
     "source_id": "PB-C022",
     "name": "Кокосов дал от червена леща със спанак",
     "base": "индийско ястие",
@@ -7645,7 +7645,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ужин в индийском стиле"
   },
   {
-    "id": 141,
+    "id": 140,
     "source_id": "PB-C023",
     "name": "Марокански нахут с тиква и киноа",
     "base": "мароканско ястие",
@@ -7700,7 +7700,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ужин в марокканском стиле"
   },
   {
-    "id": 142,
+    "id": 141,
     "source_id": "PB-C024",
     "name": "Полента с рагу от гъби и бял боб",
     "base": "италианско ястие",
@@ -7755,7 +7755,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ужин в итальянском стиле"
   },
   {
-    "id": 143,
+    "id": 142,
     "source_id": "PB-C025",
     "name": "Такос със сладък картоф и черен боб",
     "base": "мексиканско ястие",
@@ -7810,7 +7810,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "обед в мексиканском стиле"
   },
   {
-    "id": 144,
+    "id": 143,
     "source_id": "PB-C026",
     "name": "Гръцки гигантски боб в доматен сос",
     "base": "гръцко ястие",
@@ -7865,7 +7865,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "греческое запечённое блюдо"
   },
   {
-    "id": 145,
+    "id": 144,
     "source_id": "PB-C027",
     "name": "Виетнамска салата с оризови нудъли и тофу",
     "base": "виетнамско ястие",
@@ -7920,7 +7920,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "обед во вьетнамском стиле"
   },
   {
-    "id": 146,
+    "id": 145,
     "source_id": "PB-C028",
     "name": "Индийско къри с нахут и спанак",
     "base": "индийско ястие",
@@ -7975,7 +7975,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийский ужин"
   },
   {
-    "id": 147,
+    "id": 146,
     "source_id": "PB-C029",
     "name": "Оризова купа с мисо патладжан и едамаме",
     "base": "японско ястие",
@@ -8030,7 +8030,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "японская рисовая чаша"
   },
   {
-    "id": 148,
+    "id": 147,
     "source_id": "PB-C030",
     "name": "Пълнени чушки с киноа, леща и тиквички",
     "base": "средиземноморско ястие",
@@ -8085,7 +8085,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "средиземноморский ужин"
   },
   {
-    "id": 149,
+    "id": 148,
     "source_id": "PB-C031",
     "name": "Крем супа от печен карфиол и бял боб",
     "base": "супа",
@@ -8140,7 +8140,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "крем-суп"
   },
   {
-    "id": 150,
+    "id": 149,
     "source_id": "PB-C032",
     "name": "Печени картофи с броколи и лимонов крем от бял боб",
     "base": "печено ястие",
@@ -8195,7 +8195,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запечённое блюдо"
   },
   {
-    "id": 151,
+    "id": 150,
     "source_id": "PB-C033",
     "name": "Испанска яхния с нахут, картофи и спанак",
     "base": "испанско ястие",
@@ -8250,7 +8250,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "испанское рагу"
   },
   {
-    "id": 152,
+    "id": 151,
     "source_id": "PB-C034",
     "name": "Кремообразно просо с гъби, грах и спанак",
     "base": "ястие с просо",
@@ -8305,7 +8305,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блюдо из пшена"
   },
   {
-    "id": 153,
+    "id": 152,
     "source_id": "PB-C035",
     "name": "Печени лодки от тиквички с леща и домати",
     "base": "печено ястие",
@@ -8360,7 +8360,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запечённое блюдо"
   },
   {
-    "id": 154,
+    "id": 153,
     "source_id": "PB-C036",
     "name": "Топла картофена салата със зелен фасул и бял боб",
     "base": "топла салата",
@@ -8415,7 +8415,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тёплый салат"
   },
   {
-    "id": 155,
+    "id": 154,
     "source_id": "PB-C037",
     "name": "Елда с печена тиква, гъби и спанак",
     "base": "ястие с елда",
@@ -8470,7 +8470,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блюдо из гречки"
   },
   {
-    "id": 156,
+    "id": 155,
     "source_id": "PB-C038",
     "name": "Зелеви сарми с ориз и леща в доматен сос",
     "base": "домашно ястие",
@@ -8525,7 +8525,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "домашнее блюдо"
   },
   {
-    "id": 157,
+    "id": 156,
     "source_id": "PB-C039",
     "name": "Оризови нудъли с тофу, броколи и джинджифил",
     "base": "азиатско ястие",
@@ -8580,7 +8580,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "азиатская лапша"
   },
   {
-    "id": 158,
+    "id": 157,
     "source_id": "PB-C040",
     "name": "Лещен рулет с моркови и доматена глазура",
     "base": "печено ястие",
@@ -8635,7 +8635,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запечённое блюдо"
   },
   {
-    "id": 159,
+    "id": 158,
     "source_id": "PB-C041",
     "name": "Печени карфиолени стекове с пюре от бял боб",
     "base": "зеленчуково ястие",
@@ -8690,7 +8690,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощное блюдо"
   },
   {
-    "id": 160,
+    "id": 159,
     "source_id": "PB-C042",
     "name": "Бразилска яхния с черен боб и тиква",
     "base": "бобова яхния",
@@ -8745,7 +8745,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "фасолевое рагу"
   },
   {
-    "id": 161,
+    "id": 160,
     "source_id": "PB-C043",
     "name": "Печен ориз с броколи, бял боб и лимон",
     "base": "печен ориз",
@@ -8800,7 +8800,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запечённый рис"
   },
   {
-    "id": 162,
+    "id": 161,
     "source_id": "PB-C044",
     "name": "Кюфтета от цвекло и леща с топла картофена салата",
     "base": "зеленчукови кюфтета",
@@ -8855,7 +8855,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощные котлеты"
   },
   {
-    "id": 163,
+    "id": 162,
     "source_id": "PB-C045",
     "name": "Пълнени чушки с киноа, нахут и тиквички",
     "base": "пълнени зеленчуци",
@@ -8910,7 +8910,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "фаршированные овощи"
   },
   {
-    "id": 164,
+    "id": 163,
     "source_id": "PB-C046",
     "name": "Пилаф от просо с грах, моркови и бадеми",
     "base": "пилаф",
@@ -8965,7 +8965,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "плов"
   },
   {
-    "id": 165,
+    "id": 164,
     "source_id": "PB-C047",
     "name": "Ямайски кокосов ориз с червен боб и печен плантан",
     "base": "карибско ястие",
@@ -9020,7 +9020,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "карибское блюдо"
   },
   {
-    "id": 166,
+    "id": 165,
     "source_id": "PB-C048",
     "name": "Фонио с яхния от бамя, черноок боб и батат",
     "base": "западноафриканско ястие",
@@ -9075,7 +9075,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "западноафриканское блюдо"
   },
   {
-    "id": 167,
+    "id": 166,
     "source_id": "PB-C049",
     "name": "Картофи с бял боб, артишок и лимон на тиган",
     "base": "ястие на тиган",
@@ -9130,7 +9130,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блюдо на сковороде"
   },
   {
-    "id": 168,
+    "id": 167,
     "source_id": "PB-C050",
     "name": "Кюфтета от батат, нахут и киноа със зелева салата",
     "base": "растителни кюфтета",
@@ -9185,7 +9185,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "растительные котлеты"
   },
   {
-    "id": 169,
+    "id": 168,
     "source_id": "PB-C051",
     "name": "Полента с печена червена чушка, черна леща и резене",
     "base": "италианско ястие",
@@ -9240,7 +9240,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "итальянское блюдо"
   },
   {
-    "id": 170,
+    "id": 169,
     "source_id": "PB-C052",
     "name": "Индийски лимонов ориз с фъстъци и зелен фасул",
     "base": "индийски ориз",
@@ -9295,7 +9295,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийский рис"
   },
   {
-    "id": 171,
+    "id": 170,
     "source_id": "PB-C053",
     "name": "Турска яхния с тиквички, нахут, домати и копър",
     "base": "зеленчукова яхния",
@@ -9350,7 +9350,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощное рагу"
   },
   {
-    "id": 172,
+    "id": 171,
     "source_id": "PB-C054",
     "name": "Ди сан сян с патладжан, картофи и зелена чушка",
     "base": "китайско ястие",
@@ -9405,7 +9405,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "китайское блюдо"
   },
   {
-    "id": 173,
+    "id": 172,
     "source_id": "PB-C055",
     "name": "Перуански пълнени картофени кюфтета с леща",
     "base": "перуанско ястие",
@@ -9460,7 +9460,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "перуанское блюдо"
   },
   {
-    "id": 174,
+    "id": 173,
     "source_id": "PB-C056",
     "name": "Филипинска яхния от мунг с тиква и спанак",
     "base": "бобова яхния",
@@ -9515,7 +9515,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бобовое рагу"
   },
   {
-    "id": 175,
+    "id": 174,
     "source_id": "PB-C057",
     "name": "Зеленчуково касуле с бял боб и кореноплодни",
     "base": "френско ястие",
@@ -9570,7 +9570,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "французское блюдо"
   },
   {
-    "id": 176,
+    "id": 175,
     "source_id": "PB-C058",
     "name": "Марокански тажин с моркови, нахут и просо",
     "base": "марокански тажин",
@@ -9625,7 +9625,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тажин"
   },
   {
-    "id": 177,
+    "id": 176,
     "source_id": "PB-C059",
     "name": "Немски картофи с кисело зеле, бял боб и ябълка",
     "base": "немско ястие",
@@ -9680,7 +9680,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "немецкое блюдо"
   },
   {
-    "id": 178,
+    "id": 177,
     "source_id": "PB-C060",
     "name": "Тайландски ананасов ориз с тофу и кашу",
     "base": "тайландски ориз",
@@ -9735,7 +9735,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тайский рис"
   },
   {
-    "id": 179,
+    "id": 178,
     "source_id": "PB-C061",
     "name": "Грузински аджапсандал с нахут и елда",
     "base": "грузинско ястие",
@@ -9790,7 +9790,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "грузинское блюдо"
   },
   {
-    "id": 180,
+    "id": 179,
     "source_id": "PB-C062",
     "name": "Малайзийска лакса с тофу и батат",
     "base": "азиатска супа",
@@ -9845,7 +9845,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "азиатский суп"
   },
   {
-    "id": 181,
+    "id": 180,
     "source_id": "PB-C063",
     "name": "Шведски гратен с картофи, праз и бял боб",
     "base": "печено ястие",
@@ -9900,7 +9900,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запечённое блюдо"
   },
   {
-    "id": 182,
+    "id": 181,
     "source_id": "PB-C064",
     "name": "Виетнамски бан сео с тофу и гъби",
     "base": "оризови палачинки",
@@ -9955,7 +9955,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовые блинчики"
   },
   {
-    "id": 183,
+    "id": 182,
     "source_id": "PB-C065",
     "name": "Нигерийски джолоф от просо с черноок боб и плантан",
     "base": "западноафриканско ястие",
@@ -10010,7 +10010,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "западноафриканское блюдо"
   },
   {
-    "id": 184,
+    "id": 183,
     "source_id": "PB-C066",
     "name": "Полска яхния със зеле, картофи и бял боб",
     "base": "домашна яхния",
@@ -10065,7 +10065,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "домашнее рагу"
   },
   {
-    "id": 185,
+    "id": 184,
     "source_id": "PB-C067",
     "name": "Унгарски гъбен паприкаш с нахутени кнедли",
     "base": "унгарско ястие",
@@ -10120,7 +10120,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "венгерское блюдо"
   },
   {
-    "id": 186,
+    "id": 185,
     "source_id": "PB-C068",
     "name": "Печен карфиол с моле от тиквени семки и черен боб",
     "base": "мексиканско ястие",
@@ -10175,7 +10175,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "мексиканское блюдо"
   },
   {
-    "id": 187,
+    "id": 186,
     "source_id": "PB-C069",
     "name": "Японско зеленчуково къри с едамаме и ябълка",
     "base": "японско къри",
@@ -10230,7 +10230,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "японское карри"
   },
   {
-    "id": 188,
+    "id": 187,
     "source_id": "PB-C070",
     "name": "Бразилска мокека с палмови сърцевини и нахут",
     "base": "бразилска яхния",
@@ -10285,7 +10285,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бразильское рагу"
   },
   {
-    "id": 189,
+    "id": 188,
     "source_id": "PB-C071",
     "name": "Ирански билков ориз с бакла, патладжан и нахут",
     "base": "персийско ястие",
@@ -10340,7 +10340,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "персидское блюдо"
   },
   {
-    "id": 190,
+    "id": 189,
     "source_id": "PB-C072",
     "name": "Ирландски колканън кюфтета с гъбен сос и бял боб",
     "base": "ирландско ястие",
@@ -10395,7 +10395,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ирландское блюдо"
   },
   {
-    "id": 191,
+    "id": 190,
     "source_id": "PB-C073",
     "name": "Испански печени картофи и нахут със сос ромеско",
     "base": "испанско ястие",
@@ -10450,7 +10450,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "испанское блюдо"
   },
   {
-    "id": 192,
+    "id": 191,
     "source_id": "PB-C074",
     "name": "Шриланкско къри с цвекло, червена леща и кокос",
     "base": "шриланкско къри",
@@ -10505,7 +10505,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "карри Шри-Ланки"
   },
   {
-    "id": 193,
+    "id": 192,
     "source_id": "PB-C075",
     "name": "Корейски оризови кексчета с темпе и зеле",
     "base": "корейско ястие",
@@ -10560,7 +10560,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "корейское блюдо"
   },
   {
-    "id": 194,
+    "id": 193,
     "source_id": "PB-C076",
     "name": "Австрийски картофени кнедли със спанак и бял боб",
     "base": "австрийско ястие",
@@ -10615,7 +10615,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "австрийское блюдо"
   },
   {
-    "id": 195,
+    "id": 194,
     "source_id": "PB-C077",
     "name": "Кубинска юка с черен боб и цитрусов мохо сос",
     "base": "кубинско ястие",
@@ -10670,7 +10670,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "кубинское блюдо"
   },
   {
-    "id": 196,
+    "id": 195,
     "source_id": "PB-C078",
     "name": "Украинска запеканка с елда, зеле, цвекло и бял боб",
     "base": "украинско ястие",
@@ -10725,7 +10725,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "украинское блюдо"
   },
   {
-    "id": 197,
+    "id": 196,
     "source_id": "PB-C079",
     "name": "Тунизийска яхния с нахут, тиква и хариса",
     "base": "тунизийско ястие",
@@ -10780,7 +10780,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тунисское блюдо"
   },
   {
-    "id": 198,
+    "id": 197,
     "source_id": "PB-C080",
     "name": "Индийски зелеви кофта с грах в доматено-кокосово къри",
     "base": "индийско ястие",
@@ -10835,7 +10835,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийское блюдо"
   },
   {
-    "id": 199,
+    "id": 198,
     "source_id": "PB-C081",
     "name": "Гръцка лимонова яхния с картофи, артишок, грах и бял боб",
     "base": "гръцко ястие",
@@ -10890,7 +10890,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "греческое блюдо"
   },
   {
-    "id": 200,
+    "id": 199,
     "source_id": "PB-C082",
     "name": "Марокански тиквички, пълнени с леща и киноа",
     "base": "мароканско ястие",
@@ -10945,7 +10945,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "марокканское блюдо"
   },
   {
-    "id": 201,
+    "id": 200,
     "source_id": "PB-C083",
     "name": "Японска соба с едамаме, шийтаке и пак чой",
     "base": "японско ястие",
@@ -11000,7 +11000,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "японское блюдо"
   },
   {
-    "id": 202,
+    "id": 201,
     "source_id": "PB-C084",
     "name": "Перуанска веган кауза с авокадо, бял боб и царевица",
     "base": "перуанско ястие",
@@ -11055,7 +11055,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "перуанское блюдо"
   },
   {
-    "id": 203,
+    "id": 202,
     "source_id": "PB-C085",
     "name": "Полски зелеви сарми с леща, просо и гъби",
     "base": "полско ястие",
@@ -11110,7 +11110,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "польское блюдо"
   },
   {
-    "id": 204,
+    "id": 203,
     "source_id": "PB-C086",
     "name": "Етиопско плато с инджера, мисир уот и зеленчуци",
     "base": "етиопско ястие",
@@ -11165,7 +11165,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "эфиопское блюдо"
   },
   {
-    "id": 205,
+    "id": 204,
     "source_id": "PB-C087",
     "name": "Бразилска яхния с черноок боб, тиква и бамя",
     "base": "бразилско ястие",
@@ -11220,7 +11220,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бразильское блюдо"
   },
   {
-    "id": 206,
+    "id": 205,
     "source_id": "PB-C088",
     "name": "Турски патладжани, пълнени с леща и нар",
     "base": "турско ястие",
@@ -11275,7 +11275,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "турецкое блюдо"
   },
   {
-    "id": 207,
+    "id": 206,
     "source_id": "PB-C089",
     "name": "Виетнамска салата с оризови нудли и тофу с лимонова трева",
     "base": "виетнамско ястие",
@@ -11330,7 +11330,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "вьетнамское блюдо"
   },
   {
-    "id": 208,
+    "id": 207,
     "source_id": "PB-C090",
     "name": "Грузински пхали от цвекло и бял боб с царевични питки",
     "base": "грузинско ястие",
@@ -11385,7 +11385,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "грузинская закуска"
   },
   {
-    "id": 209,
+    "id": 208,
     "source_id": "PB-C091",
     "name": "Мексикански нопалес с бял боб и тиквен моле",
     "base": "мексиканско ястие",
@@ -11440,7 +11440,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "мексиканское блюдо"
   },
   {
-    "id": 210,
+    "id": 209,
     "source_id": "PB-C092",
     "name": "Индонезийски ренданг с темпе и джакфрут",
     "base": "индонезийско ястие",
@@ -11495,7 +11495,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индонезийское блюдо"
   },
   {
-    "id": 211,
+    "id": 210,
     "source_id": "PB-C093",
     "name": "Френски тарт от сока с рататуй",
     "base": "френско ястие",
@@ -11550,7 +11550,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "французское блюдо"
   },
   {
-    "id": 212,
+    "id": 211,
     "source_id": "PB-C094",
     "name": "Сръбска запеканка с бял боб и кисело зеле",
     "base": "сръбско ястие",
@@ -11605,7 +11605,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "сербское блюдо"
   },
   {
-    "id": 213,
+    "id": 212,
     "source_id": "PB-C095",
     "name": "Тайландска салата със зелена папая, нахут и оризови нудли",
     "base": "тайландско ястие",
@@ -11660,7 +11660,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тайское блюдо"
   },
   {
-    "id": 214,
+    "id": 213,
     "source_id": "PB-C096",
     "name": "Ливански сарми от манголд с леща и ориз",
     "base": "ливанско ястие",
@@ -11715,7 +11715,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ливанское блюдо"
   },
   {
-    "id": 215,
+    "id": 214,
     "source_id": "GF-C001",
     "name": "Италиански полента ньоки с гъбено рагу",
     "base": "италианско ястие",
@@ -11770,7 +11770,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 216,
+    "id": 215,
     "source_id": "GF-C002",
     "name": "Японско оризово окономияки със скариди",
     "base": "японско ястие",
@@ -11825,7 +11825,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 217,
+    "id": 216,
     "source_id": "GF-C003",
     "name": "Мексикански пилешки тамалес със зелена салса",
     "base": "мексиканско ястие",
@@ -11880,7 +11880,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 218,
+    "id": 217,
     "source_id": "GF-C004",
     "name": "Бретонска елдена галета със сьомга, спанак и яйце",
     "base": "френско ястие",
@@ -11935,7 +11935,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 219,
+    "id": 218,
     "source_id": "GF-C005",
     "name": "Индийски просен уттапам с доматено чатни и самбар",
     "base": "индийско ястие",
@@ -11990,7 +11990,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 220,
+    "id": 219,
     "source_id": "GF-C006",
     "name": "Турски чушки с агнешко, ориз и кедрови ядки",
     "base": "турско ястие",
@@ -12045,7 +12045,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 221,
+    "id": 220,
     "source_id": "GF-C007",
     "name": "Корейско телешко джапче",
     "base": "корейско ястие",
@@ -12100,7 +12100,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 222,
+    "id": 221,
     "source_id": "GF-C008",
     "name": "Испанска паеля с морски дарове",
     "base": "испанско ястие",
@@ -12155,7 +12155,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 223,
+    "id": 222,
     "source_id": "GF-C009",
     "name": "Бразилски pão de queijo брънч с яйца и авокадо",
     "base": "бразилско ястие",
@@ -12210,7 +12210,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 224,
+    "id": 223,
     "source_id": "GF-C010",
     "name": "Гръцко лимоново пиле с картофи, артишок и маслини",
     "base": "гръцко ястие",
@@ -12265,7 +12265,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 225,
+    "id": 224,
     "source_id": "GF-C011",
     "name": "Марокански тажин с телешки кюфтета и яйца",
     "base": "мароканско ястие",
@@ -12320,7 +12320,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 226,
+    "id": 225,
     "source_id": "GF-C012",
     "name": "Тайландско кокосово къри с риба и ориз",
     "base": "тайландско ястие",
@@ -12375,7 +12375,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 227,
+    "id": 226,
     "source_id": "GF-C013",
     "name": "Перуанска киноа купа с пиле и ахи",
     "base": "перуанско ястие",
@@ -12430,7 +12430,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 228,
+    "id": 227,
     "source_id": "GF-C014",
     "name": "Полски елдени пироги с картофи и гъби",
     "base": "полско ястие",
@@ -12485,7 +12485,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 229,
+    "id": 228,
     "source_id": "GF-C015",
     "name": "Виетнамско телешко фо",
     "base": "виетнамско ястие",
@@ -12540,7 +12540,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 230,
+    "id": 229,
     "source_id": "GF-C016",
     "name": "Етиопско доро уат с теф инджера",
     "base": "етиопско ястие",
@@ -12595,7 +12595,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 231,
+    "id": 230,
     "source_id": "GF-C017",
     "name": "Грузинско пиле сациви с царевичен хляб",
     "base": "грузинско ястие",
@@ -12650,7 +12650,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 232,
+    "id": 231,
     "source_id": "GF-C018",
     "name": "Ливанска печена риба с тахан и картофи",
     "base": "ливанско ястие",
@@ -12705,7 +12705,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 233,
+    "id": 232,
     "source_id": "GF-C019",
     "name": "Южноафриканско боботи с жълт ориз",
     "base": "южноафриканско ястие",
@@ -12760,7 +12760,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 234,
+    "id": 233,
     "source_id": "GF-C020",
     "name": "Аржентински телешки емпанадас с касавена кора",
     "base": "аржентинско ястие",
@@ -12815,7 +12815,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновое блюдо"
   },
   {
-    "id": 235,
+    "id": 234,
     "source_id": "BR-C093",
     "name": "Бразилска тапиока креп с яйце и авокадо",
     "base": "безглутенов креп",
@@ -12845,7 +12845,7 @@ window.BREAKFAST_DATA = [
     "country_de": "Brasilien",
     "tag_de": "glutenfreier Crêpe",
     "description_es": "Crepe ligera de tapioca con huevo revuelto, aguacate y salsa de tomate.",
-    "name_es": "Crepe brasileña de tapioca con huevo y aguacate.",
+    "name_es": "Crepe brasileña de tapioca con huevo y aguacate",
     "base_es": "crepes sin gluten",
     "ingredients_es": "120 g almidón de tapioca, 2 huevos, 1 aguacate, 2 tomates, 1 lima, 2 cdas cilantro, 1 cda aceite de oliva, 1/4 cdta sal",
     "recipe_es": "<p>Humedece ligeramente la tapioca y fríela en una sartén seca como si fuera una crepa fina.</p><p>Rellena con huevo, aguacate y salsa de tomate, lima y cilantro.</p><p>Dobla y sirve caliente.</p>",
@@ -12870,7 +12870,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновый блин"
   },
   {
-    "id": 236,
+    "id": 235,
     "source_id": "BR-C094",
     "name": "Тунизийска шакшука с нахут и хариса",
     "base": "пикантен тиган",
@@ -12887,7 +12887,7 @@ window.BREAKFAST_DATA = [
     "name_en": "Tunisian shakshuka with chickpeas and harissa",
     "base_en": "spicy pan",
     "ingredients_en": "4 eggs, 400 g tomatoes, 180 g chickpeas, 2 roasted peppers, 1 onion, 2 garlic cloves, 1 tbsp harissa, 1 tsp cumin",
-    "recipe_en": "<p>Sauté onion and garlic.</p><p>Add tomatoes, peppers, chickpeas, harissa and cumin and thicken the sauce.</p><p>Make nests, crack the eggs and cook until the whites are set.</p>",
+    "recipe_en": "<p>Sauté the onion and garlic.</p><p>Add the tomatoes, peppers, chickpeas, harissa and cumin and thicken the sauce.</p><p>Make nests, crack the eggs and cook until the whites are set.</p>",
     "difficulty_en": "Medium",
     "country_en": "Tunisia",
     "tag_en": "spicy pan",
@@ -12925,7 +12925,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "острая сковорода"
   },
   {
-    "id": 237,
+    "id": 236,
     "source_id": "BR-C097",
     "name": "Израелска сабих чиния с патладжан и тахан",
     "base": "близкоизточна чиния",
@@ -12950,7 +12950,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Israelischer Sabih-Teller mit Auberginen und Tahini",
     "base_de": "Gericht aus dem Nahen Osten",
     "ingredients_de": "1 Aubergine, 2 Eier, 2 Kartoffeln, 3 EL Tahini, 1/2 Gurke, 1 Tomate, 2 EL Petersilie, 2 EL Amba",
-    "recipe_de": "<p>Auberginen und Kartoffeln braten.</p><p>Eier kochen.</p><p>Tahini mit Zitrone und Wasser verrühren.</p><p>Alles mit Salat, Petersilie und Amba anrichten.</p>",
+    "recipe_de": "<p>Auberginen und Kartoffeln braten.</p><p>Eier kochen.</p><p>Tahini mit Zitrone und Wasser verquirlen.</p><p>Alles mit Salat, Petersilie und Amba anrichten.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Israel",
     "tag_de": "Gericht aus dem Nahen Osten",
@@ -12980,7 +12980,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Ближневосточное блюдо"
   },
   {
-    "id": 238,
+    "id": 237,
     "source_id": "BR-C098",
     "name": "Колумбийска арепа с боб, авокадо и яйце",
     "base": "латино брънч",
@@ -13019,12 +13019,12 @@ window.BREAKFAST_DATA = [
     "tag_es": "brunch latino",
     "description_fr": "Arepa de maïs chaude garnie de haricots noirs, d'avocat, d'œuf et de salsa fraîche.",
     "name_fr": "Arepa colombienne aux haricots, à l'avocat et aux œufs",
-    "base_fr": "brunch latino",
+    "base_fr": "Brunch latino",
     "ingredients_fr": "140 g farine pour arepa, 180 g haricots noirs, 2 oeufs, 1 avocat, 2 tomates, 1 citron vert, 2 c. à soupe coriandre, 60 g fromage",
     "recipe_fr": "<p>Pétrissez les arepas et faites-les frire à la poêle.</p><p>Faites chauffer les haricots avec les épices.</p><p>Garnissez les arepas de haricots, d'œuf, d'avocat, de salsa et d'un peu de fromage.</p>",
     "difficulty_fr": "Facile",
     "country_fr": "Amérique latine",
-    "tag_fr": "brunch latino",
+    "tag_fr": "Brunch latino",
     "description_ru": "Теплая кукурузная арепа с черной фасолью, авокадо, яйцом и свежей сальсой.",
     "name_ru": "Колумбийская арепа с фасолью, авокадо и яйцом",
     "base_ru": "Латинский бранч",
@@ -13035,7 +13035,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Латинский бранч"
   },
   {
-    "id": 240,
+    "id": 238,
     "source_id": "BR-C101",
     "name": "Тайландски кокосови оризови палачинки с манго",
     "base": "тропически палачинки",
@@ -13090,7 +13090,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тропические блинчики"
   },
   {
-    "id": 241,
+    "id": 239,
     "source_id": "BR-C108",
     "name": "Италианска фритата с тиквички и босилек",
     "base": "яйчен брънч",
@@ -13145,7 +13145,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "яичный бранч"
   },
   {
-    "id": 242,
+    "id": 240,
     "source_id": "BR-C109",
     "name": "Френска елдена галета с яйце и гъби",
     "base": "елдена галета",
@@ -13160,47 +13160,47 @@ window.BREAKFAST_DATA = [
     "tag": "елдена галета",
     "description_en": "Classic buckwheat galette with egg, mushrooms, Gruyere and green salad.",
     "name_en": "French buckwheat galette with egg and mushrooms",
-    "base_en": "rye breadcrumbs",
+    "base_en": "buckwheat galette",
     "ingredients_en": "120 g buckwheat flour, 2 eggs, 200 g mushrooms, 60 g Gruyere, 25 g butter, 40 g arugula, 1/2 lemon, 1/4 tsp black pepper",
     "recipe_en": "<p>Whisk a buckwheat batter and cook a thin galette.</p><p>Add mushrooms, gruyere and egg in the center.</p><p>Fold the edges and cook until done.</p><p>Serve with arugula.</p>",
     "difficulty_en": "Medium",
     "country_en": "France",
-    "tag_en": "rye breadcrumbs",
+    "tag_en": "buckwheat galette",
     "description_de": "Klassische Buchweizengalette mit Ei, Pilzen, Gruyère und grünem Salat.",
     "name_de": "Französische Buchweizen-Galette mit Ei und Pilzen",
-    "base_de": "Roggen-Paniermehl",
+    "base_de": "Buchweizen-Galette",
     "ingredients_de": "120 g Buchweizenmehl, 2 Eier, 200 g Pilze, 60 g Gruyère, 25 g Butter, 40 g Rucola, 1/2 Zitrone, 1/4 TL schwarzer Pfeffer",
     "recipe_de": "<p>Einen Buchweizenteig zubereiten und eine dünne Galette backen.</p><p>Pilze, Gruyère und Ei in die Mitte geben.</p><p>Die Ränder einklappen und weitergaren, bis das Ei gestockt ist.</p><p>Mit Rucola servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Frankreich",
-    "tag_de": "Roggen-Paniermehl",
+    "tag_de": "Buchweizen-Galette",
     "description_es": "Galette clásica de trigo sarraceno con huevo, champiñones, gruyère y ensalada verde.",
     "name_es": "Galette francesa de trigo sarraceno con huevo y champiñones",
-    "base_es": "pan rallado de centeno",
+    "base_es": "galette de trigo sarraceno",
     "ingredients_es": "120 g harina de trigo sarraceno, 2 huevos, 200 g champiñones, 60 g gruyère, 25 g mantequilla, 40 g rúcula, 1/2 limón, 1/4 cdta pimienta negra",
     "recipe_es": "<p>Prepara una masa de trigo sarraceno y cocina una galette fina.</p><p>Añade los champiñones, el gruyère y el huevo en el centro.</p><p>Dobla los bordes y sigue cocinando hasta que el huevo cuaje.</p><p>Sirve con rúcula.</p>",
     "difficulty_es": "Media",
     "country_es": "Francia",
-    "tag_es": "pan rallado de centeno",
+    "tag_es": "galette de trigo sarraceno",
     "description_fr": "Galette classique au sarrasin avec oeuf, champignons, gruyère et salade verte.",
     "name_fr": "Galette bretonne au sarrasin avec oeuf et champignons",
-    "base_fr": "chapelure de seigle",
+    "base_fr": "galette de sarrasin",
     "ingredients_fr": "120 g farine de sarrasin, 2 oeufs, 200 g champignons, 60 g gruyère, 25 g beurre, 40 g roquette, 1/2 citron, 1/4 c. à café poivre noir",
     "recipe_fr": "<p>Préparez une pâte de sarrasin et faites cuire une fine galette.</p><p>Ajoutez les champignons, le gruyère et l'oeuf au centre.</p><p>Repliez les bords et poursuivez la cuisson jusqu'à ce que l'oeuf soit pris.</p><p>Servez avec de la roquette.</p>",
     "difficulty_fr": "Moyen",
     "country_fr": "France",
-    "tag_fr": "chapelure de seigle",
+    "tag_fr": "galette de sarrasin",
     "description_ru": "Классическая гречневая галета с яйцом, грибами, сыром Грюйер и зеленым салатом.",
     "name_ru": "Французская гречневая галета с яйцом и грибами",
-    "base_ru": "ржаные панировочные сухари",
+    "base_ru": "гречневая галета",
     "ingredients_ru": "120 г гречневой муки, 2 яйца, 200 г грибов, 60 г грюйера, 25 г сливочного масла, 40 г рукколы, 1/2 лимона, 1/4 ч. л. черного перца",
     "recipe_ru": "<p>Замесите жидкое гречневое тесто и испеките тонкую галету.</p><p>Добавьте грибы, сыр грюйер и яйцо в центр.</p><p>Заверните края и запекайте до готовности.</p><p>Подавайте с рукколой.</p>",
     "difficulty_ru": "Средне",
     "country_ru": "Франция",
-    "tag_ru": "ржаные панировочные сухари"
+    "tag_ru": "гречневая галета"
   },
   {
-    "id": 243,
+    "id": 241,
     "source_id": "BR-C111",
     "name": "Малайзийска наси лемак купа с яйце",
     "base": "оризова купа",
@@ -13255,7 +13255,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовая миска"
   },
   {
-    "id": 244,
+    "id": 242,
     "source_id": "BR-C113",
     "name": "Индонезийска гадо-гадо купа с яйце",
     "base": "зеленчукова купа",
@@ -13310,7 +13310,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощная миска"
   },
   {
-    "id": 245,
+    "id": 243,
     "source_id": "BR-C114",
     "name": "Португалски сладък картоф със сардини и яйце",
     "base": "морски тост",
@@ -13365,7 +13365,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тост с морепродуктами"
   },
   {
-    "id": 246,
+    "id": 244,
     "source_id": "BR-C115",
     "name": "Немска селска закуска с картофи и яйца",
     "base": "картофен тиган",
@@ -13410,17 +13410,17 @@ window.BREAKFAST_DATA = [
     "difficulty_fr": "Moyen",
     "country_fr": "Allemagne",
     "tag_fr": "poêle à pommes de terre",
-    "description_ru": "Картофель золотистой мякоти с яйцами, карамелизованным луком, зеленью и соленьями.",
+    "description_ru": "Картофель золотистой хрустящей корочки с яйцами, карамелизованным луком, зеленью и соленьями.",
     "name_ru": "Немецкий деревенский завтрак с картофелем и яйцами.",
-    "base_ru": "сковорода для картофеля",
+    "base_ru": "картофельная сковорода",
     "ingredients_ru": "450 г картофеля, 3 яйца, 1 луковица, 2 ст. л. петрушки, 30 г сливочного масла, 80 г соленых огурцов, 1/4 ч. л. черного перца, 1/2 ч. л. копченой паприки",
     "recipe_ru": "<p>Обжарьте картофель с луком до золотистого цвета.</p><p>Добавьте взбитые яйца и слегка прожарьте.</p><p>В завершение посыпьте петрушкой, черным перцем и маринованными огурцами.</p>",
     "difficulty_ru": "Средне",
     "country_ru": "Германия",
-    "tag_ru": "сковорода для картофеля"
+    "tag_ru": "картофельная сковорода"
   },
   {
-    "id": 247,
+    "id": 245,
     "source_id": "BR-E013",
     "name": "Солена овесена каша с гъби и спанак",
     "base": "лесна солена каша",
@@ -13475,7 +13475,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая несладкая каша"
   },
   {
-    "id": 248,
+    "id": 246,
     "source_id": "BR-E014",
     "name": "Печени овесени ядки с ябълка, канела и орехи",
     "base": "лесна печена каша",
@@ -13530,7 +13530,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая запечённая овсянка"
   },
   {
-    "id": 249,
+    "id": 247,
     "source_id": "BR-E015",
     "name": "Лимонови печени овесени ядки с боровинки",
     "base": "лесна плодова закуска",
@@ -13585,7 +13585,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой фруктовый завтрак"
   },
   {
-    "id": 250,
+    "id": 248,
     "source_id": "BR-E016",
     "name": "Нахутен омлет със зеленчуци и авокадо",
     "base": "лесен растителен омлет",
@@ -13640,7 +13640,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой омлет на растительной основе"
   },
   {
-    "id": 251,
+    "id": 249,
     "source_id": "BR-E017",
     "name": "Киноа каша с круша, бадеми и канела",
     "base": "лесна безглутенова каша",
@@ -13695,7 +13695,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая безглютеновая каша"
   },
   {
-    "id": 252,
+    "id": 250,
     "source_id": "BR-E018",
     "name": "Кремообразна полента с печени домати и бял боб",
     "base": "лесна солена купа",
@@ -13750,7 +13750,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая пикантная миска"
   },
   {
-    "id": 253,
+    "id": 251,
     "source_id": "BR-E019",
     "name": "Хаш със сладък картоф, черен боб и кейл",
     "base": "цветен растителен тиган",
@@ -13805,7 +13805,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "красочная сковорода на растительной основе"
   },
   {
-    "id": 254,
+    "id": 252,
     "source_id": "BR-E022",
     "name": "Солена котидж купа с краставица и репички",
     "base": "лесна протеинова купа",
@@ -13860,7 +13860,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой протеиновый боул"
   },
   {
-    "id": 255,
+    "id": 253,
     "source_id": "BR-E023",
     "name": "Йогурт купа с круша, орехи и канела",
     "base": "лесна сладка купа",
@@ -13915,7 +13915,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая сладкая миска"
   },
   {
-    "id": 256,
+    "id": 254,
     "source_id": "BR-E024",
     "name": "Нощни овесени ядки с банан и фъстъчено масло",
     "base": "лесна закуска без готвене",
@@ -13970,7 +13970,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой завтрак без готовки"
   },
   {
-    "id": 257,
+    "id": 255,
     "source_id": "BR-E025",
     "name": "Солена просена каша с тиквички и босилково песто",
     "base": "лесна солена каша",
@@ -14025,7 +14025,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простая несладкая каша"
   },
   {
-    "id": 258,
+    "id": 256,
     "source_id": "BR-E027",
     "name": "Нощни овесени ядки „морковена торта“",
     "base": "лесна закуска без готвене",
@@ -14080,7 +14080,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Простой завтрак, не требующий готовки"
   },
   {
-    "id": 259,
+    "id": 257,
     "source_id": "BR-E028",
     "name": "Царевични фритери с авокадо и доматена салса",
     "base": "цветни зеленчукови фритери",
@@ -14135,7 +14135,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "красочные овощные оладьи"
   },
   {
-    "id": 260,
+    "id": 258,
     "source_id": "BR-E029",
     "name": "Топъл тиган с нахут, спанак и печени чушки",
     "base": "лесен растителен тиган",
@@ -14190,7 +14190,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой рецепт на растительной основе на сковороде"
   },
   {
-    "id": 261,
+    "id": 259,
     "source_id": "BR-E030",
     "name": "Крепове от червена леща с домати и билки",
     "base": "лесни безглутенови крепове",
@@ -14245,7 +14245,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простые безглютеновые блинчики"
   },
   {
-    "id": 262,
+    "id": 260,
     "source_id": "BR-E031",
     "name": "Топла купа с бял боб, домати и спанак",
     "base": "лесна бобова купа",
@@ -14300,7 +14300,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой рецепт бобовой миски"
   },
   {
-    "id": 263,
+    "id": 261,
     "source_id": "BR-E032",
     "name": "Печена фета с нахут и чери домати",
     "base": "лесен средиземноморски тиган",
@@ -14355,7 +14355,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простое средиземноморское блюдо на сковороде"
   },
   {
-    "id": 265,
+    "id": 262,
     "source_id": "BR-E035",
     "name": "Какаов чиа пудинг с череши",
     "base": "лесен шоколадов пудинг",
@@ -14410,7 +14410,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой шоколадный пудинг"
   },
   {
-    "id": 266,
+    "id": 263,
     "source_id": "BR-E036",
     "name": "Елдени палачинки с круша и бадеми",
     "base": "лесни безглутенови палачинки",
@@ -14465,7 +14465,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простые безглютеновые блинчики"
   },
   {
-    "id": 267,
+    "id": 264,
     "source_id": "BR-E041",
     "name": "Малка шакшука с бял боб",
     "base": "лесен протеинов тиган",
@@ -14520,7 +14520,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой рецепт протеинового блюда на сковороде"
   },
   {
-    "id": 268,
+    "id": 265,
     "source_id": "BR-E044",
     "name": "Оризов пудинг с кайсии и шамфъстък",
     "base": "кремообразна сладка купа",
@@ -14575,7 +14575,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "сливочно-сладкая чаша"
   },
   {
-    "id": 269,
+    "id": 266,
     "source_id": "BR-E045",
     "name": "Печен сладък картоф с йогурт и тахан",
     "base": "лесен сладко-солен брънч",
@@ -14630,7 +14630,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой бранч со сладкими и солеными блюдами"
   },
   {
-    "id": 270,
+    "id": 267,
     "source_id": "BR-E049",
     "name": "Капрезе киноа купа с яйце",
     "base": "лесна протеинова купа",
@@ -14685,7 +14685,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой протеиновый боул"
   },
   {
-    "id": 271,
+    "id": 268,
     "source_id": "BR-E050",
     "name": "Хрупкава тофу купа със сусам",
     "base": "лесна растителна купа",
@@ -14740,7 +14740,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой растительный боул"
   },
   {
-    "id": 272,
+    "id": 269,
     "source_id": "BR-E051",
     "name": "Картофен тиган с темпе и чушки",
     "base": "засищащ растителен тиган",
@@ -14795,7 +14795,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "сытный растительный хаш"
   },
   {
-    "id": 273,
+    "id": 270,
     "source_id": "BR-E052",
     "name": "Кокосова просена каша с манго",
     "base": "тропическа безглутенова каша",
@@ -14850,7 +14850,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тропическая безглютеновая каша"
   },
   {
-    "id": 274,
+    "id": 271,
     "source_id": "BR-E053",
     "name": "Печени овесени чашки с банан и боровинки",
     "base": "лесна закуска за приготвяне",
@@ -14905,7 +14905,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Простой завтрак, который можно приготовить заранее."
   },
   {
-    "id": 275,
+    "id": 272,
     "source_id": "BR-E054",
     "name": "Бадемови палачинки с портокал",
     "base": "лесни безглутенови палачинки",
@@ -14960,7 +14960,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простые безглютеновые блинчики"
   },
   {
-    "id": 276,
+    "id": 273,
     "source_id": "BR-E057",
     "name": "Яйчени мъфини с броколи и чедър",
     "base": "лесна протеинова закуска",
@@ -15015,7 +15015,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой протеиновый завтрак"
   },
   {
-    "id": 277,
+    "id": 274,
     "source_id": "BR-E058",
     "name": "Купа с пушена скумрия, картофи и краставица",
     "base": "северна протеинова купа",
@@ -15070,7 +15070,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "скандинавский протеиновый боул"
   },
   {
-    "id": 278,
+    "id": 275,
     "source_id": "BR-E059",
     "name": "Хаш с пилешка наденица и чушки",
     "base": "лесен месен тиган",
@@ -15125,7 +15125,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой мясной хаш"
   },
   {
-    "id": 279,
+    "id": 276,
     "source_id": "BR-E060",
     "name": "Закусъчни бисквити с фурми и тахан",
     "base": "лесна закуска за из път",
@@ -15180,7 +15180,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Удобный завтрак, который можно взять с собой."
   },
   {
-    "id": 281,
+    "id": 277,
     "source_id": "BR-E062",
     "name": "Доматена супа с бял боб и спанак",
     "base": "лесна супа",
@@ -15235,7 +15235,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой суп на завтрак"
   },
   {
-    "id": 282,
+    "id": 278,
     "source_id": "BR-E063",
     "name": "Супа от червена леща с кокос и спанак",
     "base": "бюджетна супа",
@@ -15290,7 +15290,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "недорогой суп"
   },
   {
-    "id": 283,
+    "id": 279,
     "source_id": "BR-E064",
     "name": "Грахова супа с мента и поширано яйце",
     "base": "пролетна супа",
@@ -15345,7 +15345,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "весенний суп"
   },
   {
-    "id": 284,
+    "id": 280,
     "source_id": "BR-E065",
     "name": "Купа с печен карфиол, нахут и тахан",
     "base": "растителна купа",
@@ -15400,7 +15400,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "миска на растительной основе"
   },
   {
-    "id": 285,
+    "id": 281,
     "source_id": "BR-E066",
     "name": "Топла салата от леща и печени моркови",
     "base": "топла салата",
@@ -15455,7 +15455,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "теплый салат"
   },
   {
-    "id": 286,
+    "id": 282,
     "source_id": "BR-E067",
     "name": "Купа с кафяв ориз, кимчи и хрупкаво тофу",
     "base": "корейска купа",
@@ -15510,7 +15510,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Корейская миска"
   },
   {
-    "id": 287,
+    "id": 283,
     "source_id": "BR-E068",
     "name": "Солени печени овесени ядки със спанак и домати",
     "base": "солено печиво",
@@ -15565,7 +15565,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "несладкая выпечка"
   },
   {
-    "id": 288,
+    "id": 284,
     "source_id": "BR-E071",
     "name": "Бананови овесени гофрети",
     "base": "лесна сладка закуска",
@@ -15620,7 +15620,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой сладкий завтрак"
   },
   {
-    "id": 289,
+    "id": 285,
     "source_id": "BR-E072",
     "name": "Ябълков крамбъл с елда и овес",
     "base": "плодова закуска",
@@ -15675,7 +15675,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "фруктовый завтрак"
   },
   {
-    "id": 290,
+    "id": 286,
     "source_id": "BR-E073",
     "name": "Пълнени чушки с киноа и черен боб",
     "base": "лесно основно",
@@ -15730,7 +15730,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простое основное блюдо"
   },
   {
-    "id": 291,
+    "id": 287,
     "source_id": "BR-E074",
     "name": "Доматено печиво с леща и спанак",
     "base": "бюджетно печиво",
@@ -15785,7 +15785,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бюджетная выпечка"
   },
   {
-    "id": 292,
+    "id": 288,
     "source_id": "BR-E076",
     "name": "Средиземноморска купа с риба тон и нахут",
     "base": "бърза протеинова купа",
@@ -15840,7 +15840,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрая протеиновая миска"
   },
   {
-    "id": 293,
+    "id": 289,
     "source_id": "BR-E077",
     "name": "Пилешки кюфтенца със спанак",
     "base": "протеинова закуска",
@@ -15895,7 +15895,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "белковый завтрак"
   },
   {
-    "id": 294,
+    "id": 290,
     "source_id": "BR-E078",
     "name": "Сусамова салата със соба и хрупкаво тофу",
     "base": "азиатска салата",
@@ -15950,7 +15950,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Азиатский салат с лапшой"
   },
   {
-    "id": 295,
+    "id": 291,
     "source_id": "BR-E079",
     "name": "Крем супа от тиквички и бял боб",
     "base": "лесна зеленчукова супа",
@@ -16005,7 +16005,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой овощной суп"
   },
   {
-    "id": 296,
+    "id": 292,
     "source_id": "BR-E080",
     "name": "Печени круши с овес и орехи",
     "base": "лесна плодова закуска",
@@ -16060,7 +16060,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простой фруктовый завтрак"
   },
   {
-    "id": 297,
+    "id": 293,
     "source_id": "BR-E081",
     "name": "Кремообразна полента с печени домати и яйце",
     "base": "топла закуска",
@@ -16115,7 +16115,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "теплый завтрак"
   },
   {
-    "id": 298,
+    "id": 294,
     "source_id": "BR-E082",
     "name": "Нахутени палачинки с тиквички",
     "base": "лесни солени палачинки",
@@ -16170,7 +16170,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "простые несладкие блинчики"
   },
   {
-    "id": 299,
+    "id": 295,
     "source_id": "BR-E084",
     "name": "Мисо супа с гъби, ориз и тофу",
     "base": "лека супа",
@@ -16225,7 +16225,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "легкий суп"
   },
   {
-    "id": 301,
+    "id": 296,
     "source_id": "BR-E086",
     "name": "Гръцки гигантски боб със спанак",
     "base": "бобено печиво",
@@ -16280,7 +16280,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "запеканка из бобов"
   },
   {
-    "id": 302,
+    "id": 297,
     "source_id": "BR-E087",
     "name": "Просена каша с горски плодове",
     "base": "безглутенова каша",
@@ -16335,7 +16335,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "безглютеновая каша"
   },
   {
-    "id": 303,
+    "id": 298,
     "source_id": "BR-E090",
     "name": "Картофени кюфтета с пушена сьомга",
     "base": "рибен брънч",
@@ -16390,7 +16390,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рыбный бранч"
   },
   {
-    "id": 304,
+    "id": 299,
     "source_id": "BR-E091",
     "name": "Пуешки кюфтенца с ябълка",
     "base": "протеинова закуска",
@@ -16445,7 +16445,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "белковый завтрак"
   },
   {
-    "id": 305,
+    "id": 300,
     "source_id": "BR-E092",
     "name": "Печени чашки с банан и киноа",
     "base": "закуска за носене",
@@ -16500,7 +16500,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "переносной завтрак"
   },
   {
-    "id": 307,
+    "id": 301,
     "source_id": "BR-E095",
     "name": "Солена оризова каша с гъби и яйце",
     "base": "топла оризова каша",
@@ -16555,7 +16555,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "теплая рисовая каша"
   },
   {
-    "id": 309,
+    "id": 302,
     "source_id": "BR-E097",
     "name": "Царевични кюфтета с тиквички",
     "base": "зеленчукови кюфтета",
@@ -16571,7 +16571,7 @@ window.BREAKFAST_DATA = [
     "description_en": "Quick golden sweet corn and zucchini meatballs with smoked pepper.",
     "name_en": "Corn meatballs with zucchini",
     "base_en": "vegetable meatballs",
-    "ingredients_en": "240 g corn, 1 medium zucchini, 2 eggs, 70 g cornmeal, 3 green onions, 1/2 tsp. smoked pepper",
+    "ingredients_en": "240 g corn, 1 medium zucchini, 2 eggs, 70 g corn flour, 3 green onions, 1/2 tsp. smoked pepper",
     "recipe_en": "<p>Drain the corn and squeeze out the grated zucchini.</p><p>Mix with the eggs, flour, onion and pepper.</p><p>Fry small meatballs in a lightly greased pan.</p>",
     "difficulty_en": "Easy",
     "country_en": "World cuisine",
@@ -16595,7 +16595,7 @@ window.BREAKFAST_DATA = [
     "description_fr": "Boulettes de maïs doux et de courgettes dorées et rapides à préparer, avec du poivre fumé.",
     "name_fr": "Boulettes de maïs aux courgettes",
     "base_fr": "boulettes de légumes",
-    "ingredients_fr": "240 g de maïs, 1 courgette moyenne, 2 œufs, 70 g de semoule de maïs, 3 oignons verts, 1/2 c. à café de poivre fumé",
+    "ingredients_fr": "240 g de maïs, 1 courgette moyenne, 2 œufs, 70 g de farine de maïs, 3 oignons verts, 1/2 c. à café de poivre fumé",
     "recipe_fr": "<p>Égouttez le maïs et pressez-en la courgette râpée.</p><p>Mélangez-la avec les œufs, la farine, l'oignon et le poivre.</p><p>Faites frire les petites boulettes dans une poêle légèrement huilée.</p>",
     "difficulty_fr": "Facile",
     "country_fr": "Cuisine du monde",
@@ -16610,7 +16610,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощные фрикадельки"
   },
   {
-    "id": 310,
+    "id": 303,
     "source_id": "BR-E098",
     "name": "Тиган със зеле, картофи и яйца",
     "base": "бюджетен тиган",
@@ -16665,7 +16665,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бюджетная сковорода"
   },
   {
-    "id": 311,
+    "id": 304,
     "source_id": "BR-E099",
     "name": "Овчарски пай с леща и гъби",
     "base": "семейно печиво",
@@ -16702,7 +16702,7 @@ window.BREAKFAST_DATA = [
     "difficulty_es": "Difícil",
     "country_es": "Cocina mundial",
     "tag_es": "repostería familiar",
-    "description_fr": "Un hachis parmentier généreux, garni de lentilles vertes et de champignons, recouvert d'une onctueuse purée de pommes de terre.",
+    "description_fr": "Un généreux hachis parmentier garni de lentilles vertes et de champignons, recouvert d'une onctueuse purée de pommes de terre.",
     "name_fr": "Hachis parmentier aux lentilles et aux champignons",
     "base_fr": "pâtisserie familiale",
     "ingredients_fr": "220 g de lentilles vertes cuites, 300 g de champignons, 600 g de pommes de terre, 1 carotte, 1 oignon, 300 ml de bouillon de légumes",
@@ -16720,7 +16720,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "семейная выпечка"
   },
   {
-    "id": 314,
+    "id": 305,
     "source_id": "BR-E104",
     "name": "Пилешка супа с царевица и ориз",
     "base": "семейна супа",
@@ -16775,7 +16775,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "семейный суп"
   },
   {
-    "id": 317,
+    "id": 306,
     "source_id": "BR-E107",
     "name": "Яхния от нахут, домати и спанак",
     "base": "бърза яхния",
@@ -16830,7 +16830,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "быстрое рагу"
   },
   {
-    "id": 318,
+    "id": 307,
     "source_id": "BR-E108",
     "name": "Печен оризов пудинг с ябълка",
     "base": "оризов пудинг",
@@ -16859,7 +16859,7 @@ window.BREAKFAST_DATA = [
     "difficulty_de": "Schwer",
     "country_de": "Weltküche",
     "tag_de": "Milchreis",
-    "description_es": "Delicado pudín de arroz al horno con manzanas, pasas, canela y sirope de arce.",
+    "description_es": "Delicado arroz con leche horneado con manzanas, pasas, canela y sirope de arce.",
     "name_es": "Arroz con leche al horno con manzana",
     "base_es": "arroz con leche",
     "ingredients_es": "160 g de arroz, 600 ml de leche vegetal, 2 manzanas, 40 g de pasas, 1 cucharadita de canela, 2 cucharadas de sirope de arce",
@@ -16885,7 +16885,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовый пудинг"
   },
   {
-    "id": 319,
+    "id": 308,
     "source_id": "BR-E110",
     "name": "Лимонова супа от червена леща",
     "base": "лещена супа",
@@ -16940,7 +16940,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "чечевичный суп"
   },
   {
-    "id": 320,
+    "id": 309,
     "source_id": "BR-E112",
     "name": "Тофу скръмбъл с картофи и спанак",
     "base": "веган тиган",
@@ -16995,7 +16995,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "веганская сковорода"
   },
   {
-    "id": 321,
+    "id": 310,
     "source_id": "BR-E113",
     "name": "Печиво с патладжан, домати и нахут",
     "base": "зеленчуково печиво",
@@ -17009,7 +17009,7 @@ window.BREAKFAST_DATA = [
     "country": "Световна кухня",
     "tag": "зеленчуково печиво",
     "description_en": "Juicy Mediterranean pastry with eggplant, chickpeas, tomatoes, garlic and oregano.",
-    "name_en": "Eggplant, tomato and chickpea cookies",
+    "name_en": "Cookies with eggplant, tomatoes and chickpeas",
     "base_en": "vegetable pastry",
     "ingredients_en": "2 eggplants, 300 g cooked chickpeas, 400 g chopped tomatoes, 1 onion, 2 cloves garlic, 1 tsp oregano",
     "recipe_en": "<p>Roast the eggplant cubes.</p><p>Mix with the chickpeas, tomatoes, onion, garlic and oregano.</p><p>Roast until thickened and caramelized at the edges.</p>",
@@ -17017,7 +17017,7 @@ window.BREAKFAST_DATA = [
     "country_en": "World cuisine",
     "tag_en": "vegetable pastry",
     "description_de": "Saftiges mediterranes Gebäck mit Auberginen, Kichererbsen, Tomaten, Knoblauch und Oregano.",
-    "name_de": "Auberginen-, Tomaten- und Kichererbsenkekse",
+    "name_de": "Kekse mit Auberginen, Tomaten und Kichererbsen",
     "base_de": "Gemüsegebäck",
     "ingredients_de": "2 Auberginen, 300 g gekochte Kichererbsen, 400 g gehackte Tomaten, 1 Zwiebel, 2 Knoblauchzehen, 1 TL Oregano",
     "recipe_de": "<p>Die Auberginenwürfel rösten.</p><p>Mit den Kichererbsen, Tomaten, Zwiebeln, Knoblauch und Oregano vermengen.</p><p>Rösten, bis die Masse eingedickt und an den Rändern karamellisiert ist.</p>",
@@ -17025,7 +17025,7 @@ window.BREAKFAST_DATA = [
     "country_de": "Weltküche",
     "tag_de": "Gemüsegebäck",
     "description_es": "Jugosa empanada mediterránea con berenjena, garbanzos, tomates, ajo y orégano.",
-    "name_es": "Galletas de berenjena, tomate y garbanzos",
+    "name_es": "Galletas con berenjena, tomate y garbanzos",
     "base_es": "pastel de verduras",
     "ingredients_es": "2 berenjenas, 300 g de garbanzos cocidos, 400 g de tomates picados, 1 cebolla, 2 dientes de ajo, 1 cucharadita de orégano",
     "recipe_es": "<p>Asa los cubos de berenjena.</p><p>Mezcla con los garbanzos, los tomates, la cebolla, el ajo y el orégano.</p><p>Asa hasta que espese y se caramelice por los bordes.</p>",
@@ -17033,7 +17033,7 @@ window.BREAKFAST_DATA = [
     "country_es": "Cocina mundial",
     "tag_es": "pastel de verduras",
     "description_fr": "Pâtisserie méditerranéenne juteuse aux aubergines, pois chiches, tomates, ail et origan.",
-    "name_fr": "biscuits à l'aubergine, à la tomate et aux pois chiches",
+    "name_fr": "Biscuits aux aubergines, tomates et pois chiches",
     "base_fr": "pâtisserie aux légumes",
     "ingredients_fr": "2 aubergines, 300 g de pois chiches cuits, 400 g de tomates concassées, 1 oignon, 2 gousses d'ail, 1 cuillère à café d'origan",
     "recipe_fr": "<p>Faites rôtir les dés d'aubergine.</p><p>Mélangez-les avec les pois chiches, les tomates, l'oignon, l'ail et l'origan.</p><p>Faites rôtir jusqu'à épaississement et caramélisation sur les bords.</p>",
@@ -17041,7 +17041,7 @@ window.BREAKFAST_DATA = [
     "country_fr": "Cuisine du monde",
     "tag_fr": "pâtisserie aux légumes",
     "description_ru": "Сочная средиземноморская выпечка с баклажанами, нутом, помидорами, чесноком и орегано.",
-    "name_ru": "Печенье из баклажанов, помидоров и нута",
+    "name_ru": "Печенье с баклажанами, помидорами и нутом",
     "base_ru": "овощное тесто",
     "ingredients_ru": "2 баклажана, 300 г вареного нута, 400 г нарезанных помидоров, 1 луковица, 2 зубчика чеснока, 1 ч. л. орегано",
     "recipe_ru": "<p>Запеките кубики баклажана.</p><p>Смешайте с нутом, помидорами, луком, чесноком и орегано.</p><p>Запекайте до загустения и карамелизации по краям.</p>",
@@ -17050,7 +17050,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощное тесто"
   },
   {
-    "id": 322,
+    "id": 311,
     "source_id": "BR-E115",
     "name": "Пилешки кюфтета с тиквички",
     "base": "пилешки кюфтета",
@@ -17075,7 +17075,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Hähnchenfleischbällchen mit Zucchini",
     "base_de": "Hähnchenfleischbällchen",
     "ingredients_de": "400 g Hähnchenhackfleisch, 1 mittelgroße Zucchini, 1 Ei, 45 g Reismehl, 3 Frühlingszwiebeln, 1 Zitrone",
-    "recipe_de": "<p>Die geriebene Zucchini ausdrücken.</p><p>Mit dem Hähnchenhackfleisch, dem Ei, dem Mehl, den Frühlingszwiebeln und der Zitronenschale vermengen.</p><p>Zu Fleischbällchen formen und backen, bis sie gar sind.</p>",
+    "recipe_de": "<p>Die geriebene Zucchini ausdrücken.</p><p>Mit dem Hähnchenhackfleisch, Ei, Mehl, Frühlingszwiebeln und Zitronenschale vermengen.</p><p>Zu Bällchen formen und backen, bis sie gar sind.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Weltküche",
     "tag_de": "Hähnchenfleischbällchen",
@@ -17105,7 +17105,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "куриные фрикадельки"
   },
   {
-    "id": 323,
+    "id": 312,
     "source_id": "BR-E116",
     "name": "Печени картофи с доматена леща",
     "base": "достъпно основно",
@@ -17160,7 +17160,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "доступный базовый"
   },
   {
-    "id": 326,
+    "id": 313,
     "source_id": "BR-E124",
     "name": "Бразилски тапиока палачинки с банан и кокос",
     "base": "тапиока палачинки",
@@ -17215,7 +17215,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блинчики из тапиоки"
   },
   {
-    "id": 327,
+    "id": 314,
     "source_id": "BR-E125",
     "name": "Корейски зеленчукови оризови палачинки",
     "base": "оризови палачинки",
@@ -17270,7 +17270,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовые блинчики"
   },
   {
-    "id": 329,
+    "id": 315,
     "source_id": "BR-E129",
     "name": "Филипинско чампорадо с кокос и банан",
     "base": "шоколадова оризова каша",
@@ -17299,7 +17299,7 @@ window.BREAKFAST_DATA = [
     "difficulty_de": "Einfach",
     "country_de": "Philippinen",
     "tag_de": "Schokoladenreisbrei",
-    "description_es": "Gachas cremosas de arroz con chocolate, leche de coco, plátano y cacahuetes tostados.",
+    "description_es": "Gachas de arroz cremosas con chocolate, leche de coco, plátano y cacahuetes tostados.",
     "name_es": "Champorado filipino con coco y plátano",
     "base_es": "gachas de arroz con chocolate",
     "ingredients_es": "160 g de arroz glutinoso, 400 ml de leche de coco, 25 g de cacao, 2 plátanos, 2 cucharadas de azúcar moreno, 30 g de cacahuetes, 1 pizca de sal marina",
@@ -17325,7 +17325,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "шоколадная рисовая каша"
   },
   {
-    "id": 330,
+    "id": 316,
     "source_id": "BR-E130",
     "name": "Ямайски калалу с печен плантан и яйца",
     "base": "зеленчуков тиган",
@@ -17350,7 +17350,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Jamaikanisches Callaloo mit gerösteten Kochbananen und Eiern",
     "base_de": "Gemüsepfanne",
     "ingredients_de": "300 g Callaloo oder Spinat, 1 reife Kochbanane, 3 Eier, 2 Tomaten, 3 Frühlingszwiebeln, 1 TL Thymian, 1/2 Chilischote, 1 Limette",
-    "recipe_de": "<p>Die Kochbananenscheiben rösten, bis sie karamellisiert sind.</p><p>Callaloo mit Tomaten, Zwiebel, Thymian und Paprika anbraten.</p><p>Mit weichgekochten Eiern, Kochbanane und Limette servieren.</p>",
+    "recipe_de": "<p>Die Kochbananenscheiben rösten, bis sie karamellisiert sind.</p><p>Callaloo mit Tomaten, Zwiebeln, Thymian und Paprika anbraten.</p><p>Mit weichgekochten Eiern, Kochbanane und Limette servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Jamaika",
     "tag_de": "Gemüsepfanne",
@@ -17380,7 +17380,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "овощная сковорода"
   },
   {
-    "id": 331,
+    "id": 317,
     "source_id": "BR-E131",
     "name": "Ирански куку сабзи с орехи и кисело мляко",
     "base": "билков омлет",
@@ -17405,11 +17405,11 @@ window.BREAKFAST_DATA = [
     "name_de": "Iranisches Kuku Sabzi mit Walnüssen und Joghurt",
     "base_de": "Kräuteromelett",
     "ingredients_de": "6 Eier, 80 g Petersilie, 60 g Koriander, 40 g Dill, 4 Frühlingszwiebeln, 40 g Walnüsse, 25 g getrocknete Berberitzen, 120 g Joghurt",
-    "recipe_de": "<p>Die Kräuter fein hacken und mit den Eiern, Walnüssen und Berberitzen vermengen.</p><p>Die Mischung in einer Pfanne oder im Ofen langsam backen, bis sie fest ist.</p><p>In Scheiben geschnitten mit Joghurt servieren.</p>",
+    "recipe_de": "<p>Die Kräuter fein hacken und mit den Eiern, Walnüssen und Berberitzen vermengen.</p><p>Die Masse in einer Pfanne oder im Ofen langsam backen, bis sie fest ist.</p><p>In Scheiben geschnitten mit Joghurt servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Iran",
     "tag_de": "Kräuteromelett",
-    "description_es": "Tortilla persa espesa con hierbas, perejil, cilantro, eneldo, nueces y agracejo.",
+    "description_es": "Tortilla persa gruesa de hierbas con perejil, cilantro, eneldo, nueces y agracejo.",
     "name_es": "Kuku sabzi iraní con nueces y yogur.",
     "base_es": "tortilla de hierbas",
     "ingredients_es": "6 huevos, 80 g de perejil, 60 g de cilantro, 40 g de eneldo, 4 ramitas de cebolleta, 40 g de nueces, 25 g de agracejo seco, 120 g de yogur",
@@ -17435,7 +17435,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "омлет с травами"
   },
   {
-    "id": 332,
+    "id": 318,
     "source_id": "BR-E133",
     "name": "Мексикански енфрихоладас с яйце и авокадо",
     "base": "бобени тортили",
@@ -17490,7 +17490,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тортильи из бобов"
   },
   {
-    "id": 333,
+    "id": 319,
     "source_id": "BR-E137",
     "name": "Новозеландски хаш с кумара, грах и поширано яйце",
     "base": "хаш от сладък картоф",
@@ -17535,7 +17535,7 @@ window.BREAKFAST_DATA = [
     "difficulty_fr": "Moyen",
     "country_fr": "Nouvelle-Zélande",
     "tag_fr": "hachis de patates douces",
-    "description_ru": "Картофельное пюре из золотистой бататы с зеленым горошком, шпинатом, мятой и яйцом-пашот.",
+    "description_ru": "Картофельное рагу из золотистой бататы с зеленым горошком, шпинатом, мятой и яйцом-пашот.",
     "name_ru": "Новозеландское рагу с бататом, горошком и яйцом-пашот",
     "base_ru": "рагу из сладкого картофеля",
     "ingredients_ru": "500 г сладкого картофеля, 160 г гороха, 100 г шпината, 3 яйца, 1/2 красной луковицы, 2 ст. л. мяты, 1/2 лимона, 1 ст. л. оливкового масла",
@@ -17545,7 +17545,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рагу из сладкого картофеля"
   },
   {
-    "id": 334,
+    "id": 320,
     "source_id": "BR-E140",
     "name": "Южноафрикански мили пап с доматен релиш и яйца",
     "base": "царевична каша",
@@ -17570,7 +17570,7 @@ window.BREAKFAST_DATA = [
     "name_de": "Südafrikanischer Mielie Pap mit Tomatenrelish und Eiern",
     "base_de": "Maisbrei",
     "ingredients_de": "180 g Maismehl, 400 g Tomaten, 3 Eier, 120 g Spinat, 1 Zwiebel, 1 rote Paprika, 1/2 TL geräucherter Pfeffer, 1 EL Öl",
-    "recipe_de": "<p>Kochen Sie den Maisgrieß, bis eine glatte, dicke Paste entsteht.</p><p>Dünsten Sie Zwiebel und Paprika an, geben Sie die Tomaten und das geräucherte Paprikapulver hinzu und lassen Sie die Sauce andicken.</p><p>Servieren Sie das Gericht mit Spinat und Eiern.</p>",
+    "recipe_de": "<p>Den Maisgrieß zu einer glatten, dicken Paste kochen.</p><p>Zwiebel und Paprika anbraten, Tomaten und geräuchertes Paprikapulver hinzufügen und eindicken lassen.</p><p>Mit Spinat und Eiern servieren.</p>",
     "difficulty_de": "Mittel",
     "country_de": "Südafrika",
     "tag_de": "Maisbrei",
@@ -17594,13 +17594,13 @@ window.BREAKFAST_DATA = [
     "name_ru": "Южноафриканская каша mielie pap с томатным релишем и яйцами",
     "base_ru": "кукурузная каша",
     "ingredients_ru": "180 г кукурузной муки, 400 г помидоров, 3 яйца, 120 г шпината, 1 луковица, 1 красный перец, 1/2 ч. л. копченого перца, 1 ст. л. масла",
-    "recipe_ru": "<p>Обжарьте кукурузную муку до образования однородной густой пасты.</p><p>Обжарьте лук и перец, добавьте помидоры и копченую паприку и загустите соус.</p><p>Подавайте со шпинатом и яйцами.</p>",
+    "recipe_ru": "<p>Обжарьте кукурузную муку до получения однородной густой пасты.</p><p>Обжарьте лук и перец, добавьте помидоры и копченую паприку и загустите соус.</p><p>Подавайте со шпинатом и яйцами.</p>",
     "difficulty_ru": "Средне",
     "country_ru": "Южная Африка",
     "tag_ru": "кукурузная каша"
   },
   {
-    "id": 335,
+    "id": 321,
     "source_id": "BR-E141",
     "name": "Френска сока с печени домати и билки",
     "base": "нахутена палачинка",
@@ -17655,7 +17655,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блинчик из нута"
   },
   {
-    "id": 336,
+    "id": 322,
     "source_id": "BR-E142",
     "name": "Корейски геран бап със спанак и сусам",
     "base": "оризова купа с яйце",
@@ -17710,7 +17710,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовая миска с яйцом"
   },
   {
-    "id": 337,
+    "id": 323,
     "source_id": "BR-E143",
     "name": "Бразилски тапиока палачинки със сирене и домат",
     "base": "тапиока палачинки",
@@ -17765,7 +17765,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блинчики из тапиоки"
   },
   {
-    "id": 338,
+    "id": 324,
     "source_id": "BR-E144",
     "name": "Полски картофени плацки с гъби и кисело мляко",
     "base": "картофени палачинки",
@@ -17786,7 +17786,7 @@ window.BREAKFAST_DATA = [
     "difficulty_en": "Medium",
     "country_en": "Poland",
     "tag_en": "potato pancakes",
-    "description_de": "Goldene Kartoffelpuffer mit aromatischen Champignons, Dill und frischer Joghurtsauce.",
+    "description_de": "Goldene Kartoffelpuffer mit aromatischen Pilzen, Dill und frischer Joghurtsauce.",
     "name_de": "Polnische Kartoffelpuffer mit Pilzen und Joghurt",
     "base_de": "Kartoffelpuffer",
     "ingredients_de": "700 g Kartoffeln, 1 Zwiebel, 1 Ei, 2 EL Kartoffelstärke, 300 g Champignons, 180 g Joghurt, 20 g Dill, 3 EL Öl",
@@ -17806,7 +17806,7 @@ window.BREAKFAST_DATA = [
     "name_fr": "Crêpes de pommes de terre polonaises aux champignons et au yaourt",
     "base_fr": "galettes de pommes de terre",
     "ingredients_fr": "700 g de pommes de terre, 1 oignon, 1 œuf, 2 cuillères à soupe de fécule de pomme de terre, 300 g de champignons, 180 g de yaourt, 20 g d’aneth, 3 ​​cuillères à soupe d’huile",
-    "recipe_fr": "<p>Râpez les pommes de terre et l'oignon, puis égouttez-les bien.</p><p>Mélangez-les avec l'œuf et la fécule, et faites cuire de fines crêpes.</p><p>Faites dorer les champignons séparément.</p><p>Servez les crêpes avec les champignons, le yaourt et l'aneth.</p>",
+    "recipe_fr": "<p>Râpez les pommes de terre et l'oignon, puis égouttez-les bien.</p><p>Mélangez-les avec l'œuf et la fécule, et faites cuire des crêpes fines.</p><p>Faites dorer les champignons séparément.</p><p>Servez les crêpes avec les champignons, le yaourt et l'aneth.</p>",
     "difficulty_fr": "Moyen",
     "country_fr": "Pologne",
     "tag_fr": "galettes de pommes de terre",
@@ -17820,7 +17820,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "картофельные оладьи"
   },
   {
-    "id": 339,
+    "id": 325,
     "source_id": "BR-E149",
     "name": "Нигерийски акара с царевичен оги и доматен релиш",
     "base": "бобени питки",
@@ -17875,7 +17875,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бобовые лепешки"
   },
   {
-    "id": 340,
+    "id": 326,
     "source_id": "BR-E150",
     "name": "Швейцарски рьощи с праз и яйца на очи",
     "base": "картофено рьощи",
@@ -17930,7 +17930,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "картофельные рёшти"
   },
   {
-    "id": 341,
+    "id": 327,
     "source_id": "BR-E151",
     "name": "Виетнамски бань сео с тофу, мунг боб и билки",
     "base": "оризова палачинка",
@@ -17985,7 +17985,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "рисовый блин"
   },
   {
-    "id": 342,
+    "id": 328,
     "source_id": "BR-C119",
     "name": "Южноиндийски appam с кокосова зеленчукова яхния",
     "base": "ферментирали оризови палачинки",
@@ -18040,7 +18040,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "ферментированные рисовые блинчики"
   },
   {
-    "id": 343,
+    "id": 329,
     "source_id": "BR-C120",
     "name": "Венецуелски cachapas със сирене, черен боб и авокадо",
     "base": "царевични палачинки",
@@ -18095,7 +18095,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "блины из свежей кукурузы"
   },
   {
-    "id": 344,
+    "id": 330,
     "source_id": "BR-C138",
     "name": "Румънска mămăligă с гъби, поширано яйце и telemea",
     "base": "царевична каша с гъби",
@@ -18150,7 +18150,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "кукурузная каша с грибами"
   },
   {
-    "id": 345,
+    "id": 331,
     "source_id": "BR-C139",
     "name": "Хаитянска каша от зелен живовляк с кокос и банан",
     "base": "кокосова каша от живовляк",
@@ -18205,7 +18205,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "кокосовая каша из плантана"
   },
   {
-    "id": 346,
+    "id": 332,
     "source_id": "BR-C141",
     "name": "Салвадорски pupusas с черен боб, сирене и curtido",
     "base": "пълнени царевични питки",
@@ -18260,7 +18260,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "кукурузные лепёшки с начинкой"
   },
   {
-    "id": 347,
+    "id": 333,
     "source_id": "BR-C143",
     "name": "Мозамбикска каша от касава и кокос с манго и фъстъци",
     "base": "касава с кокос и манго",
@@ -18315,7 +18315,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "маниок с кокосом и манго"
   },
   {
-    "id": 348,
+    "id": 334,
     "source_id": "BR-C146",
     "name": "Сенегалски thiakry с просо, кисело мляко и портокал",
     "base": "сенегалска купа с просо",
@@ -18370,7 +18370,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "Сенегальская миска с пшеном"
   },
   {
-    "id": 349,
+    "id": 335,
     "source_id": "BR-C153",
     "name": "Филипински tortang talong с доматен релиш и чеснов ориз",
     "base": "филипински омлет с патладжан",
@@ -18425,7 +18425,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "филиппинский омлет с баклажаном"
   },
   {
-    "id": 350,
+    "id": 336,
     "source_id": "BR-C156",
     "name": "Угандийски katogo с матоке, червен боб и авокадо",
     "base": "угандийска яхния с матоке",
@@ -18480,7 +18480,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "угандийское рагу из матоке"
   },
   {
-    "id": 351,
+    "id": 337,
     "source_id": "BR-C158",
     "name": "Индийски pesarattu с джинджифилово-кокосово чътни",
     "base": "андхра палачинки от мунг",
@@ -18535,7 +18535,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "андхрские блины из зелёного маша"
   },
   {
-    "id": 352,
+    "id": 338,
     "source_id": "BR-C163",
     "name": "Бирмански mohinga с риба, оризови нудъли и яйце",
     "base": "бирманска рибена супа",
@@ -18590,7 +18590,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "мьянманский рыбный суп с лапшой"
   },
   {
-    "id": 353,
+    "id": 339,
     "source_id": "BR-C164",
     "name": "Грузински chvishtari със sulguni и орехова салата",
     "base": "грузински царевични питки",
@@ -18645,7 +18645,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "грузинские кукурузные лепёшки с сыром"
   },
   {
-    "id": 354,
+    "id": 340,
     "source_id": "BR-C166",
     "name": "Тайландски khao tom goong с ориз, скариди и джинджифил",
     "base": "тайландска оризова супа",
@@ -18700,7 +18700,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "тайский рисовый суп"
   },
   {
-    "id": 355,
+    "id": 341,
     "source_id": "BR-C167",
     "name": "Нигерийски moi moi с просено pap и доматен релиш",
     "base": "нигерийски пудинг от боб",
@@ -18755,7 +18755,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "нигерийский паровой пудинг из фасоли"
   },
   {
-    "id": 356,
+    "id": 342,
     "source_id": "BR-C169",
     "name": "Танзанийски vitumbua с кокос, кардамон и манго",
     "base": "танзанийски оризови питки",
@@ -18810,7 +18810,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "танзанийские рисово-кокосовые лепёшки"
   },
   {
-    "id": 357,
+    "id": 343,
     "source_id": "BR-C170",
     "name": "Перуански tacu tacu с яйце и salsa criolla",
     "base": "перуански оризово-бобени питки",
@@ -18865,7 +18865,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "перуанские рисово-фасолевые котлеты"
   },
   {
-    "id": 358,
+    "id": 344,
     "source_id": "BR-C181",
     "name": "Индийска сабудана кичди с картофи и фъстъци",
     "base": "индийска безглутенова закуска",
@@ -18920,7 +18920,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "индийский безглютеновый завтрак"
   },
   {
-    "id": 359,
+    "id": 345,
     "source_id": "BR-C188",
     "name": "Бразилски пао де кейжо с папая и лайм",
     "base": "бразилски безглутенови хлебчета",
@@ -18975,7 +18975,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бразильский безглютеновый сырный хлеб"
   },
   {
-    "id": 360,
+    "id": 346,
     "source_id": "BR-C194",
     "name": "Доминиканско мангу с яйца, пържено сирене и червен лук",
     "base": "доминиканска плантан закуска",
@@ -19030,7 +19030,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "доминиканский завтрак из плантанов"
   },
   {
-    "id": 361,
+    "id": 347,
     "source_id": "BR-C203",
     "name": "Непалски сел роти с кисело мляко, банан и нар",
     "base": "непалски оризови пръстени",
@@ -19085,7 +19085,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "непальские рисовые кольца"
   },
   {
-    "id": 363,
+    "id": 348,
     "source_id": "BR-C209",
     "name": "Бангладешко чира дои с манго, банан и фурми",
     "base": "бангладешка оризова купа",
@@ -19140,7 +19140,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "бангладешская рисовая миска"
   },
   {
-    "id": 364,
+    "id": 349,
     "source_id": "BR-C210",
     "name": "Италианска фарината с печени домати и яйце",
     "base": "лигурска нахутена пита",
@@ -19195,7 +19195,7 @@ window.BREAKFAST_DATA = [
     "tag_ru": "лигурийская нутовая лепёшка"
   },
   {
-    "id": 365,
+    "id": 350,
     "source_id": "BR-C218",
     "name": "Бретонска елдена галета с яйце, шунка и сирене",
     "base": "бретонска елдена галета",
@@ -19248,5 +19248,830 @@ window.BREAKFAST_DATA = [
     "difficulty_ru": "Средне",
     "country_ru": "Франция",
     "tag_ru": "бретонская гречневая галета"
+  },
+  {
+    "id": 351,
+    "source_id": "BR-C227",
+    "name": "Мадагаскарски mofo gasy с кокос, манго и маракуя",
+    "base": "мадагаскарски оризови питки",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1vsen5tQTijDc2WjHRINHLC7PltCMwphk/view?usp=drivesdk",
+    "description": "Меки ферментирали оризови питки с нежна ванилия и кокос, поднесени с свежо манго, маракуя и кокосово кисело мляко.",
+    "ingredients": "220 г оризово брашно, 80 г сварен бял ориз, 400 мл кокосово мляко, 5 г суха мая, 35 г тръстикова захар, 1 ч.л. ванилов екстракт, 3 г сол, 15 мл неутрално олио, 1 голямо манго, 2 маракуи, 200 г кокосово кисело мляко",
+    "recipe": "<p>Пасирай сварения ориз със 150 мл кокосово мляко до гладка смес</p><p>Разтвори маята и половината захар в 100 мл хладко кокосово мляко и остави 8 минути</p><p>Смеси оризовото брашно, оризовата смес, маята, останалото мляко, ванилията и солта</p><p>Покрий и остави 60 минути на топло, докато тестото стане шуплесто</p><p>Намажи леко вдлъбнатините на тиган за малки питки и сипи тесто до две трети</p><p>Печи на умерен огън по 2–3 минути от страна до златисто</p><p>Поднеси топли с кокосово кисело мляко, манго и маракуя</p>",
+    "time": 35,
+    "difficulty": "Средно",
+    "country": "Мадагаскар",
+    "tag": "мадагаскарски оризови питки",
+    "description_en": "Soft fermented rice cakes scented with vanilla and coconut, served with fresh mango, passion fruit and coconut yogurt.",
+    "name_en": "Malagasy mofo gasy with coconut, mango and passion fruit",
+    "base_en": "Malagasy rice cakes",
+    "ingredients_en": "220 g rice flour, 80 g cooked white rice, 400 ml coconut milk, 5 g dry yeast, 35 g cane sugar, 1 tsp vanilla extract, 3 g salt, 15 ml neutral oil, 1 large mango, 2 passion fruits, 200 g coconut yogurt",
+    "recipe_en": "<p>Blend the cooked rice with 150 ml coconut milk until smooth</p><p>Dissolve the yeast and half the sugar in 100 ml lukewarm coconut milk and leave for 8 minutes</p><p>Mix the rice flour, rice purée, yeast mixture, remaining milk, vanilla and salt</p><p>Cover and ferment in a warm place for 60 minutes until bubbly</p><p>Lightly oil the wells of a small-cake pan and fill each two-thirds full</p><p>Cook over medium heat for 2–3 minutes per side until golden</p><p>Serve warm with coconut yogurt, mango and passion fruit</p>",
+    "difficulty_en": "Medium",
+    "country_en": "Madagascar",
+    "tag_en": "Malagasy rice cakes",
+    "description_de": "Weiche fermentierte Reisküchlein mit Vanille und Kokos, serviert mit Mango, Passionsfrucht und Kokosjoghurt.",
+    "name_de": "Madagassische Mofo Gasy mit Kokos, Mango und Passionsfrucht",
+    "base_de": "madagassische Reisküchlein",
+    "ingredients_de": "220 g Reismehl, 80 g gekochter weißer Reis, 400 ml Kokosmilch, 5 g Trockenhefe, 35 g Rohrzucker, 1 TL Vanilleextrakt, 3 g Salz, 15 ml neutrales Öl, 1 große Mango, 2 Passionsfrüchte, 200 g Kokosjoghurt",
+    "recipe_de": "<p>Gekochten Reis mit 150 ml Kokosmilch glatt pürieren</p><p>Hefe und die Hälfte des Zuckers in 100 ml lauwarmer Kokosmilch auflösen und 8 Minuten stehen lassen</p><p>Reismehl, Reispüree, Hefemischung, restliche Milch, Vanille und Salz verrühren</p><p>Abdecken und 60 Minuten warm gehen lassen, bis der Teig Blasen wirft</p><p>Die Mulden einer Pfanne für kleine Küchlein leicht ölen und zu zwei Dritteln füllen</p><p>Bei mittlerer Hitze pro Seite 2–3 Minuten goldbraun backen</p><p>Warm mit Kokosjoghurt, Mango und Passionsfrucht servieren</p>",
+    "difficulty_de": "Mittel",
+    "country_de": "Madagaskar",
+    "tag_de": "madagassische Reisküchlein",
+    "description_es": "Tiernas tortitas fermentadas de arroz con vainilla y coco, acompañadas de mango, maracuyá y yogur de coco.",
+    "name_es": "Mofo gasy malgache con coco, mango y maracuyá",
+    "base_es": "tortitas de arroz malgaches",
+    "ingredients_es": "220 g harina de arroz, 80 g arroz blanco cocido, 400 ml leche de coco, 5 g levadura seca, 35 g azúcar de caña, 1 cdta extracto de vainilla, 3 g sal, 15 ml aceite neutro, 1 mango grande, 2 maracuyás, 200 g yogur de coco",
+    "recipe_es": "<p>Tritura el arroz cocido con 150 ml de leche de coco hasta obtener una crema</p><p>Disuelve la levadura y la mitad del azúcar en 100 ml de leche de coco tibia y deja 8 minutos</p><p>Mezcla la harina, la crema de arroz, la levadura, el resto de la leche, la vainilla y la sal</p><p>Tapa y fermenta 60 minutos en un lugar cálido hasta que aparezcan burbujas</p><p>Engrasa ligeramente los huecos de una sartén para tortitas y llena cada uno hasta dos tercios</p><p>Cocina a fuego medio 2–3 minutos por lado hasta dorar</p><p>Sirve caliente con yogur de coco, mango y maracuyá</p>",
+    "difficulty_es": "Media",
+    "country_es": "Madagascar",
+    "tag_es": "tortitas de arroz malgaches",
+    "description_fr": "Petits gâteaux de riz fermenté, moelleux et parfumés à la vanille et au coco, servis avec mangue, passion et yaourt de coco.",
+    "name_fr": "Mofo gasy malgaches à la noix de coco, mangue et fruit de la passion",
+    "base_fr": "gâteaux de riz malgaches",
+    "ingredients_fr": "220 g farine de riz, 80 g riz blanc cuit, 400 ml lait de coco, 5 g levure sèche, 35 g sucre de canne, 1 c. à café extrait de vanille, 3 g sel, 15 ml huile neutre, 1 grosse mangue, 2 fruits de la passion, 200 g yaourt de coco",
+    "recipe_fr": "<p>Mixez le riz cuit avec 150 ml de lait de coco jusqu’à obtenir une crème lisse</p><p>Délayez la levure et la moitié du sucre dans 100 ml de lait de coco tiède et laissez 8 minutes</p><p>Mélangez la farine, la crème de riz, la levure, le reste du lait, la vanille et le sel</p><p>Couvrez et laissez fermenter 60 minutes au chaud jusqu’à ce que la pâte soit mousseuse</p><p>Huilez légèrement les alvéoles d’une poêle à petits gâteaux et remplissez-les aux deux tiers</p><p>Faites cuire à feu moyen 2–3 minutes de chaque côté</p><p>Servez chaud avec le yaourt de coco, la mangue et les fruits de la passion</p>",
+    "difficulty_fr": "Moyen",
+    "country_fr": "Madagascar",
+    "tag_fr": "gâteaux de riz malgaches",
+    "description_ru": "Мягкие ферментированные рисовые лепёшки с ванилью и кокосом, поданные с манго, маракуйей и кокосовым йогуртом.",
+    "name_ru": "Мадагаскарские мофо гаси с кокосом, манго и маракуйей",
+    "base_ru": "мадагаскарские рисовые лепёшки",
+    "ingredients_ru": "220 г рисовой муки, 80 г варёного белого риса, 400 мл кокосового молока, 5 г сухих дрожжей, 35 г тростникового сахара, 1 ч.л. ванильного экстракта, 3 г соли, 15 мл нейтрального масла, 1 большое манго, 2 маракуйи, 200 г кокосового йогурта",
+    "recipe_ru": "<p>Пробейте варёный рис со 150 мл кокосового молока до однородности</p><p>Растворите дрожжи и половину сахара в 100 мл тёплого кокосового молока и оставьте на 8 минут</p><p>Смешайте рисовую муку, рисовое пюре, дрожжи, оставшееся молоко, ваниль и соль</p><p>Накройте и оставьте в тепле на 60 минут до появления пузырьков</p><p>Слегка смажьте ячейки сковороды для маленьких лепёшек и заполните на две трети</p><p>Готовьте на среднем огне по 2–3 минуты с каждой стороны</p><p>Подавайте тёплыми с кокосовым йогуртом, манго и маракуйей</p>",
+    "difficulty_ru": "Средне",
+    "country_ru": "Мадагаскар",
+    "tag_ru": "мадагаскарские рисовые лепёшки"
+  },
+  {
+    "id": 352,
+    "source_id": "FF-C070",
+    "name": "Испанско гаспачо",
+    "base": "студена лятна супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1-YQxqa-xfeJC4kHHsXiprC_6NtH9pnu1/view?usp=drivesdk",
+    "description": "Студена супа от сурови домати, краставица и чушка, сгъстена само със зехтин, без хляб.",
+    "ingredients": "1 кг узрели домати, 1 краставица (200 г), 1 червена чушка, 1/2 малка глава червен лук, 1 малка скилидка чесън, 60 мл зехтин, 2 с.л. червен винен оцет, 100 мл студена вода, 1 ч.л. сол",
+    "recipe": "<p>Обели краставицата и почисти чушката от семките.</p><p>Нарежи на ситни кубчета по 2 с.л. от двете и ги прибери в хладилника за поднасяне.</p><p>Нарежи доматите, лука, чесъна и останалите краставица и чушка на едри парчета.</p><p>Пасирай зеленчуците с водата, оцета и солта за 2 минути, докато станат гладки.</p><p>Налей зехтина на тънка струя, докато пасаторът работи.</p><p>Прецеди през сито, ако искаш съвсем гладка супа.</p><p>Охлади гаспачото в хладилник поне 2 часа.</p><p>Разбъркай го и го поднеси с кубчетата зеленчуци отгоре.</p>",
+    "time": 135,
+    "difficulty": "Трудно",
+    "country": "Испания",
+    "tag": "студена лятна супа",
+    "description_en": "A cold soup of raw tomatoes, cucumber and pepper, given body by olive oil alone, with no bread.",
+    "name_en": "Spanish gazpacho",
+    "base_en": "cold summer soup",
+    "ingredients_en": "1 kg ripe tomatoes, 1 cucumber (200 g), 1 red pepper, 1/2 small red onion, 1 small garlic clove, 60 ml olive oil, 2 tbsp red wine vinegar, 100 ml cold water, 1 tsp salt",
+    "recipe_en": "<p>Peel the cucumber and deseed the pepper.</p><p>Finely dice 2 tbsp of each and keep in the fridge for serving.</p><p>Roughly chop the tomatoes, onion, garlic and the remaining cucumber and pepper.</p><p>Blend the vegetables with the water, vinegar and salt for 2 minutes until smooth.</p><p>Pour in the olive oil in a thin stream with the blender running.</p><p>Pass through a sieve if you want a very smooth soup.</p><p>Chill the gazpacho for at least 2 hours.</p><p>Stir and serve topped with the diced vegetables.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Spain",
+    "tag_en": "cold summer soup",
+    "description_de": "Kalte Suppe aus rohen Tomaten, Gurke und Paprika, nur mit Olivenöl gebunden und ganz ohne Brot.",
+    "name_de": "Spanischer Gazpacho",
+    "base_de": "kalte Sommersuppe",
+    "ingredients_de": "1 kg reife Tomaten, 1 Salatgurke (200 g), 1 rote Paprikaschote, 1/2 kleine rote Zwiebel, 1 kleine Knoblauchzehe, 60 ml Olivenöl, 2 EL Rotweinessig, 100 ml kaltes Wasser, 1 TL Salz",
+    "recipe_de": "<p>Gurke schälen und Paprikaschote entkernen.</p><p>Von beidem je 2 EL fein würfeln und zum Servieren kalt stellen.</p><p>Tomaten, Zwiebel, Knoblauch und die restliche Gurke und Paprikaschote grob schneiden.</p><p>Das Gemüse mit Wasser, Essig und Salz 2 Minuten glatt pürieren.</p><p>Das Olivenöl bei laufendem Mixer in dünnem Strahl zugießen.</p><p>Für eine besonders feine Suppe durch ein Sieb streichen.</p><p>Den Gazpacho mindestens 2 Stunden kalt stellen.</p><p>Umrühren und mit den Gemüsewürfeln servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Spanien",
+    "tag_de": "kalte Sommersuppe",
+    "description_es": "Sopa fría de tomate crudo, pepino y pimiento, ligada solo con aceite de oliva y sin pan.",
+    "name_es": "Gazpacho español",
+    "base_es": "sopa fría de verano",
+    "ingredients_es": "1 kg de tomates maduros, 1 pepino (200 g), 1 pimiento rojo, 1/2 cebolla roja pequeña, 1 diente de ajo pequeño, 60 ml de aceite de oliva, 2 cucharadas de vinagre de vino tinto, 100 ml de agua fría, 1 cucharadita de sal",
+    "recipe_es": "<p>Pela el pepino y quita las semillas al pimiento.</p><p>Corta 2 cucharadas de cada uno en daditos y guárdalos en la nevera para servir.</p><p>Trocea los tomates, la cebolla, el ajo y el resto del pepino y del pimiento.</p><p>Tritura las verduras con el agua, el vinagre y la sal durante 2 minutos, hasta que quede una crema lisa.</p><p>Añade el aceite en un hilo fino con la batidora en marcha.</p><p>Cuela el gazpacho si lo quieres muy fino.</p><p>Enfría el gazpacho en la nevera al menos 2 horas.</p><p>Remueve y sirve con los daditos de verdura por encima.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "España",
+    "tag_es": "sopa fría de verano",
+    "description_fr": "Soupe froide de tomates crues, concombre et poivron, liée à l'huile d'olive et sans pain.",
+    "name_fr": "Gaspacho espagnol",
+    "base_fr": "soupe froide d'été",
+    "ingredients_fr": "1 kg de tomates mûres, 1 concombre (200 g), 1 poivron rouge, 1/2 petit oignon rouge, 1 petite gousse d'ail, 60 ml d'huile d'olive, 2 c. à soupe de vinaigre de vin rouge, 100 ml d'eau froide, 1 c. à café de sel",
+    "recipe_fr": "<p>Pelez le concombre et épépinez le poivron.</p><p>Coupez 2 c. à soupe de chacun en petits dés et gardez-les au frais pour le service.</p><p>Coupez grossièrement les tomates, l'oignon, l'ail et le reste du concombre et du poivron.</p><p>Mixez les légumes avec l'eau, le vinaigre et le sel pendant 2 minutes, jusqu'à ce que la soupe soit lisse.</p><p>Versez l'huile d'olive en mince filet sans arrêter le mixeur.</p><p>Passez la soupe au tamis si vous la voulez très fine.</p><p>Laissez le gaspacho au moins 2 heures au réfrigérateur.</p><p>Remuez et servez avec les dés de légumes.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Espagne",
+    "tag_fr": "soupe froide d'été",
+    "description_ru": "Холодный суп из сырых помидоров, огурца и сладкого перца с оливковым маслом и без хлеба.",
+    "name_ru": "Испанский гаспачо",
+    "base_ru": "холодный летний суп",
+    "ingredients_ru": "1 кг спелых помидоров, 1 огурец (200 г), 1 красный сладкий перец, 1/2 небольшой красной луковицы, 1 маленький зубчик чеснока, 60 мл оливкового масла, 2 ст. л. красного винного уксуса, 100 мл холодной воды, 1 ч. л. соли",
+    "recipe_ru": "<p>Очистите огурец от кожуры, а перец от семян.</p><p>Нарежьте по 2 ст. л. того и другого мелкими кубиками и уберите в холодильник для подачи.</p><p>Крупно нарежьте помидоры, лук, чеснок, оставшиеся огурец и перец.</p><p>Измельчите овощи в блендере с водой, уксусом и солью за 2 минуты до гладкости.</p><p>Влейте оливковое масло тонкой струйкой, не выключая блендер.</p><p>Для самой нежной текстуры протрите суп через сито.</p><p>Охладите гаспачо в холодильнике не менее 2 часов.</p><p>Перемешайте и подавайте с кубиками овощей.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Испания",
+    "tag_ru": "холодный летний суп"
+  },
+  {
+    "id": 353,
+    "source_id": "FF-C071",
+    "name": "Ахо бланко с грозде",
+    "base": "студена бадемова супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1MQIDwZg0MakZ01S7J99pNV4kwq4GcSAG/view?usp=drivesdk",
+    "description": "Студена андалуска супа от бадеми и чесън, сгъстена само с ядките и поднесена със сладко грозде.",
+    "ingredients": "200 г белени сурови бадеми, 1 скилидка чесън, 700 мл студена вода, 80 мл зехтин, 2 с.л. бял винен оцет, 3/4 ч.л. сол, 200 г бяло грозде без семки",
+    "recipe": "<p>Накисни бадемите в 300 мл от водата за 1 час в хладилника.</p><p>Пасирай бадемите с водата от накисването, чесъна и солта за 3 минути, докато станат на гладка паста.</p><p>Добави 70 мл от зехтина на тънка струя, после оцета и останалата вода.</p><p>Пасирай още 1 минута.</p><p>Прецеди супата през ситна цедка и я охлади в хладилник за 1 час.</p><p>Разрежи гроздето на половинки.</p><p>Разбъркай супата, разсипи я и поднеси с гроздето и останалия зехтин.</p>",
+    "time": 135,
+    "difficulty": "Трудно",
+    "country": "Испания",
+    "tag": "студена бадемова супа",
+    "description_en": "A cold Andalusian almond and garlic soup, thickened only with the nuts and served with sweet grapes.",
+    "name_en": "Ajo blanco with grapes",
+    "base_en": "cold almond soup",
+    "ingredients_en": "200 g raw blanched almonds, 1 garlic clove, 700 ml cold water, 80 ml olive oil, 2 tbsp white wine vinegar, 3/4 tsp salt, 200 g seedless white grapes",
+    "recipe_en": "<p>Soak the almonds in 300 ml of the water for 1 hour in the fridge.</p><p>Blend the almonds with their soaking water, the garlic and salt for 3 minutes to a smooth paste.</p><p>Add 70 ml of the olive oil in a thin stream, then the vinegar and the remaining water.</p><p>Blend for 1 more minute.</p><p>Strain the soup through a fine sieve and chill for 1 hour.</p><p>Halve the grapes.</p><p>Stir the soup, pour into bowls and serve with the grapes and the remaining olive oil.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Spain",
+    "tag_en": "cold almond soup",
+    "description_de": "Kalte andalusische Suppe aus Mandeln und Knoblauch, nur mit den Mandeln gebunden, dazu süße Trauben.",
+    "name_de": "Ajo blanco mit Trauben",
+    "base_de": "kalte Mandelsuppe",
+    "ingredients_de": "200 g rohe blanchierte Mandeln, 1 Knoblauchzehe, 700 ml kaltes Wasser, 80 ml Olivenöl, 2 EL Weißweinessig, 3/4 TL Salz, 200 g kernlose helle Trauben",
+    "recipe_de": "<p>Die Mandeln in 300 ml des Wassers 1 Stunde im Kühlschrank einweichen.</p><p>Mandeln mit dem Einweichwasser, Knoblauch und Salz 3 Minuten zu einer glatten Paste mixen.</p><p>70 ml Olivenöl in dünnem Strahl zugießen, dann Essig und das restliche Wasser zugeben.</p><p>Noch 1 Minute mixen.</p><p>Die Suppe durch ein feines Sieb gießen und 1 Stunde kalt stellen.</p><p>Die Trauben halbieren.</p><p>Die Suppe umrühren, in Schalen füllen und mit Trauben und dem restlichen Olivenöl servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Spanien",
+    "tag_de": "kalte Mandelsuppe",
+    "description_es": "Sopa fría andaluza de almendra y ajo, espesada solo con las almendras y servida con uvas dulces.",
+    "name_es": "Ajo blanco con uvas",
+    "base_es": "sopa fría de almendra",
+    "ingredients_es": "200 g de almendras crudas peladas, 1 diente de ajo, 700 ml de agua fría, 80 ml de aceite de oliva, 2 cucharadas de vinagre de vino blanco, 3/4 de cucharadita de sal, 200 g de uvas blancas sin pepitas",
+    "recipe_es": "<p>Remoja las almendras en 300 ml del agua durante 1 hora en la nevera.</p><p>Tritura las almendras con el agua del remojo, el ajo y la sal durante 3 minutos, hasta obtener una pasta fina.</p><p>Añade 70 ml del aceite en un hilo fino y después el vinagre y el resto del agua.</p><p>Tritura 1 minuto más.</p><p>Cuela la sopa por un colador fino y enfríala 1 hora en la nevera.</p><p>Corta las uvas por la mitad.</p><p>Remueve la sopa, repártela en cuencos y sirve con las uvas y el resto del aceite.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "España",
+    "tag_es": "sopa fría de almendra",
+    "description_fr": "Soupe froide andalouse aux amandes et à l'ail, épaissie par les seules amandes, servie avec du raisin.",
+    "name_fr": "Ajo blanco aux raisins",
+    "base_fr": "soupe froide d'amandes",
+    "ingredients_fr": "200 g d'amandes crues émondées, 1 gousse d'ail, 700 ml d'eau froide, 80 ml d'huile d'olive, 2 c. à soupe de vinaigre de vin blanc, 3/4 c. à café de sel, 200 g de raisin blanc sans pépins",
+    "recipe_fr": "<p>Faites tremper les amandes dans 300 ml de l'eau pendant 1 heure au réfrigérateur.</p><p>Mixez les amandes avec leur eau de trempage, l'ail et le sel pendant 3 minutes, jusqu'à obtenir une pâte lisse.</p><p>Ajoutez 70 ml d'huile d'olive en mince filet, puis le vinaigre et le reste de l'eau.</p><p>Mixez encore 1 minute.</p><p>Passez la soupe au tamis fin et laissez-la 1 heure au réfrigérateur.</p><p>Coupez les grains de raisin en deux.</p><p>Remuez la soupe, versez-la dans des bols et servez avec le raisin et le reste de l'huile.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Espagne",
+    "tag_fr": "soupe froide d'amandes",
+    "description_ru": "Холодный андалузский суп из миндаля и чеснока, густой благодаря орехам, со сладким виноградом.",
+    "name_ru": "Ахо бланко с виноградом",
+    "base_ru": "холодный миндальный суп",
+    "ingredients_ru": "200 г сырого очищенного миндаля, 1 зубчик чеснока, 700 мл холодной воды, 80 мл оливкового масла, 2 ст. л. белого винного уксуса, 3/4 ч. л. соли, 200 г белого винограда без косточек",
+    "recipe_ru": "<p>Замочите миндаль в 300 мл воды на 1 час в холодильнике.</p><p>Измельчите миндаль в блендере вместе с водой от замачивания, чесноком и солью за 3 минуты до гладкой пасты.</p><p>Влейте тонкой струйкой 70 мл оливкового масла, затем уксус и оставшуюся воду.</p><p>Взбивайте ещё 1 минуту.</p><p>Процедите суп через мелкое сито и охладите 1 час в холодильнике.</p><p>Разрежьте виноград пополам.</p><p>Перемешайте суп, разлейте по мискам и подавайте с виноградом и оставшимся маслом.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Испания",
+    "tag_ru": "холодный миндальный суп"
+  },
+  {
+    "id": 354,
+    "source_id": "FF-C072",
+    "name": "Крем супа от целина и ябълка",
+    "base": "супа без сметана",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/15tcnRtnouZN6TzdmIDH2rz7XT-FXjDxj/view?usp=drivesdk",
+    "description": "Гъста супа от глава целина с леко кисела ябълка, в която картофът замества сметаната.",
+    "ingredients": "1 глава целина (700 г), 2 кисело-сладки ябълки (300 г), 1 картоф (200 г), 1 глава лук, 3 с.л. зехтин, 1 л безглутенов зеленчуков бульон, 1 с.л. лимонов сок, 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Обели целината, картофа и лука и ги нарежи на кубчета.</p><p>Отдели половин ябълка за поднасяне, а останалите обели, почисти и нарежи.</p><p>Загрей 2 с.л. от зехтина в тенджера и задуши лука и целината за 8 минути на среден огън.</p><p>Добави картофа, нарязаните ябълки, бульона и солта.</p><p>Вари под капак 20 минути, докато целината омекне напълно.</p><p>Пасирай супата, докато стане гладка.</p><p>Ако е твърде гъста, разреди я с малко гореща вода.</p><p>Нарежи отделената ябълка на тънки клечици и ги разбъркай с лимоновия сок.</p><p>Поднеси супата с тях, черния пипер и останалия зехтин.</p>",
+    "time": 45,
+    "difficulty": "Трудно",
+    "country": "Франция",
+    "tag": "супа без сметана",
+    "description_en": "A thick celeriac soup with slightly tart apple, where a potato takes the place of cream.",
+    "name_en": "Celeriac and apple soup",
+    "base_en": "creamy without cream",
+    "ingredients_en": "1 celeriac (700 g), 2 sweet-sharp apples (300 g), 1 potato (200 g), 1 onion, 3 tbsp olive oil, 1 litre gluten-free vegetable stock, 1 tbsp lemon juice, 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Peel and dice the celeriac, potato and onion.</p><p>Set aside half an apple for serving, then peel, core and chop the rest.</p><p>Heat 2 tbsp of the olive oil in a pan and soften the onion and celeriac for 8 minutes over a medium heat.</p><p>Add the potato, chopped apples, stock and salt.</p><p>Cover and simmer for 20 minutes until the celeriac is completely soft.</p><p>Blend the soup until smooth.</p><p>If it is too thick, loosen it with a little hot water.</p><p>Cut the reserved apple into thin matchsticks and toss with the lemon juice.</p><p>Serve the soup with the apple, black pepper and remaining olive oil.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "France",
+    "tag_en": "creamy without cream",
+    "description_de": "Sämige Suppe aus Knollensellerie und leicht säuerlichem Apfel, mit Kartoffel statt Sahne gebunden.",
+    "name_de": "Sellerie-Apfel-Suppe",
+    "base_de": "cremig ohne Sahne",
+    "ingredients_de": "1 Knollensellerie (700 g), 2 süß-säuerliche Äpfel (300 g), 1 Kartoffel (200 g), 1 Zwiebel, 3 EL Olivenöl, 1 l glutenfreie Gemüsebrühe, 1 EL Zitronensaft, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Sellerie, Kartoffel und Zwiebel schälen und würfeln.</p><p>Einen halben Apfel zum Servieren beiseitelegen, den Rest schälen, entkernen und schneiden.</p><p>2 EL Olivenöl in einem Topf erhitzen und Zwiebel und Sellerie 8 Minuten bei mittlerer Hitze andünsten.</p><p>Kartoffel, geschnittene Äpfel, Brühe und Salz zugeben.</p><p>Zugedeckt 20 Minuten kochen, bis der Sellerie ganz weich ist.</p><p>Die Suppe glatt pürieren.</p><p>Ist sie zu dick, mit etwas heißem Wasser verdünnen.</p><p>Den beiseitegelegten Apfel in feine Stifte schneiden und mit Zitronensaft mischen.</p><p>Die Suppe mit Apfel, Pfeffer und dem restlichen Olivenöl servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Frankreich",
+    "tag_de": "cremig ohne Sahne",
+    "description_es": "Crema espesa de apionabo con manzana algo ácida, en la que la patata sustituye a la nata.",
+    "name_es": "Crema de apionabo y manzana",
+    "base_es": "crema sin nata",
+    "ingredients_es": "1 apionabo (700 g), 2 manzanas agridulces (300 g), 1 patata (200 g), 1 cebolla, 3 cucharadas de aceite de oliva, 1 l de caldo de verduras sin gluten, 1 cucharada de zumo de limón, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Pela y corta en dados el apionabo, la patata y la cebolla.</p><p>Reserva media manzana para servir y pela, descorazona y trocea el resto.</p><p>Calienta 2 cucharadas del aceite en una olla y rehoga la cebolla y el apionabo 8 minutos a fuego medio.</p><p>Añade la patata, las manzanas troceadas, el caldo y la sal.</p><p>Cuece con tapa 20 minutos, hasta que el apionabo esté muy tierno.</p><p>Tritura la sopa hasta que quede fina.</p><p>Si está demasiado espesa, aclárala con un poco de agua caliente.</p><p>Corta la manzana reservada en bastoncitos finos y mézclalos con el zumo de limón.</p><p>Sirve la crema con la manzana, la pimienta y el resto del aceite.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Francia",
+    "tag_es": "crema sin nata",
+    "description_fr": "Un velouté épais de céleri-rave et de pomme acidulée, où la pomme de terre remplace la crème.",
+    "name_fr": "Velouté de céleri-rave et pomme",
+    "base_fr": "velouté sans crème",
+    "ingredients_fr": "1 céleri-rave (700 g), 2 pommes acidulées (300 g), 1 pomme de terre (200 g), 1 oignon, 3 c. à soupe d'huile d'olive, 1 l de bouillon de légumes sans gluten, 1 c. à soupe de jus de citron, 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Pelez le céleri-rave, la pomme de terre et l'oignon et coupez-les en dés.</p><p>Réservez une demi-pomme pour le service, puis pelez, épépinez et coupez le reste.</p><p>Chauffez 2 c. à soupe d'huile d'olive dans une casserole et faites fondre l'oignon et le céleri-rave 8 minutes à feu moyen.</p><p>Ajoutez la pomme de terre, les pommes coupées, le bouillon et le sel.</p><p>Couvrez et laissez cuire 20 minutes, jusqu'à ce que le céleri-rave soit très tendre.</p><p>Mixez la soupe jusqu'à ce qu'elle soit lisse.</p><p>Si elle est trop épaisse, allongez-la avec un peu d'eau chaude.</p><p>Taillez la pomme réservée en fins bâtonnets et mélangez-les au jus de citron.</p><p>Servez le velouté avec la pomme, le poivre et le reste de l'huile.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "France",
+    "tag_fr": "velouté sans crème",
+    "description_ru": "Густой суп из корня сельдерея с кисло-сладким яблоком, где картофель заменяет сливки.",
+    "name_ru": "Крем-суп из сельдерея и яблока",
+    "base_ru": "крем-суп без сливок",
+    "ingredients_ru": "1 корень сельдерея (700 г), 2 кисло-сладких яблока (300 г), 1 картофелина (200 г), 1 луковица, 3 ст. л. оливкового масла, 1 л безглютенового овощного бульона, 1 ст. л. лимонного сока, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Очистите сельдерей, картофель и лук и нарежьте кубиками.</p><p>Отложите половину яблока для подачи, остальные очистите от кожуры и семян и нарежьте.</p><p>Разогрейте в кастрюле 2 ст. л. оливкового масла и тушите лук с сельдереем 8 минут на среднем огне.</p><p>Добавьте картофель, нарезанные яблоки, бульон и соль.</p><p>Варите под крышкой 20 минут, пока сельдерей не станет совсем мягким.</p><p>Измельчите суп блендером до гладкости.</p><p>Если он слишком густой, разбавьте его небольшим количеством горячей воды.</p><p>Нарежьте отложенное яблоко тонкой соломкой и смешайте с лимонным соком.</p><p>Подавайте суп с яблоком, чёрным перцем и оставшимся маслом.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Франция",
+    "tag_ru": "крем-суп без сливок"
+  },
+  {
+    "id": 355,
+    "source_id": "FF-C073",
+    "name": "Гъбена супа с мащерка",
+    "base": "гъста гъбена супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1PRQ1rtvU7NlMlMA87E4ZRp3KaTvemFyt/view?usp=drivesdk",
+    "description": "Супа от добре запържени гъби и прясна мащерка, сгъстена с картоф вместо с брашно.",
+    "ingredients": "600 г печурки, 1 глава лук, 1 морков, 1 картоф (200 г), 2 скилидки чесън, 3 с.л. зехтин, 4 стръка прясна мащерка, 1 л безглутенов зеленчуков бульон, 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Нарежи гъбите на филийки, а лука, моркова и картофа на ситни кубчета.</p><p>Накълцай чесъна.</p><p>Загрей зехтина в широка тенджера и запържи гъбите на силен огън за 8 до 10 минути, докато водата им се изпари и станат златисти.</p><p>Отдели 4 с.л. за поднасяне.</p><p>Намали огъня, добави лука и моркова и ги задуши 5 минути.</p><p>Сложи чесъна и листенцата от 3 стръка мащерка и бъркай 1 минута.</p><p>Добави картофа, бульона, солта и черния пипер.</p><p>Вари под капак 15 минути, докато картофът омекне.</p><p>Пасирай половината супа и я върни в тенджерата.</p><p>Поднеси с отделените гъби и листенцата от последния стрък мащерка.</p>",
+    "time": 45,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "гъста гъбена супа",
+    "description_en": "A soup of well-browned mushrooms and fresh thyme, thickened with potato instead of flour.",
+    "name_en": "Mushroom soup with thyme",
+    "base_en": "thick mushroom soup",
+    "ingredients_en": "600 g button mushrooms, 1 onion, 1 carrot, 1 potato (200 g), 2 garlic cloves, 3 tbsp olive oil, 4 sprigs fresh thyme, 1 litre gluten-free vegetable stock, 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Slice the mushrooms and finely dice the onion, carrot and potato.</p><p>Chop the garlic.</p><p>Heat the olive oil in a wide pan and fry the mushrooms over a high heat for 8 to 10 minutes until their liquid evaporates and they turn golden.</p><p>Set aside 4 tbsp for serving.</p><p>Lower the heat, add the onion and carrot and soften for 5 minutes.</p><p>Add the garlic and the leaves from 3 thyme sprigs and stir for 1 minute.</p><p>Add the potato, stock, salt and black pepper.</p><p>Cover and simmer for 15 minutes until the potato is soft.</p><p>Blend half the soup and return it to the pan.</p><p>Serve with the reserved mushrooms and the leaves from the last thyme sprig.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "thick mushroom soup",
+    "description_de": "Suppe aus kräftig gebratenen Pilzen und frischem Thymian, mit Kartoffel statt Mehl gebunden.",
+    "name_de": "Pilzsuppe mit Thymian",
+    "base_de": "sämige Pilzsuppe",
+    "ingredients_de": "600 g Champignons, 1 Zwiebel, 1 Möhre, 1 Kartoffel (200 g), 2 Knoblauchzehen, 3 EL Olivenöl, 4 Zweige frischer Thymian, 1 l glutenfreie Gemüsebrühe, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Champignons in Scheiben schneiden, Zwiebel, Möhre und Kartoffel fein würfeln.</p><p>Knoblauch hacken.</p><p>Olivenöl in einem weiten Topf erhitzen und die Pilze bei starker Hitze 8 bis 10 Minuten braten, bis die Flüssigkeit verdampft ist und sie goldbraun sind.</p><p>4 EL zum Servieren beiseitestellen.</p><p>Hitze reduzieren, Zwiebel und Möhre zugeben und 5 Minuten dünsten.</p><p>Knoblauch und die Blättchen von 3 Thymianzweigen zugeben und 1 Minute rühren.</p><p>Kartoffel, Brühe, Salz und Pfeffer zugeben.</p><p>Zugedeckt 15 Minuten kochen, bis die Kartoffel weich ist.</p><p>Die Hälfte der Suppe pürieren und zurück in den Topf geben.</p><p>Mit den beiseitegestellten Pilzen und den Blättchen des letzten Thymianzweigs servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "sämige Pilzsuppe",
+    "description_es": "Sopa de champiñones bien dorados y tomillo fresco, espesada con patata en lugar de harina.",
+    "name_es": "Sopa de champiñones con tomillo",
+    "base_es": "sopa espesa de setas",
+    "ingredients_es": "600 g de champiñones, 1 cebolla, 1 zanahoria, 1 patata (200 g), 2 dientes de ajo, 3 cucharadas de aceite de oliva, 4 ramitas de tomillo fresco, 1 l de caldo de verduras sin gluten, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Corta los champiñones en láminas y la cebolla, la zanahoria y la patata en dados pequeños.</p><p>Pica el ajo.</p><p>Calienta el aceite en una olla ancha y saltea los champiñones a fuego fuerte de 8 a 10 minutos, hasta que se evapore su agua y se doren.</p><p>Reserva 4 cucharadas para servir.</p><p>Baja el fuego, añade la cebolla y la zanahoria y rehoga 5 minutos.</p><p>Agrega el ajo y las hojas de 3 ramitas de tomillo y remueve 1 minuto.</p><p>Añade la patata, el caldo, la sal y la pimienta.</p><p>Cuece con tapa 15 minutos, hasta que la patata esté blanda.</p><p>Tritura la mitad de la sopa y devuélvela a la olla.</p><p>Sirve con los champiñones reservados y las hojas de la última ramita de tomillo.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "sopa espesa de setas",
+    "description_fr": "Une soupe de champignons bien dorés et de thym frais, liée à la pomme de terre et non à la farine.",
+    "name_fr": "Soupe de champignons au thym",
+    "base_fr": "soupe épaisse aux champignons",
+    "ingredients_fr": "600 g de champignons de Paris, 1 oignon, 1 carotte, 1 pomme de terre (200 g), 2 gousses d'ail, 3 c. à soupe d'huile d'olive, 4 brins de thym frais, 1 l de bouillon de légumes sans gluten, 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Émincez les champignons et coupez l'oignon, la carotte et la pomme de terre en petits dés.</p><p>Hachez l'ail.</p><p>Chauffez l'huile d'olive dans une large casserole et faites sauter les champignons à feu vif 8 à 10 minutes, jusqu'à ce que leur eau s'évapore et qu'ils dorent.</p><p>Réservez-en 4 c. à soupe pour le service.</p><p>Baissez le feu, ajoutez l'oignon et la carotte et faites-les fondre 5 minutes.</p><p>Ajoutez l'ail et les feuilles de 3 brins de thym et remuez 1 minute.</p><p>Ajoutez la pomme de terre, le bouillon, le sel et le poivre.</p><p>Couvrez et laissez cuire 15 minutes, jusqu'à ce que la pomme de terre soit tendre.</p><p>Mixez la moitié de la soupe et remettez-la dans la casserole.</p><p>Servez avec les champignons réservés et les feuilles du dernier brin de thym.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "soupe épaisse aux champignons",
+    "description_ru": "Суп из хорошо обжаренных грибов со свежим тимьяном, густой благодаря картофелю, а не муке.",
+    "name_ru": "Грибной суп с тимьяном",
+    "base_ru": "густой грибной суп",
+    "ingredients_ru": "600 г шампиньонов, 1 луковица, 1 морковь, 1 картофелина (200 г), 2 зубчика чеснока, 3 ст. л. оливкового масла, 4 веточки свежего тимьяна, 1 л безглютенового овощного бульона, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Нарежьте шампиньоны ломтиками, а лук, морковь и картофель мелкими кубиками.</p><p>Порубите чеснок.</p><p>Разогрейте масло в широкой кастрюле и обжаривайте грибы на сильном огне 8-10 минут, пока не выпарится жидкость и они не подрумянятся.</p><p>Отложите 4 ст. л. для подачи.</p><p>Убавьте огонь, добавьте лук и морковь и тушите 5 минут.</p><p>Добавьте чеснок и листики с 3 веточек тимьяна и помешивайте 1 минуту.</p><p>Положите картофель, влейте бульон, добавьте соль и чёрный перец.</p><p>Варите под крышкой 15 минут до мягкости картофеля.</p><p>Измельчите половину супа блендером и верните в кастрюлю.</p><p>Подавайте с отложенными грибами и листиками с последней веточки тимьяна.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "густой грибной суп"
+  },
+  {
+    "id": 356,
+    "source_id": "FF-C074",
+    "name": "Спаначена супа с ориз и лимон",
+    "base": "лека пролетна супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1DrlzSQD2lefSK_zU1i3T1MH9s7gHutt1/view?usp=drivesdk",
+    "description": "Лека супа с пресен спанак, зелен лук, копър и ориз, накрая с прясно изцеден лимонов сок.",
+    "ingredients": "500 г пресен спанак, 100 г бял ориз, 1 връзка зелен лук, 2 с.л. зехтин, 1,2 л безглутенов зеленчуков бульон, 1 лимон, 1/2 връзка копър, 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Измий спанака в няколко води, махни дебелите дръжки и нарежи листата едро.</p><p>Нарежи зеления лук и копъра, а ориза изплакни.</p><p>Загрей зехтина в тенджера и задуши лука за 3 минути на среден огън.</p><p>Добави ориза, бульона, солта и черния пипер.</p><p>Вари 15 минути на слаб огън, докато оризът омекне.</p><p>Сложи спанака на 2 или 3 пъти и вари още 4 минути.</p><p>Отрежи 4 тънки резена от лимона и изцеди сока от останалия.</p><p>Свали супата от котлона, добави сока и копъра и поднеси с резените лимон.</p>",
+    "time": 35,
+    "difficulty": "Средно",
+    "country": "Гърция",
+    "tag": "лека пролетна супа",
+    "description_en": "A light soup of fresh spinach, spring onions, dill and rice, finished with freshly squeezed lemon.",
+    "name_en": "Spinach soup with rice and lemon",
+    "base_en": "light spring soup",
+    "ingredients_en": "500 g fresh spinach, 100 g white rice, 1 bunch spring onions, 2 tbsp olive oil, 1.2 litres gluten-free vegetable stock, 1 lemon, 1/2 bunch dill, 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Wash the spinach in several changes of water, remove the thick stalks and roughly chop the leaves.</p><p>Chop the spring onions and dill, and rinse the rice.</p><p>Heat the olive oil in a pan and soften the spring onions for 3 minutes over a medium heat.</p><p>Add the rice, stock, salt and black pepper.</p><p>Simmer gently for 15 minutes until the rice is tender.</p><p>Add the spinach in 2 or 3 batches and cook for 4 more minutes.</p><p>Cut 4 thin slices from the lemon and squeeze the juice from the rest.</p><p>Take the soup off the heat, stir in the juice and dill and serve with the lemon slices.</p>",
+    "difficulty_en": "Medium",
+    "country_en": "Greece",
+    "tag_en": "light spring soup",
+    "description_de": "Leichte Suppe mit frischem Spinat, Frühlingszwiebeln, Dill und Reis, zum Schluss mit Zitronensaft.",
+    "name_de": "Spinatsuppe mit Reis und Zitrone",
+    "base_de": "leichte Frühlingssuppe",
+    "ingredients_de": "500 g frischer Spinat, 100 g weißer Reis, 1 Bund Frühlingszwiebeln, 2 EL Olivenöl, 1,2 l glutenfreie Gemüsebrühe, 1 Zitrone, 1/2 Bund Dill, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Spinat mehrmals waschen, dicke Stiele entfernen und die Blätter grob schneiden.</p><p>Frühlingszwiebeln und Dill schneiden, Reis abspülen.</p><p>Olivenöl in einem Topf erhitzen und die Frühlingszwiebeln 3 Minuten bei mittlerer Hitze dünsten.</p><p>Reis, Brühe, Salz und Pfeffer zugeben.</p><p>15 Minuten bei schwacher Hitze kochen, bis der Reis weich ist.</p><p>Den Spinat in 2 bis 3 Portionen zugeben und weitere 4 Minuten kochen.</p><p>4 dünne Scheiben von der Zitrone abschneiden und den Rest auspressen.</p><p>Die Suppe vom Herd nehmen, Saft und Dill einrühren und mit den Zitronenscheiben servieren.</p>",
+    "difficulty_de": "Mittel",
+    "country_de": "Griechenland",
+    "tag_de": "leichte Frühlingssuppe",
+    "description_es": "Sopa ligera de espinacas frescas, cebolleta, eneldo y arroz, terminada con zumo de limón recién exprimido.",
+    "name_es": "Sopa de espinacas con arroz y limón",
+    "base_es": "sopa ligera de primavera",
+    "ingredients_es": "500 g de espinacas frescas, 100 g de arroz blanco, 1 manojo de cebolletas, 2 cucharadas de aceite de oliva, 1,2 l de caldo de verduras sin gluten, 1 limón, 1/2 manojo de eneldo, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Lava las espinacas en varias aguas, quita los tallos gruesos y trocea las hojas.</p><p>Pica las cebolletas y el eneldo y enjuaga el arroz.</p><p>Calienta el aceite en una olla y rehoga las cebolletas 3 minutos a fuego medio.</p><p>Añade el arroz, el caldo, la sal y la pimienta.</p><p>Cuece 15 minutos a fuego suave, hasta que el arroz esté tierno.</p><p>Incorpora las espinacas en 2 o 3 tandas y cuece 4 minutos más.</p><p>Corta 4 rodajas finas del limón y exprime el resto.</p><p>Retira la sopa del fuego, añade el zumo y el eneldo y sirve con las rodajas de limón.</p>",
+    "difficulty_es": "Media",
+    "country_es": "Grecia",
+    "tag_es": "sopa ligera de primavera",
+    "description_fr": "Une soupe légère d'épinards frais, d'oignons nouveaux, d'aneth et de riz, relevée de jus de citron.",
+    "name_fr": "Soupe d'épinards au riz et au citron",
+    "base_fr": "soupe légère de printemps",
+    "ingredients_fr": "500 g d'épinards frais, 100 g de riz blanc, 1 botte d'oignons nouveaux, 2 c. à soupe d'huile d'olive, 1,2 l de bouillon de légumes sans gluten, 1 citron, 1/2 botte d'aneth, 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Lavez les épinards dans plusieurs eaux, retirez les grosses tiges et coupez grossièrement les feuilles.</p><p>Ciselez les oignons nouveaux et l'aneth, et rincez le riz.</p><p>Chauffez l'huile d'olive dans une casserole et faites fondre les oignons 3 minutes à feu moyen.</p><p>Ajoutez le riz, le bouillon, le sel et le poivre.</p><p>Laissez cuire 15 minutes à feu doux, jusqu'à ce que le riz soit tendre.</p><p>Ajoutez les épinards en 2 ou 3 fois et poursuivez la cuisson 4 minutes.</p><p>Coupez 4 fines rondelles de citron et pressez le reste.</p><p>Retirez la soupe du feu, ajoutez le jus et l'aneth et servez avec les rondelles de citron.</p>",
+    "difficulty_fr": "Moyen",
+    "country_fr": "Grèce",
+    "tag_fr": "soupe légère de printemps",
+    "description_ru": "Лёгкий суп со свежим шпинатом, зелёным луком, укропом и рисом, в конце со свежим лимонным соком.",
+    "name_ru": "Суп из шпината с рисом и лимоном",
+    "base_ru": "лёгкий весенний суп",
+    "ingredients_ru": "500 г свежего шпината, 100 г белого риса, 1 пучок зелёного лука, 2 ст. л. оливкового масла, 1,2 л безглютенового овощного бульона, 1 лимон, 1/2 пучка укропа, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Промойте шпинат в нескольких водах, удалите толстые стебли и крупно нарежьте листья.</p><p>Нарежьте зелёный лук и укроп, промойте рис.</p><p>Разогрейте масло в кастрюле и тушите лук 3 минуты на среднем огне.</p><p>Добавьте рис, бульон, соль и чёрный перец.</p><p>Варите 15 минут на слабом огне до мягкости риса.</p><p>Положите шпинат в 2-3 приёма и варите ещё 4 минуты.</p><p>Отрежьте от лимона 4 тонких ломтика, из остального выжмите сок.</p><p>Снимите суп с огня, добавьте сок и укроп и подавайте с ломтиками лимона.</p>",
+    "difficulty_ru": "Средне",
+    "country_ru": "Греция",
+    "tag_ru": "лёгкий весенний суп"
+  },
+  {
+    "id": 357,
+    "source_id": "FF-C075",
+    "name": "Копривена супа с ориз и орехи",
+    "base": "пролетна супа с коприва",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1VxF5vMzamv_YfYCHHHx4vZl-5zMI5dmK/view?usp=drivesdk",
+    "description": "Пролетна българска супа от млада коприва с ориз, червен пипер, джоджен и счукани орехи.",
+    "ingredients": "300 г млади връхчета коприва, 80 г бял ориз, 1 глава лук, 1 морков, 3 с.л. слънчогледово олио, 1 ч.л. сладък червен пипер, 1 ч.л. сушен джоджен, 1,2 л вода и още за бланширане, 60 г орехови ядки, 1 1/2 ч.л. сол",
+    "recipe": "<p>Сложи ръкавици, прегледай и измий копривата.</p><p>Бланширай я 2 минути във вряща вода, отцеди я, изплакни я със студена вода и я нарежи ситно.</p><p>Нарежи лука и моркова на ситно.</p><p>Загрей олиото в тенджера и ги задуши за 6 минути на среден огън.</p><p>Дръпни тенджерата от котлона, разбъркай червения пипер за няколко секунди и веднага налей 1,2 л гореща вода.</p><p>Върни на котлона, добави изплакнатия ориз и солта и вари 12 минути.</p><p>Сложи копривата и джоджена и вари още 8 минути, докато оризът омекне.</p><p>Счукай орехите на едро и ги поръси върху супата при поднасяне.</p>",
+    "time": 45,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "пролетна супа с коприва",
+    "description_en": "A Bulgarian spring soup of young nettles with rice, paprika, spearmint and crushed walnuts.",
+    "name_en": "Bulgarian nettle soup with rice and walnuts",
+    "base_en": "spring nettle soup",
+    "ingredients_en": "300 g young nettle tops, 80 g white rice, 1 onion, 1 carrot, 3 tbsp sunflower oil, 1 tsp sweet paprika, 1 tsp dried spearmint, 1.2 litres water (plus extra for blanching), 60 g walnut halves, 1 1/2 tsp salt",
+    "recipe_en": "<p>Wearing gloves, pick over and wash the nettles.</p><p>Blanch them in boiling water for 2 minutes, drain, rinse with cold water and chop finely.</p><p>Finely chop the onion and carrot.</p><p>Heat the oil in a pan and soften them for 6 minutes over a medium heat.</p><p>Take the pan off the heat, stir in the paprika for a few seconds and immediately pour in 1.2 litres of hot water.</p><p>Return to the heat, add the rinsed rice and salt and simmer for 12 minutes.</p><p>Add the nettles and spearmint and cook for 8 more minutes until the rice is soft.</p><p>Coarsely crush the walnuts and sprinkle them over the soup to serve.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "spring nettle soup",
+    "description_de": "Bulgarische Frühlingssuppe aus jungen Brennnesseln mit Reis, Paprikapulver, Minze und Walnüssen.",
+    "name_de": "Bulgarische Brennnesselsuppe mit Reis und Walnüssen",
+    "base_de": "Frühlingssuppe mit Brennnesseln",
+    "ingredients_de": "300 g junge Brennnesselspitzen, 80 g weißer Reis, 1 Zwiebel, 1 Möhre, 3 EL Sonnenblumenöl, 1 TL edelsüßes Paprikapulver, 1 TL getrocknete Grüne Minze, 1,2 l Wasser (dazu Wasser zum Blanchieren), 60 g Walnusskerne, 1 1/2 TL Salz",
+    "recipe_de": "<p>Brennnesseln mit Handschuhen verlesen und waschen.</p><p>2 Minuten in kochendem Wasser blanchieren, abgießen, kalt abspülen und fein hacken.</p><p>Zwiebel und Möhre fein schneiden.</p><p>Öl in einem Topf erhitzen und beides 6 Minuten bei mittlerer Hitze dünsten.</p><p>Den Topf vom Herd ziehen, das Paprikapulver einige Sekunden einrühren und sofort 1,2 l heißes Wasser zugießen.</p><p>Wieder auf den Herd stellen, abgespülten Reis und Salz zugeben und 12 Minuten kochen.</p><p>Brennnesseln und Minze zugeben und weitere 8 Minuten kochen, bis der Reis weich ist.</p><p>Walnüsse grob zerstoßen und zum Servieren über die Suppe streuen.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "Frühlingssuppe mit Brennnesseln",
+    "description_es": "Sopa búlgara de primavera con ortigas tiernas, arroz, pimentón, hierbabuena y nueces machacadas.",
+    "name_es": "Sopa búlgara de ortigas con arroz y nueces",
+    "base_es": "sopa primaveral de ortigas",
+    "ingredients_es": "300 g de brotes tiernos de ortiga, 80 g de arroz blanco, 1 cebolla, 1 zanahoria, 3 cucharadas de aceite de girasol, 1 cucharadita de pimentón dulce, 1 cucharadita de hierbabuena seca, 1,2 l de agua y más para escaldar, 60 g de nueces peladas, 1 1/2 cucharaditas de sal",
+    "recipe_es": "<p>Ponte guantes, limpia y lava las ortigas.</p><p>Escáldalas 2 minutos en agua hirviendo, escúrrelas, pásalas por agua fría y pícalas finas.</p><p>Pica finas la cebolla y la zanahoria.</p><p>Calienta el aceite en una olla y rehógalas 6 minutos a fuego medio.</p><p>Aparta la olla del fuego, remueve el pimentón unos segundos y vierte enseguida 1,2 l de agua caliente.</p><p>Vuelve a poner la olla al fuego, añade el arroz enjuagado y la sal y cuece 12 minutos.</p><p>Agrega las ortigas y la hierbabuena y cuece 8 minutos más, hasta que el arroz esté tierno.</p><p>Machaca las nueces en trozos gruesos y espárcelas sobre la sopa al servir.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "sopa primaveral de ortigas",
+    "description_fr": "Une soupe bulgare de printemps aux jeunes orties, avec riz, paprika, menthe verte et noix concassées.",
+    "name_fr": "Soupe bulgare d'orties au riz et aux noix",
+    "base_fr": "soupe d'orties printanière",
+    "ingredients_fr": "300 g de jeunes pousses d'ortie, 80 g de riz blanc, 1 oignon, 1 carotte, 3 c. à soupe d'huile de tournesol, 1 c. à café de paprika doux, 1 c. à café de menthe verte séchée, 1,2 l d'eau (plus un peu pour blanchir), 60 g de cerneaux de noix, 1 1/2 c. à café de sel",
+    "recipe_fr": "<p>Avec des gants, triez et lavez les orties.</p><p>Blanchissez-les 2 minutes dans l'eau bouillante, égouttez-les, rincez-les à l'eau froide et hachez-les finement.</p><p>Hachez finement l'oignon et la carotte.</p><p>Chauffez l'huile dans une casserole et faites-les fondre 6 minutes à feu moyen.</p><p>Retirez la casserole du feu, mélangez le paprika quelques secondes et versez aussitôt 1,2 l d'eau chaude.</p><p>Remettez sur le feu, ajoutez le riz rincé et le sel et laissez cuire 12 minutes.</p><p>Ajoutez les orties et la menthe et poursuivez 8 minutes, jusqu'à ce que le riz soit tendre.</p><p>Concassez grossièrement les noix et parsemez-en la soupe au moment de servir.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "soupe d'orties printanière",
+    "description_ru": "Весенний болгарский суп из молодой крапивы с рисом, паприкой, мятой и толчёными грецкими орехами.",
+    "name_ru": "Болгарский суп из крапивы с рисом и орехами",
+    "base_ru": "весенний суп из крапивы",
+    "ingredients_ru": "300 г молодых верхушек крапивы, 80 г белого риса, 1 луковица, 1 морковь, 3 ст. л. подсолнечного масла, 1 ч. л. сладкой паприки, 1 ч. л. сушёной колосистой мяты, 1,2 л воды и ещё для бланширования, 60 г очищенных грецких орехов, 1 1/2 ч. л. соли",
+    "recipe_ru": "<p>Наденьте перчатки, переберите и промойте крапиву.</p><p>Бланшируйте её 2 минуты в кипятке, откиньте на дуршлаг, обдайте холодной водой и мелко нарежьте.</p><p>Мелко нарежьте лук и морковь.</p><p>Разогрейте масло в кастрюле и тушите их 6 минут на среднем огне.</p><p>Снимите кастрюлю с огня, несколько секунд помешивайте паприку в масле и сразу влейте 1,2 л горячей воды.</p><p>Верните на огонь, добавьте промытый рис и соль и варите 12 минут.</p><p>Положите крапиву и мяту и варите ещё 8 минут до мягкости риса.</p><p>Крупно растолките орехи и посыпьте ими суп при подаче.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "весенний суп из крапивы"
+  },
+  {
+    "id": 358,
+    "source_id": "FF-C076",
+    "name": "Украински борш с печено цвекло и зеле",
+    "base": "постен борш",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1sOVVuBPgcwSdWHJpsf-nOXQkB7ioqj1F/view?usp=drivesdk",
+    "description": "Постен борш, в който цвеклото първо се пече цяло и затова остава сладко и наситено червено.",
+    "ingredients": "600 г червено цвекло, 300 г бяло зеле, 2 картофа (300 г), 1 глава лук, 1 морков, 2 скилидки чесън, 3 с.л. слънчогледово олио, 2 с.л. доматено пюре, 1,4 л безглутенов зеленчуков бульон, 1 дафинов лист, 1 с.л. ябълков оцет, 1/2 връзка копър, 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Загрей фурната на 200 °C.</p><p>Измий цвеклото, увий всяка глава във фолио и печи около 60 минути, докато нож влиза лесно.</p><p>Остави цвеклото да поизстине за 10 минути, обели го и го нарежи на пръчици.</p><p>Нарежи зелето на тънки ивици, картофите на кубчета, а лука, моркова и чесъна на ситно.</p><p>Загрей олиото в голяма тенджера и задуши лука и моркова за 7 минути.</p><p>Добави чесъна и доматеното пюре и бъркай 2 минути.</p><p>Налей бульона, сложи картофите, зелето, дафиновия лист, солта и черния пипер.</p><p>Вари 20 минути на слаб огън, докато картофите омекнат.</p><p>Добави цвеклото и оцета и загрявай 5 минути, без да кипи силно.</p><p>Извади дафиновия лист и поднеси с нарязания копър.</p>",
+    "time": 110,
+    "difficulty": "Трудно",
+    "country": "Украйна",
+    "tag": "постен борш",
+    "description_en": "A meat-free borscht in which the beetroot is roasted whole first, so it stays sweet and deep red.",
+    "name_en": "Ukrainian borscht with roast beetroot and cabbage",
+    "base_en": "meat-free borscht",
+    "ingredients_en": "600 g beetroot, 300 g white cabbage, 2 potatoes (300 g), 1 onion, 1 carrot, 2 garlic cloves, 3 tbsp sunflower oil, 2 tbsp tomato purée, 1.4 litres gluten-free vegetable stock, 1 bay leaf, 1 tbsp cider vinegar, 1/2 bunch dill, 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Heat the oven to 200 °C.</p><p>Wash the beetroot, wrap each one in foil and roast for about 60 minutes until a knife slides in easily.</p><p>Leave the beetroot to cool for 10 minutes, then peel and cut into strips.</p><p>Finely shred the cabbage, dice the potatoes and finely chop the onion, carrot and garlic.</p><p>Heat the oil in a large pan and soften the onion and carrot for 7 minutes.</p><p>Add the garlic and tomato purée and stir for 2 minutes.</p><p>Pour in the stock and add the potatoes, cabbage, bay leaf, salt and black pepper.</p><p>Simmer gently for 20 minutes until the potatoes are soft.</p><p>Add the beetroot and vinegar and heat for 5 minutes without boiling hard.</p><p>Remove the bay leaf and serve with the chopped dill.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Ukraine",
+    "tag_en": "meat-free borscht",
+    "description_de": "Fleischloser Borschtsch, für den die Rote Bete im Ganzen gebacken wird und süß und tiefrot bleibt.",
+    "name_de": "Ukrainischer Borschtsch mit Ofenbete und Kohl",
+    "base_de": "Borschtsch ohne Fleisch",
+    "ingredients_de": "600 g Rote Bete, 300 g Weißkohl, 2 Kartoffeln (300 g), 1 Zwiebel, 1 Möhre, 2 Knoblauchzehen, 3 EL Sonnenblumenöl, 2 EL Tomatenmark, 1,4 l glutenfreie Gemüsebrühe, 1 Lorbeerblatt, 1 EL Apfelessig, 1/2 Bund Dill, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Backofen auf 200 °C vorheizen.</p><p>Rote Bete waschen, einzeln in Folie wickeln und etwa 60 Minuten backen, bis ein Messer leicht hineingleitet.</p><p>Rote Bete 10 Minuten abkühlen lassen, schälen und in Stifte schneiden.</p><p>Kohl in feine Streifen schneiden, Kartoffeln würfeln, Zwiebel, Möhre und Knoblauch fein hacken.</p><p>Öl in einem großen Topf erhitzen und Zwiebel und Möhre 7 Minuten dünsten.</p><p>Knoblauch und Tomatenmark zugeben und 2 Minuten rühren.</p><p>Brühe zugießen, Kartoffeln, Kohl, Lorbeerblatt, Salz und Pfeffer zugeben.</p><p>20 Minuten bei schwacher Hitze kochen, bis die Kartoffeln weich sind.</p><p>Rote Bete und Essig zugeben und 5 Minuten erhitzen, ohne stark zu kochen.</p><p>Lorbeerblatt entfernen und mit gehacktem Dill servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Ukraine",
+    "tag_de": "Borschtsch ohne Fleisch",
+    "description_es": "Borsch sin carne en el que la remolacha se asa entera primero y queda dulce y de color rojo intenso.",
+    "name_es": "Borsch ucraniano con remolacha asada y col",
+    "base_es": "borsch sin carne",
+    "ingredients_es": "600 g de remolacha, 300 g de col blanca, 2 patatas (300 g), 1 cebolla, 1 zanahoria, 2 dientes de ajo, 3 cucharadas de aceite de girasol, 2 cucharadas de concentrado de tomate, 1,4 l de caldo de verduras sin gluten, 1 hoja de laurel, 1 cucharada de vinagre de manzana, 1/2 manojo de eneldo, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Calienta el horno a 200 °C.</p><p>Lava las remolachas, envuelve cada una en papel de aluminio y ásalas unos 60 minutos, hasta que un cuchillo entre con facilidad.</p><p>Deja templar las remolachas 10 minutos, pélalas y córtalas en bastones.</p><p>Corta la col en tiras finas, las patatas en dados y pica la cebolla, la zanahoria y el ajo.</p><p>Calienta el aceite en una olla grande y rehoga la cebolla y la zanahoria 7 minutos.</p><p>Añade el ajo y el concentrado de tomate y remueve 2 minutos.</p><p>Vierte el caldo y añade las patatas, la col, el laurel, la sal y la pimienta.</p><p>Cuece 20 minutos a fuego suave, hasta que las patatas estén tiernas.</p><p>Añade la remolacha y el vinagre y calienta 5 minutos sin que hierva fuerte.</p><p>Retira el laurel y sirve con el eneldo picado.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Ucrania",
+    "tag_es": "borsch sin carne",
+    "description_fr": "Un bortsch sans viande où la betterave, d'abord rôtie entière, reste douce et d'un rouge profond.",
+    "name_fr": "Bortsch ukrainien à la betterave rôtie et au chou",
+    "base_fr": "bortsch sans viande",
+    "ingredients_fr": "600 g de betteraves crues, 300 g de chou blanc, 2 pommes de terre (300 g), 1 oignon, 1 carotte, 2 gousses d'ail, 3 c. à soupe d'huile de tournesol, 2 c. à soupe de concentré de tomate, 1,4 l de bouillon de légumes sans gluten, 1 feuille de laurier, 1 c. à soupe de vinaigre de cidre, 1/2 botte d'aneth, 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Préchauffez le four à 200 °C.</p><p>Lavez les betteraves, enveloppez chacune dans du papier d'aluminium et faites-les rôtir environ 60 minutes, jusqu'à ce qu'un couteau s'y enfonce facilement.</p><p>Laissez tiédir les betteraves 10 minutes, pelez-les et coupez-les en bâtonnets.</p><p>Émincez finement le chou, coupez les pommes de terre en dés et hachez l'oignon, la carotte et l'ail.</p><p>Chauffez l'huile dans une grande casserole et faites fondre l'oignon et la carotte 7 minutes.</p><p>Ajoutez l'ail et le concentré de tomate et remuez 2 minutes.</p><p>Versez le bouillon, ajoutez les pommes de terre, le chou, le laurier, le sel et le poivre.</p><p>Laissez cuire 20 minutes à feu doux, jusqu'à ce que les pommes de terre soient tendres.</p><p>Ajoutez les betteraves et le vinaigre et chauffez 5 minutes sans faire bouillir fortement.</p><p>Retirez le laurier et servez avec l'aneth ciselé.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Ukraine",
+    "tag_fr": "bortsch sans viande",
+    "description_ru": "Постный борщ, для которого свёклу сначала запекают целиком, поэтому она остаётся сладкой и яркой.",
+    "name_ru": "Украинский борщ с печёной свёклой и капустой",
+    "base_ru": "постный борщ",
+    "ingredients_ru": "600 г свёклы, 300 г белокочанной капусты, 2 картофелины (300 г), 1 луковица, 1 морковь, 2 зубчика чеснока, 3 ст. л. подсолнечного масла, 2 ст. л. томатной пасты, 1,4 л безглютенового овощного бульона, 1 лавровый лист, 1 ст. л. яблочного уксуса, 1/2 пучка укропа, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Разогрейте духовку до 200 °C.</p><p>Вымойте свёклу, заверните каждую в фольгу и запекайте около 60 минут, пока нож не будет входить легко.</p><p>Дайте свёкле остыть 10 минут, очистите и нарежьте брусочками.</p><p>Тонко нашинкуйте капусту, нарежьте картофель кубиками, мелко порубите лук, морковь и чеснок.</p><p>Разогрейте масло в большой кастрюле и тушите лук с морковью 7 минут.</p><p>Добавьте чеснок и томатную пасту и помешивайте 2 минуты.</p><p>Влейте бульон, положите картофель, капусту, лавровый лист, соль и чёрный перец.</p><p>Варите 20 минут на слабом огне до мягкости картофеля.</p><p>Добавьте свёклу и уксус и прогрейте 5 минут, не давая сильно кипеть.</p><p>Удалите лавровый лист и подавайте с рубленым укропом.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Украина",
+    "tag_ru": "постный борщ"
+  },
+  {
+    "id": 359,
+    "source_id": "FF-C077",
+    "name": "Тайландска супа том ка с гъби и кокосово мляко",
+    "base": "тайландска кокосова супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/19saP75IJ638xdnrOwqSFnv5wq1RqGrWI/view?usp=drivesdk",
+    "description": "Кокосова супа с кладница, лимонена трева, галангал и лайм, подправена с безглутенов тамари.",
+    "ingredients": "800 мл кокосово мляко, 400 мл безглутенов зеленчуков бульон, 400 г кладница, 150 г чери домати, 2 стръка лимонена трева, 30 г галангал или джинджифил, 5 листа макрут лайм, 1 червена люта чушка, 3 с.л. безглутенов тамари, 3 с.л. сок от лайм, 1 ч.л. захар, 1/2 връзка пресен кориандър",
+    "recipe": "<p>Начукай лимонената трева с дръжката на ножа и я нарежи на парчета по 5 см.</p><p>Нарежи галангала на тънки резени и накъсай листата лайм.</p><p>Сложи бульона, половината кокосово мляко, лимонената трева, галангала и листата лайм в тенджера.</p><p>Остави да къкри 10 минути на слаб огън.</p><p>Накъсай кладницата на ивици, разрежи доматите на половинки и нарежи лютата чушка на тънко.</p><p>Добави гъбите, останалото кокосово мляко, тамарито и захарта и вари 7 минути.</p><p>Сложи доматите и половината люта чушка и вари още 2 минути.</p><p>Свали от котлона и добави сока от лайм.</p><p>Извади лимонената трева, галангала и листата лайм и поднеси с кориандъра и останалата люта чушка.</p>",
+    "time": 35,
+    "difficulty": "Средно",
+    "country": "Тайланд",
+    "tag": "тайландска кокосова супа",
+    "description_en": "Coconut soup with oyster mushrooms, lemongrass, galangal and lime, seasoned with gluten-free tamari.",
+    "name_en": "Thai tom kha with mushrooms and coconut milk",
+    "base_en": "thai coconut soup",
+    "ingredients_en": "800 ml coconut milk, 400 ml gluten-free vegetable stock, 400 g oyster mushrooms, 150 g cherry tomatoes, 2 lemongrass stalks, 30 g galangal or ginger, 5 makrut lime leaves, 1 red chilli, 3 tbsp gluten-free tamari, 3 tbsp lime juice, 1 tsp sugar, 1/2 bunch fresh coriander",
+    "recipe_en": "<p>Bruise the lemongrass with the handle of a knife and cut into 5 cm pieces.</p><p>Thinly slice the galangal and tear the lime leaves.</p><p>Put the stock, half the coconut milk, the lemongrass, galangal and lime leaves in a pan.</p><p>Simmer gently for 10 minutes.</p><p>Tear the mushrooms into strips, halve the tomatoes and thinly slice the chilli.</p><p>Add the mushrooms, remaining coconut milk, tamari and sugar and simmer for 7 minutes.</p><p>Add the tomatoes and half the chilli and cook for 2 more minutes.</p><p>Take off the heat and stir in the lime juice.</p><p>Remove the lemongrass, galangal and lime leaves and serve with the coriander and remaining chilli.</p>",
+    "difficulty_en": "Medium",
+    "country_en": "Thailand",
+    "tag_en": "thai coconut soup",
+    "description_de": "Kokossuppe mit Austernpilzen, Zitronengras, Galgant und Limette, gewürzt mit glutenfreier Tamari.",
+    "name_de": "Thailändische Tom Kha mit Pilzen und Kokosmilch",
+    "base_de": "thailändische Kokossuppe",
+    "ingredients_de": "800 ml Kokosmilch, 400 ml glutenfreie Gemüsebrühe, 400 g Austernpilze, 150 g Kirschtomaten, 2 Stängel Zitronengras, 30 g Galgant oder Ingwer, 5 Makrut-Limettenblätter, 1 rote Chilischote, 3 EL glutenfreie Tamari, 3 EL Limettensaft, 1 TL Zucker, 1/2 Bund frischer Koriander",
+    "recipe_de": "<p>Zitronengras mit dem Messergriff anklopfen und in 5 cm lange Stücke schneiden.</p><p>Galgant in dünne Scheiben schneiden und Limettenblätter einreißen.</p><p>Brühe, die Hälfte der Kokosmilch, Zitronengras, Galgant und Limettenblätter in einen Topf geben.</p><p>10 Minuten leise köcheln lassen.</p><p>Pilze in Streifen zupfen, Tomaten halbieren und Chili in feine Ringe schneiden.</p><p>Pilze, restliche Kokosmilch, Tamari und Zucker zugeben und 7 Minuten köcheln.</p><p>Tomaten und die Hälfte der Chili zugeben und weitere 2 Minuten kochen.</p><p>Vom Herd nehmen und den Limettensaft einrühren.</p><p>Zitronengras, Galgant und Limettenblätter entfernen und mit Koriander und der restlichen Chili servieren.</p>",
+    "difficulty_de": "Mittel",
+    "country_de": "Thailand",
+    "tag_de": "thailändische Kokossuppe",
+    "description_es": "Sopa de coco con setas de ostra, hierba limón, galanga y lima, sazonada con tamari sin gluten.",
+    "name_es": "Tom kha tailandesa con setas y leche de coco",
+    "base_es": "sopa tailandesa de coco",
+    "ingredients_es": "800 ml de leche de coco, 400 ml de caldo de verduras sin gluten, 400 g de setas de ostra, 150 g de tomates cherry, 2 tallos de hierba limón, 30 g de galanga o jengibre, 5 hojas de lima makrut, 1 guindilla roja, 3 cucharadas de tamari sin gluten, 3 cucharadas de zumo de lima, 1 cucharadita de azúcar, 1/2 manojo de cilantro fresco",
+    "recipe_es": "<p>Golpea la hierba limón con el mango del cuchillo y córtala en trozos de 5 cm.</p><p>Corta la galanga en láminas finas y rompe las hojas de lima.</p><p>Pon en una olla el caldo, la mitad de la leche de coco, la hierba limón, la galanga y las hojas de lima.</p><p>Cuece 10 minutos a fuego suave.</p><p>Desgarra las setas en tiras, corta los tomates por la mitad y la guindilla en rodajas finas.</p><p>Añade las setas, el resto de la leche de coco, el tamari y el azúcar y cuece 7 minutos.</p><p>Agrega los tomates y la mitad de la guindilla y cuece 2 minutos más.</p><p>Retira del fuego y añade el zumo de lima.</p><p>Saca la hierba limón, la galanga y las hojas de lima y sirve con el cilantro y el resto de la guindilla.</p>",
+    "difficulty_es": "Media",
+    "country_es": "Tailandia",
+    "tag_es": "sopa tailandesa de coco",
+    "description_fr": "Soupe de coco aux pleurotes, citronnelle, galanga et citron vert, assaisonnée de tamari sans gluten.",
+    "name_fr": "Tom kha thaïe aux champignons et lait de coco",
+    "base_fr": "soupe thaïe au coco",
+    "ingredients_fr": "800 ml de lait de coco, 400 ml de bouillon de légumes sans gluten, 400 g de pleurotes, 150 g de tomates cerises, 2 tiges de citronnelle, 30 g de galanga ou de gingembre, 5 feuilles de combava, 1 piment rouge, 3 c. à soupe de tamari sans gluten, 3 c. à soupe de jus de citron vert, 1 c. à café de sucre, 1/2 botte de coriandre fraîche",
+    "recipe_fr": "<p>Écrasez la citronnelle avec le manche d'un couteau et coupez-la en tronçons de 5 cm.</p><p>Émincez finement le galanga et déchirez les feuilles de combava.</p><p>Mettez dans une casserole le bouillon, la moitié du lait de coco, la citronnelle, le galanga et les feuilles de combava.</p><p>Laissez frémir 10 minutes à feu doux.</p><p>Déchirez les pleurotes en lanières, coupez les tomates en deux et émincez finement le piment.</p><p>Ajoutez les pleurotes, le reste du lait de coco, le tamari et le sucre et laissez frémir 7 minutes.</p><p>Ajoutez les tomates et la moitié du piment et poursuivez 2 minutes.</p><p>Retirez du feu et ajoutez le jus de citron vert.</p><p>Ôtez la citronnelle, le galanga et les feuilles de combava et servez avec la coriandre et le reste du piment.</p>",
+    "difficulty_fr": "Moyen",
+    "country_fr": "Thaïlande",
+    "tag_fr": "soupe thaïe au coco",
+    "description_ru": "Кокосовый суп с вешенками, лемонграссом, галангалом и лаймом, приправленный безглютеновым тамари.",
+    "name_ru": "Тайский суп том кха с грибами и кокосовым молоком",
+    "base_ru": "тайский кокосовый суп",
+    "ingredients_ru": "800 мл кокосового молока, 400 мл безглютенового овощного бульона, 400 г вешенок, 150 г помидоров черри, 2 стебля лемонграсса, 30 г галангала или имбиря, 5 листьев макрут-лайма, 1 красный острый перец, 3 ст. л. безглютенового тамари, 3 ст. л. сока лайма, 1 ч. л. сахара, 1/2 пучка свежей кинзы",
+    "recipe_ru": "<p>Отбейте лемонграсс ручкой ножа и нарежьте кусочками по 5 см.</p><p>Нарежьте галангал тонкими ломтиками, листья лайма порвите.</p><p>Положите в кастрюлю лемонграсс, галангал и листья лайма, влейте бульон и половину кокосового молока.</p><p>Варите 10 минут на слабом огне.</p><p>Разберите вешенки на полоски, разрежьте помидоры пополам, тонко нарежьте острый перец.</p><p>Добавьте грибы, оставшееся кокосовое молоко, тамари и сахар и варите 7 минут.</p><p>Положите помидоры и половину острого перца и варите ещё 2 минуты.</p><p>Снимите с огня и влейте сок лайма.</p><p>Удалите лемонграсс, галангал и листья лайма и подавайте с кинзой и оставшимся острым перцем.</p>",
+    "difficulty_ru": "Средне",
+    "country_ru": "Таиланд",
+    "tag_ru": "тайский кокосовый суп"
+  },
+  {
+    "id": 360,
+    "source_id": "FF-C078",
+    "name": "Тиквена супа с кестени",
+    "base": "есенна крем супа",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1O3423InR6it3ejJduWSj1ZJYLgCzIFJo/view?usp=drivesdk",
+    "description": "Гладка тиквена супа, сгъстена с варени кестени и поднесена с хрупкави листа градински чай.",
+    "ingredients": "1 кг почистена тиква, 200 г варени белени кестени, 1 глава лук, 4 с.л. зехтин, 1 л безглутенов зеленчуков бульон, 12 листа пресен градински чай, 1/4 ч.л. индийско орехче, 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Нарежи тиквата на кубчета от 2 см, лука на ситно, а 50 г от кестените на едри парчета.</p><p>Загрей 2 с.л. от зехтина в тенджера и задуши лука за 5 минути.</p><p>Добави тиквата и бъркай още 5 минути.</p><p>Сложи останалите 150 г кестени, бульона, индийското орехче, солта и черния пипер.</p><p>Вари под капак 20 минути, докато тиквата омекне.</p><p>Пасирай супата, докато стане гладка.</p><p>Загрей останалия зехтин в тиган и изпържи листата градински чай за 1 минута, докато станат хрупкави.</p><p>Извади ги, запържи нарязаните кестени за 3 минути и поднеси супата с тях и с листата.</p>",
+    "time": 50,
+    "difficulty": "Трудно",
+    "country": "Франция",
+    "tag": "есенна крем супа",
+    "description_en": "A smooth pumpkin soup thickened with cooked chestnuts and served with crisp sage leaves.",
+    "name_en": "Pumpkin soup with chestnuts",
+    "base_en": "smooth autumn soup",
+    "ingredients_en": "1 kg peeled and deseeded pumpkin, 200 g cooked peeled chestnuts, 1 onion, 4 tbsp olive oil, 1 litre gluten-free vegetable stock, 12 fresh sage leaves, 1/4 tsp ground nutmeg, 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Cut the pumpkin into 2 cm cubes, finely chop the onion and roughly chop 50 g of the chestnuts.</p><p>Heat 2 tbsp of the olive oil in a pan and soften the onion for 5 minutes.</p><p>Add the pumpkin and stir for 5 more minutes.</p><p>Add the remaining 150 g chestnuts, the stock, nutmeg, salt and black pepper.</p><p>Cover and simmer for 20 minutes until the pumpkin is soft.</p><p>Blend the soup until smooth.</p><p>Heat the remaining olive oil in a frying pan and fry the sage leaves for 1 minute until crisp.</p><p>Lift them out, fry the chopped chestnuts for 3 minutes and serve the soup topped with both.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "France",
+    "tag_en": "smooth autumn soup",
+    "description_de": "Glatte Kürbissuppe, mit gekochten Maronen gebunden und mit knusprigen Salbeiblättern serviert.",
+    "name_de": "Kürbissuppe mit Maronen",
+    "base_de": "feine Herbstsuppe",
+    "ingredients_de": "1 kg geputztes Kürbisfleisch, 200 g gekochte geschälte Maronen, 1 Zwiebel, 4 EL Olivenöl, 1 l glutenfreie Gemüsebrühe, 12 frische Salbeiblätter, 1/4 TL gemahlene Muskatnuss, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Kürbis in 2 cm große Würfel schneiden, Zwiebel fein hacken und 50 g der Maronen grob hacken.</p><p>2 EL Olivenöl in einem Topf erhitzen und die Zwiebel 5 Minuten dünsten.</p><p>Kürbis zugeben und weitere 5 Minuten rühren.</p><p>Die restlichen 150 g Maronen, Brühe, Muskatnuss, Salz und Pfeffer zugeben.</p><p>Zugedeckt 20 Minuten kochen, bis der Kürbis weich ist.</p><p>Die Suppe glatt pürieren.</p><p>Das restliche Olivenöl in einer Pfanne erhitzen und die Salbeiblätter 1 Minute knusprig braten.</p><p>Herausnehmen, die gehackten Maronen 3 Minuten braten und die Suppe mit beidem servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Frankreich",
+    "tag_de": "feine Herbstsuppe",
+    "description_es": "Crema fina de calabaza, espesada con castañas cocidas y servida con hojas de salvia crujientes.",
+    "name_es": "Crema de calabaza con castañas",
+    "base_es": "crema de otoño",
+    "ingredients_es": "1 kg de calabaza limpia, 200 g de castañas cocidas y peladas, 1 cebolla, 4 cucharadas de aceite de oliva, 1 l de caldo de verduras sin gluten, 12 hojas de salvia fresca, 1/4 de cucharadita de nuez moscada molida, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Corta la calabaza en dados de 2 cm, pica fina la cebolla y trocea 50 g de las castañas.</p><p>Calienta 2 cucharadas del aceite en una olla y rehoga la cebolla 5 minutos.</p><p>Añade la calabaza y remueve 5 minutos más.</p><p>Agrega los 150 g de castañas restantes, el caldo, la nuez moscada, la sal y la pimienta.</p><p>Cuece con tapa 20 minutos, hasta que la calabaza esté tierna.</p><p>Tritura la sopa hasta que quede fina.</p><p>Calienta el resto del aceite en una sartén y fríe las hojas de salvia 1 minuto, hasta que estén crujientes.</p><p>Sácalas, dora las castañas troceadas 3 minutos y sirve la crema con ambas.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Francia",
+    "tag_es": "crema de otoño",
+    "description_fr": "Un velouté de potiron épaissi aux châtaignes cuites et servi avec des feuilles de sauge croustillantes.",
+    "name_fr": "Velouté de potiron aux châtaignes",
+    "base_fr": "velouté d'automne",
+    "ingredients_fr": "1 kg de chair de potiron, 200 g de châtaignes cuites et épluchées, 1 oignon, 4 c. à soupe d'huile d'olive, 1 l de bouillon de légumes sans gluten, 12 feuilles de sauge fraîche, 1/4 c. à café de noix de muscade moulue, 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Coupez le potiron en dés de 2 cm, hachez finement l'oignon et concassez 50 g de châtaignes.</p><p>Chauffez 2 c. à soupe d'huile d'olive dans une casserole et faites fondre l'oignon 5 minutes.</p><p>Ajoutez le potiron et remuez encore 5 minutes.</p><p>Ajoutez les 150 g de châtaignes restantes, le bouillon, la muscade, le sel et le poivre.</p><p>Couvrez et laissez cuire 20 minutes, jusqu'à ce que le potiron soit tendre.</p><p>Mixez la soupe jusqu'à ce qu'elle soit bien lisse.</p><p>Chauffez le reste de l'huile dans une poêle et faites frire la sauge 1 minute pour qu'elle croustille.</p><p>Retirez-la, dorez les châtaignes concassées 3 minutes et servez le velouté avec les deux.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "France",
+    "tag_fr": "velouté d'automne",
+    "description_ru": "Нежный тыквенный суп, загущённый варёными каштанами, с хрустящими листьями шалфея.",
+    "name_ru": "Тыквенный суп с каштанами",
+    "base_ru": "осенний крем-суп",
+    "ingredients_ru": "1 кг очищенной тыквы, 200 г варёных очищенных каштанов, 1 луковица, 4 ст. л. оливкового масла, 1 л безглютенового овощного бульона, 12 листьев свежего шалфея, 1/4 ч. л. молотого мускатного ореха, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Нарежьте тыкву кубиками по 2 см, мелко порубите лук, а 50 г каштанов нарежьте крупно.</p><p>Разогрейте в кастрюле 2 ст. л. оливкового масла и тушите лук 5 минут.</p><p>Добавьте тыкву и помешивайте ещё 5 минут.</p><p>Положите оставшиеся 150 г каштанов, влейте бульон, добавьте мускатный орех, соль и чёрный перец.</p><p>Варите под крышкой 20 минут до мягкости тыквы.</p><p>Измельчите суп блендером до гладкости.</p><p>Разогрейте оставшееся масло в сковороде и обжарьте листья шалфея 1 минуту до хруста.</p><p>Выньте их, обжарьте нарезанные каштаны 3 минуты и подавайте суп с каштанами и шалфеем.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Франция",
+    "tag_ru": "осенний крем-суп"
+  },
+  {
+    "id": 361,
+    "source_id": "FF-C079",
+    "name": "Лозови сарми с ориз, стафиди и кедрови ядки",
+    "base": "постни лозови сарми",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1otus2ofgIBhlylcUG5UStz_XIuyuQ4C0/view?usp=drivesdk",
+    "description": "Малки постни сарми с леко сладка плънка, варени със зехтин и лимон и поднесени хладки.",
+    "ingredients": "40 лозови листа от буркан (250 г), 200 г бял среднозърнест ориз, 2 глави лук, 100 мл зехтин, 40 г кедрови ядки, 40 г стафиди, 1/2 връзка копър, 1 с.л. сушен джоджен, 1/2 ч.л. канела, 1 лимон, 550 мл гореща вода и още за листата, 3/4 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Залей листата с гореща вода за 10 минути, за да се отсолят, и ги отцеди.</p><p>Изплакни ориза, нарежи лука и копъра на ситно и изцеди сока на половината лимон.</p><p>Загрей 60 мл от зехтина в тиган и задуши лука за 8 минути.</p><p>Добави кедровите ядки и ориза и бъркай 3 минути.</p><p>Налей 150 мл гореща вода и добави стафидите, канелата, солта и черния пипер.</p><p>Готви 5 минути, докато водата попие, после разбъркай копъра и джоджена.</p><p>Постели тенджера с няколко от скъсаните или най-едрите листа.</p><p>Сложи по една чаена лъжичка плънка на всяко от останалите листа, подгъни страните и навий стегнато, но не прекалено, защото оризът ще набъбне.</p><p>Подреди сармите плътно със сгъвката надолу.</p><p>Залей с останалия зехтин, лимоновия сок и 400 мл гореща вода, затисни с чиния и вари под капак 45 минути на слаб огън.</p><p>Остави сармите да починат 20 минути в тенджерата.</p><p>Поднеси ги хладки с останалата половина лимон, нарязана на резени.</p>",
+    "time": 120,
+    "difficulty": "Трудно",
+    "country": "Турция",
+    "tag": "постни лозови сарми",
+    "description_en": "Small meat-free rolls with a slightly sweet filling, cooked with olive oil and lemon and served lukewarm.",
+    "name_en": "Stuffed vine leaves with rice, raisins and pine nuts",
+    "base_en": "meat-free vine leaves",
+    "ingredients_en": "40 jarred vine leaves (250 g), 200 g white medium-grain rice, 2 onions, 100 ml olive oil, 40 g pine nuts, 40 g raisins, 1/2 bunch dill, 1 tbsp dried spearmint, 1/2 tsp ground cinnamon, 1 lemon, 550 ml hot water (plus extra for the leaves), 3/4 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Soak the leaves in hot water for 10 minutes to remove excess salt, then drain.</p><p>Rinse the rice, finely chop the onions and dill and squeeze the juice of half the lemon.</p><p>Heat 60 ml of the olive oil in a frying pan and soften the onions for 8 minutes.</p><p>Add the pine nuts and rice and stir for 3 minutes.</p><p>Pour in 150 ml hot water and add the raisins, cinnamon, salt and black pepper.</p><p>Cook for 5 minutes until the water is absorbed, then stir in the dill and spearmint.</p><p>Line a pan with a few of the torn or largest leaves.</p><p>Put a teaspoon of filling on each remaining leaf, fold in the sides and roll firmly but not too tightly, as the rice will swell.</p><p>Pack the rolls closely, seam side down.</p><p>Pour over the remaining olive oil, the lemon juice and 400 ml hot water, weigh down with a plate, cover and simmer gently for 45 minutes.</p><p>Leave the rolls to rest in the pan for 20 minutes.</p><p>Serve lukewarm with the other lemon half, cut into slices.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Turkey",
+    "tag_en": "meat-free vine leaves",
+    "description_de": "Kleine fleischlose Röllchen mit leicht süßer Füllung, in Olivenöl und Zitrone gegart, lauwarm serviert.",
+    "name_de": "Gefüllte Weinblätter mit Reis, Rosinen, Pinienkernen",
+    "base_de": "fleischlose Weinblätter",
+    "ingredients_de": "40 Weinblätter aus dem Glas (250 g), 200 g weißer Mittelkornreis, 2 Zwiebeln, 100 ml Olivenöl, 40 g Pinienkerne, 40 g Rosinen, 1/2 Bund Dill, 1 EL getrocknete Grüne Minze, 1/2 TL gemahlener Zimt, 1 Zitrone, 550 ml heißes Wasser (dazu Wasser für die Blätter), 3/4 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Weinblätter 10 Minuten in heißem Wasser entsalzen und abtropfen lassen.</p><p>Reis abspülen, Zwiebeln und Dill fein hacken und eine halbe Zitrone auspressen.</p><p>60 ml Olivenöl in einer Pfanne erhitzen und die Zwiebeln 8 Minuten dünsten.</p><p>Pinienkerne und Reis zugeben und 3 Minuten rühren.</p><p>150 ml heißes Wasser zugießen, Rosinen, Zimt, Salz und Pfeffer zugeben.</p><p>5 Minuten garen, bis das Wasser aufgesogen ist, dann Dill und Minze untermischen.</p><p>Einen Topf mit einigen eingerissenen oder besonders großen Blättern auslegen.</p><p>Auf jedes übrige Blatt einen Teelöffel Füllung geben, die Seiten einschlagen und fest, aber nicht zu stramm aufrollen, da der Reis quillt.</p><p>Die Röllchen mit der Naht nach unten dicht einschichten.</p><p>Restliches Olivenöl, Zitronensaft und 400 ml heißes Wasser zugießen, mit einem Teller beschweren und zugedeckt 45 Minuten bei schwacher Hitze garen.</p><p>Die Röllchen 20 Minuten im Topf ruhen lassen.</p><p>Lauwarm mit der anderen Zitronenhälfte in Scheiben servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Türkei",
+    "tag_de": "fleischlose Weinblätter",
+    "description_es": "Rollitos sin carne con relleno algo dulce, cocidos con aceite de oliva y limón y servidos templados.",
+    "name_es": "Hojas de parra con arroz, pasas y piñones",
+    "base_es": "hojas de parra rellenas",
+    "ingredients_es": "40 hojas de parra en conserva (250 g), 200 g de arroz blanco de grano medio, 2 cebollas, 100 ml de aceite de oliva, 40 g de piñones, 40 g de pasas, 1/2 manojo de eneldo, 1 cucharada de hierbabuena seca, 1/2 cucharadita de canela molida, 1 limón, 550 ml de agua caliente y más para las hojas, 3/4 de cucharadita de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Cubre las hojas con agua caliente 10 minutos para desalarlas y escúrrelas.</p><p>Enjuaga el arroz, pica finos la cebolla y el eneldo y exprime medio limón.</p><p>Calienta 60 ml del aceite en una sartén y rehoga la cebolla 8 minutos.</p><p>Añade los piñones y el arroz y remueve 3 minutos.</p><p>Vierte 150 ml de agua caliente y añade las pasas, la canela, la sal y la pimienta.</p><p>Cocina 5 minutos, hasta que se absorba el agua, y mezcla con el eneldo y la hierbabuena.</p><p>Forra una olla con algunas hojas rotas o las más grandes.</p><p>Pon una cucharadita de relleno en cada una de las demás, dobla los lados y enrolla con firmeza pero sin apretar mucho, porque el arroz se hincha.</p><p>Coloca los rollitos muy juntos, con el cierre hacia abajo.</p><p>Riega con el resto del aceite, el zumo de limón y 400 ml de agua caliente, pon un plato encima como peso y cuece con tapa 45 minutos a fuego suave.</p><p>Deja reposar los rollitos 20 minutos en la olla.</p><p>Sírvelos templados con la otra mitad del limón en rodajas.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Turquía",
+    "tag_es": "hojas de parra rellenas",
+    "description_fr": "Petits rouleaux sans viande à la farce un peu sucrée, cuits à l'huile d'olive et au citron, servis tièdes.",
+    "name_fr": "Feuilles de vigne au riz, raisins secs et pignons",
+    "base_fr": "feuilles de vigne farcies",
+    "ingredients_fr": "40 feuilles de vigne en bocal (250 g), 200 g de riz blanc à grains moyens, 2 oignons, 100 ml d'huile d'olive, 40 g de pignons de pin, 40 g de raisins secs, 1/2 botte d'aneth, 1 c. à soupe de menthe verte séchée, 1/2 c. à café de cannelle moulue, 1 citron, 550 ml d'eau chaude (plus un peu pour les feuilles), 3/4 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Couvrez les feuilles d'eau chaude pendant 10 minutes pour les dessaler, puis égouttez-les.</p><p>Rincez le riz, hachez finement les oignons et l'aneth et pressez un demi-citron.</p><p>Chauffez 60 ml d'huile d'olive dans une poêle et faites fondre les oignons 8 minutes.</p><p>Ajoutez les pignons et le riz et remuez 3 minutes.</p><p>Versez 150 ml d'eau chaude, ajoutez les raisins secs, la cannelle, le sel et le poivre.</p><p>Laissez cuire 5 minutes, jusqu'à absorption de l'eau, puis mélangez avec l'aneth et la menthe.</p><p>Tapissez une casserole de quelques feuilles déchirées ou des plus grandes.</p><p>Déposez une cuillère à café de farce sur chacune des autres, rabattez les côtés et roulez fermement mais sans trop serrer, car le riz va gonfler.</p><p>Serrez les rouleaux les uns contre les autres, pliure en dessous.</p><p>Arrosez du reste de l'huile, du jus de citron et de 400 ml d'eau chaude, posez une assiette dessus, couvrez et laissez cuire 45 minutes à feu doux.</p><p>Laissez reposer les rouleaux 20 minutes dans la casserole.</p><p>Servez-les tièdes avec l'autre moitié du citron en rondelles.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Turquie",
+    "tag_fr": "feuilles de vigne farcies",
+    "description_ru": "Маленькая постная долма с чуть сладкой начинкой, с оливковым маслом и лимоном, подаётся тёплой.",
+    "name_ru": "Долма с рисом, изюмом и кедровыми орехами",
+    "base_ru": "постная долма",
+    "ingredients_ru": "40 консервированных виноградных листьев (250 г), 200 г белого среднезёрного риса, 2 луковицы, 100 мл оливкового масла, 40 г кедровых орехов, 40 г изюма, 1/2 пучка укропа, 1 ст. л. сушёной колосистой мяты, 1/2 ч. л. молотой корицы, 1 лимон, 550 мл горячей воды и ещё для листьев, 3/4 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Залейте листья горячей водой на 10 минут, чтобы ушла лишняя соль, и откиньте на дуршлаг.</p><p>Промойте рис, мелко нарежьте лук и укроп, выжмите сок из половины лимона.</p><p>Разогрейте в сковороде 60 мл оливкового масла и тушите лук 8 минут.</p><p>Добавьте кедровые орехи и рис и помешивайте 3 минуты.</p><p>Влейте 150 мл горячей воды, добавьте изюм, корицу, соль и чёрный перец.</p><p>Готовьте 5 минут, пока вода не впитается, затем вмешайте укроп и мяту.</p><p>Выстелите кастрюлю несколькими порванными или самыми крупными листьями.</p><p>На каждый из остальных положите чайную ложку начинки, подверните края и сверните плотно, но не туго, так как рис разбухнет.</p><p>Уложите долму вплотную швом вниз.</p><p>Влейте оставшееся масло, лимонный сок и 400 мл горячей воды, прижмите тарелкой и готовьте под крышкой 45 минут на слабом огне.</p><p>Оставьте долму в кастрюле на 20 минут.</p><p>Подавайте тёплой со второй половиной лимона, нарезанной ломтиками.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Турция",
+    "tag_ru": "постная долма"
+  },
+  {
+    "id": 362,
+    "source_id": "FF-C080",
+    "name": "Пълнени чушки с ориз и гъби",
+    "base": "постни пълнени чушки",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1NFX6JIhWjE6RiqAVHqbbK2c9AO7CB8IG/view?usp=drivesdk",
+    "description": "Постни чушки с ориз, запържени гъби и чубрица, изпечени в доматен сос, докато омекнат.",
+    "ingredients": "8 средни чушки (1,2 кг), 200 г бял ориз, 400 г печурки, 1 глава лук, 1 морков, 5 с.л. слънчогледово олио, 2 ч.л. сладък червен пипер, 1 ч.л. сушена чубрица, 1/2 връзка магданоз, 300 г пасирани домати, 500 мл гореща вода, 1 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Загрей фурната на 200 °C.</p><p>Отрежи дръжките на чушките и ги почисти от семките, а гъбите, лука, моркова и магданоза нарежи на ситно.</p><p>Загрей 4 с.л. от олиото в тиган и запържи гъбите на силен огън за 8 минути, докато водата им се изпари.</p><p>Добави лука и моркова и задуши 5 минути.</p><p>Сложи изплакнатия ориз, червения пипер, чубрицата, черния пипер и 1 ч.л. от солта и бъркай 1 минута.</p><p>Налей 250 мл гореща вода, готви 7 минути, докато попие, и добави магданоза.</p><p>Напълни чушките на три четвърти, защото оризът ще набъбне, и ги подреди легнали в тава.</p><p>Разбъркай доматите с останалите вода, олио и сол и ги изсипи в тавата.</p><p>Покрий с фолио и печи 50 минути.</p><p>Махни фолиото и печи още 15 минути, докато чушките хванат цвят и оризът омекне.</p>",
+    "time": 105,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "постни пълнени чушки",
+    "description_en": "Meat-free peppers filled with rice, fried mushrooms and savory, baked in tomato sauce until soft.",
+    "name_en": "Bulgarian stuffed peppers with rice and mushrooms",
+    "base_en": "meat-free stuffed peppers",
+    "ingredients_en": "8 medium sweet peppers (1.2 kg), 200 g white rice, 400 g button mushrooms, 1 onion, 1 carrot, 5 tbsp sunflower oil, 2 tsp sweet paprika, 1 tsp dried savory, 1/2 bunch parsley, 300 g passata, 500 ml hot water, 1 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Heat the oven to 200 °C.</p><p>Cut out the pepper stalks and remove the seeds, then finely chop the mushrooms, onion, carrot and parsley.</p><p>Heat 4 tbsp of the oil in a frying pan and fry the mushrooms over a high heat for 8 minutes until their liquid evaporates.</p><p>Add the onion and carrot and soften for 5 minutes.</p><p>Add the rinsed rice, paprika, savory, black pepper and 1 tsp of the salt and stir for 1 minute.</p><p>Pour in 250 ml hot water, cook for 7 minutes until absorbed, then add the parsley.</p><p>Fill the peppers three-quarters full, as the rice will swell, and lay them in a baking dish.</p><p>Mix the passata with the remaining water, oil and salt and pour into the dish.</p><p>Cover with foil and bake for 50 minutes.</p><p>Remove the foil and bake for 15 more minutes until the peppers colour and the rice is soft.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "meat-free stuffed peppers",
+    "description_de": "Fleischlose Paprikaschoten mit Reis, gebratenen Pilzen und Bohnenkraut, in Tomatensauce gebacken.",
+    "name_de": "Bulgarische Paprikaschoten mit Reis und Pilzen",
+    "base_de": "gefüllt ohne Fleisch",
+    "ingredients_de": "8 mittelgroße Paprikaschoten (1,2 kg), 200 g weißer Reis, 400 g Champignons, 1 Zwiebel, 1 Möhre, 5 EL Sonnenblumenöl, 2 TL edelsüßes Paprikapulver, 1 TL getrocknetes Bohnenkraut, 1/2 Bund Petersilie, 300 g passierte Tomaten, 500 ml heißes Wasser, 1 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Backofen auf 200 °C vorheizen.</p><p>Stielansätze der Paprikaschoten herausschneiden und Kerne entfernen, Pilze, Zwiebel, Möhre und Petersilie fein hacken.</p><p>4 EL Öl in einer Pfanne erhitzen und die Pilze bei starker Hitze 8 Minuten braten, bis die Flüssigkeit verdampft ist.</p><p>Zwiebel und Möhre zugeben und 5 Minuten dünsten.</p><p>Abgespülten Reis, Paprikapulver, Bohnenkraut, Pfeffer und 1 TL Salz zugeben und 1 Minute rühren.</p><p>250 ml heißes Wasser zugießen, 7 Minuten garen, bis es aufgesogen ist, dann die Petersilie untermischen.</p><p>Die Paprikaschoten zu drei Vierteln füllen, da der Reis quillt, und liegend in eine Auflaufform geben.</p><p>Passierte Tomaten mit dem restlichen Wasser, Öl und Salz verrühren und in die Form gießen.</p><p>Mit Folie abdecken und 50 Minuten backen.</p><p>Folie entfernen und weitere 15 Minuten backen, bis die Schoten Farbe bekommen und der Reis weich ist.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "gefüllt ohne Fleisch",
+    "description_es": "Pimientos sin carne con arroz, champiñones salteados y ajedrea, horneados en salsa de tomate.",
+    "name_es": "Pimientos búlgaros rellenos de arroz y champiñones",
+    "base_es": "pimientos sin carne",
+    "ingredients_es": "8 pimientos medianos (1,2 kg), 200 g de arroz blanco, 400 g de champiñones, 1 cebolla, 1 zanahoria, 5 cucharadas de aceite de girasol, 2 cucharaditas de pimentón dulce, 1 cucharadita de ajedrea seca, 1/2 manojo de perejil, 300 g de tomate triturado, 500 ml de agua caliente, 1 1/2 cucharaditas de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Calienta el horno a 200 °C.</p><p>Corta el tallo de los pimientos y quita las semillas, y pica finos los champiñones, la cebolla, la zanahoria y el perejil.</p><p>Calienta 4 cucharadas del aceite en una sartén y saltea los champiñones a fuego fuerte 8 minutos, hasta que se evapore su agua.</p><p>Añade la cebolla y la zanahoria y rehoga 5 minutos.</p><p>Agrega el arroz enjuagado, el pimentón, la ajedrea, la pimienta y 1 cucharadita de la sal y remueve 1 minuto.</p><p>Vierte 250 ml de agua caliente, cocina 7 minutos hasta que se absorba y añade el perejil.</p><p>Rellena los pimientos hasta tres cuartos, porque el arroz se hincha, y colócalos tumbados en una fuente.</p><p>Mezcla el tomate con el resto del agua, del aceite y de la sal y viértelo en la fuente.</p><p>Cubre con papel de aluminio y hornea 50 minutos.</p><p>Quita el papel y hornea 15 minutos más, hasta que los pimientos se doren y el arroz esté tierno.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "pimientos sin carne",
+    "description_fr": "Des poivrons sans viande au riz, champignons sautés et sarriette, cuits au four dans une sauce tomate.",
+    "name_fr": "Poivrons farcis bulgares au riz et champignons",
+    "base_fr": "poivrons farcis sans viande",
+    "ingredients_fr": "8 poivrons moyens (1,2 kg), 200 g de riz blanc, 400 g de champignons de Paris, 1 oignon, 1 carotte, 5 c. à soupe d'huile de tournesol, 2 c. à café de paprika doux, 1 c. à café de sarriette séchée, 1/2 botte de persil, 300 g de purée de tomates, 500 ml d'eau chaude, 1 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Préchauffez le four à 200 °C.</p><p>Retirez le pédoncule et les graines des poivrons, puis hachez finement les champignons, l'oignon, la carotte et le persil.</p><p>Chauffez 4 c. à soupe d'huile dans une poêle et faites sauter les champignons à feu vif 8 minutes, jusqu'à évaporation de leur eau.</p><p>Ajoutez l'oignon et la carotte et faites-les fondre 5 minutes.</p><p>Ajoutez le riz rincé, le paprika, la sarriette, le poivre et 1 c. à café de sel et remuez 1 minute.</p><p>Versez 250 ml d'eau chaude, laissez cuire 7 minutes jusqu'à absorption, puis ajoutez le persil.</p><p>Remplissez les poivrons aux trois quarts, car le riz va gonfler, et couchez-les dans un plat à four.</p><p>Mélangez la purée de tomates avec le reste de l'eau, de l'huile et du sel et versez dans le plat.</p><p>Couvrez de papier d'aluminium et enfournez 50 minutes.</p><p>Retirez le papier et poursuivez 15 minutes, jusqu'à ce que les poivrons se colorent et que le riz soit tendre.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "poivrons farcis sans viande",
+    "description_ru": "Постный сладкий перец с рисом, жареными грибами и чабером, запечённый в томатном соусе.",
+    "name_ru": "Болгарский фаршированный перец с рисом и грибами",
+    "base_ru": "постный фаршированный перец",
+    "ingredients_ru": "8 средних сладких перцев (1,2 кг), 200 г белого риса, 400 г шампиньонов, 1 луковица, 1 морковь, 5 ст. л. подсолнечного масла, 2 ч. л. сладкой паприки, 1 ч. л. сушёного чабера, 1/2 пучка петрушки, 300 г протёртых помидоров, 500 мл горячей воды, 1 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Разогрейте духовку до 200 °C.</p><p>Удалите у перцев плодоножки и семена, мелко нарежьте грибы, лук, морковь и петрушку.</p><p>Разогрейте в сковороде 4 ст. л. масла и обжаривайте грибы на сильном огне 8 минут, пока не выпарится жидкость.</p><p>Добавьте лук и морковь и тушите 5 минут.</p><p>Всыпьте промытый рис, паприку, чабер, чёрный перец и 1 ч. л. соли и помешивайте 1 минуту.</p><p>Влейте 250 мл горячей воды, готовьте 7 минут, пока она не впитается, и добавьте петрушку.</p><p>Наполните перцы на три четверти, так как рис разбухнет, и уложите их в форму на бок.</p><p>Смешайте протёртые помидоры с оставшимися водой, маслом и солью и вылейте в форму.</p><p>Накройте фольгой и запекайте 50 минут.</p><p>Снимите фольгу и запекайте ещё 15 минут, пока перцы не подрумянятся, а рис не станет мягким.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "постный фаршированный перец"
+  },
+  {
+    "id": 363,
+    "source_id": "FF-C081",
+    "name": "Гювеч със сезонни зеленчуци",
+    "base": "постен летен гювеч",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1VEi6pzJGF4IVgN1tbhw0UnIJEnuKfioA/view?usp=drivesdk",
+    "description": "Бавно печени картофи, патладжан, тиквичка, чушки и зелен фасул в глинен съд с чубрица.",
+    "ingredients": "600 г картофи, 1 патладжан (300 г), 1 тиквичка (250 г), 2 червени чушки, 200 г зелен фасул, 400 г домати, 2 глави лук, 4 скилидки чесън, 80 мл слънчогледово олио, 2 ч.л. сладък червен пипер, 1 ч.л. сушена чубрица, 150 мл вода, 1 1/2 ч.л. сол, 1/4 ч.л. черен пипер, 1/2 връзка магданоз",
+    "recipe": "<p>Обели картофите и ги нарежи на кубчета от 2 см.</p><p>Нарежи патладжана, тиквичката, чушките и доматите на малко по-едри парчета, зеления фасул на 4 см, лука на полумесеци, а чесъна на филийки.</p><p>Смеси всички зеленчуци без доматите с олиото, червения пипер, чубрицата, солта и черния пипер направо в глинен гювеч от около 4 л.</p><p>Нареди доматите отгоре и налей водата отстрани.</p><p>Сложи капака.</p><p>Постави гювеча в студена фурна и я включи на 200 °C.</p><p>Печи 75 минути, докато картофите и фасулът омекнат.</p><p>Махни капака и печи още 25 минути, докато зеленчуците хванат цвят отгоре.</p><p>Поръси с нарязания магданоз и поднеси.</p>",
+    "time": 125,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "постен летен гювеч",
+    "description_en": "Slow-baked potatoes, aubergine, courgette, peppers and green beans in a clay pot with savory.",
+    "name_en": "Bulgarian gyuvech with seasonal vegetables",
+    "base_en": "vegetable clay-pot stew",
+    "ingredients_en": "600 g potatoes, 1 aubergine (300 g), 1 courgette (250 g), 2 red peppers, 200 g green beans, 400 g tomatoes, 2 onions, 4 garlic cloves, 80 ml sunflower oil, 2 tsp sweet paprika, 1 tsp dried savory, 150 ml water, 1 1/2 tsp salt, 1/4 tsp black pepper, 1/2 bunch parsley",
+    "recipe_en": "<p>Peel the potatoes and cut into 2 cm cubes.</p><p>Cut the aubergine, courgette, peppers and tomatoes into slightly larger pieces, the green beans into 4 cm lengths, the onions into wedges and the garlic into slices.</p><p>Toss all the vegetables except the tomatoes with the oil, paprika, savory, salt and black pepper directly in a clay pot of about 4 litres.</p><p>Arrange the tomatoes on top and pour the water in at the side.</p><p>Put on the lid.</p><p>Place the pot in a cold oven and set it to 200 °C.</p><p>Bake for 75 minutes until the potatoes and beans are soft.</p><p>Remove the lid and bake for 25 more minutes until the vegetables brown on top.</p><p>Sprinkle with the chopped parsley and serve.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "vegetable clay-pot stew",
+    "description_de": "Langsam gebackene Kartoffeln, Aubergine, Zucchini, Paprika und grüne Bohnen aus dem Tontopf.",
+    "name_de": "Bulgarischer Gjuwetsch mit Gemüse der Saison",
+    "base_de": "Gemüse im Tontopf",
+    "ingredients_de": "600 g Kartoffeln, 1 Aubergine (300 g), 1 Zucchini (250 g), 2 rote Paprikaschoten, 200 g grüne Bohnen, 400 g Tomaten, 2 Zwiebeln, 4 Knoblauchzehen, 80 ml Sonnenblumenöl, 2 TL edelsüßes Paprikapulver, 1 TL getrocknetes Bohnenkraut, 150 ml Wasser, 1 1/2 TL Salz, 1/4 TL schwarzer Pfeffer, 1/2 Bund Petersilie",
+    "recipe_de": "<p>Kartoffeln schälen und in 2 cm große Würfel schneiden.</p><p>Aubergine, Zucchini, Paprikaschoten und Tomaten in etwas größere Stücke, Bohnen in 4 cm lange Stücke, Zwiebeln in Spalten und Knoblauch in Scheiben schneiden.</p><p>Das gesamte Gemüse außer den Tomaten mit Öl, Paprikapulver, Bohnenkraut, Salz und Pfeffer direkt in einem Tontopf von etwa 4 l mischen.</p><p>Die Tomaten darauf verteilen und das Wasser am Rand zugießen.</p><p>Den Deckel auflegen.</p><p>Den Topf in den kalten Backofen stellen und diesen auf 200 °C einschalten.</p><p>75 Minuten backen, bis Kartoffeln und Bohnen weich sind.</p><p>Den Deckel abnehmen und weitere 25 Minuten backen, bis das Gemüse oben bräunt.</p><p>Mit gehackter Petersilie bestreuen und servieren.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "Gemüse im Tontopf",
+    "description_es": "Patatas, berenjena, calabacín, pimientos y judías verdes asados despacio en cazuela de barro.",
+    "name_es": "Gyuvech búlgaro con verduras de temporada",
+    "base_es": "verduras en cazuela",
+    "ingredients_es": "600 g de patatas, 1 berenjena (300 g), 1 calabacín (250 g), 2 pimientos rojos, 200 g de judías verdes, 400 g de tomates, 2 cebollas, 4 dientes de ajo, 80 ml de aceite de girasol, 2 cucharaditas de pimentón dulce, 1 cucharadita de ajedrea seca, 150 ml de agua, 1 1/2 cucharaditas de sal, 1/4 de cucharadita de pimienta negra, 1/2 manojo de perejil",
+    "recipe_es": "<p>Pela las patatas y córtalas en dados de 2 cm.</p><p>Corta la berenjena, el calabacín, los pimientos y los tomates en trozos algo mayores, las judías en trozos de 4 cm, las cebollas en gajos y el ajo en láminas.</p><p>Mezcla todas las verduras menos los tomates con el aceite, el pimentón, la ajedrea, la sal y la pimienta en una cazuela de barro de unos 4 l.</p><p>Coloca los tomates encima y vierte el agua por un lado.</p><p>Pon la tapa.</p><p>Mete la cazuela en el horno frío y enciéndelo a 200 °C.</p><p>Hornea 75 minutos, hasta que las patatas y las judías estén tiernas.</p><p>Quita la tapa y hornea 25 minutos más, hasta que las verduras se doren por arriba.</p><p>Espolvorea el perejil picado y sirve.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "verduras en cazuela",
+    "description_fr": "Pommes de terre, aubergine, courgette, poivrons et haricots verts cuits lentement en pot de terre.",
+    "name_fr": "Guvetch bulgare aux légumes de saison",
+    "base_fr": "légumes en terre cuite",
+    "ingredients_fr": "600 g de pommes de terre, 1 aubergine (300 g), 1 courgette (250 g), 2 poivrons rouges, 200 g de haricots verts, 400 g de tomates, 2 oignons, 4 gousses d'ail, 80 ml d'huile de tournesol, 2 c. à café de paprika doux, 1 c. à café de sarriette séchée, 150 ml d'eau, 1 1/2 c. à café de sel, 1/4 c. à café de poivre noir, 1/2 botte de persil",
+    "recipe_fr": "<p>Pelez les pommes de terre et coupez-les en dés de 2 cm.</p><p>Coupez l'aubergine, la courgette, les poivrons et les tomates en morceaux un peu plus gros, les haricots en tronçons de 4 cm, les oignons en quartiers et l'ail en lamelles.</p><p>Mélangez tous les légumes sauf les tomates avec l'huile, le paprika, la sarriette, le sel et le poivre directement dans un pot en terre cuite d'environ 4 l.</p><p>Disposez les tomates dessus et versez l'eau sur le côté.</p><p>Mettez le couvercle.</p><p>Placez le pot dans le four froid et réglez-le sur 200 °C.</p><p>Laissez cuire 75 minutes, jusqu'à ce que les pommes de terre et les haricots soient tendres.</p><p>Retirez le couvercle et poursuivez 25 minutes, jusqu'à ce que les légumes dorent sur le dessus.</p><p>Parsemez de persil haché et servez.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "légumes en terre cuite",
+    "description_ru": "Картофель, баклажан, кабачок, перец и стручковая фасоль, медленно запечённые в глиняном горшке.",
+    "name_ru": "Болгарский гювеч с сезонными овощами",
+    "base_ru": "овощи в горшке",
+    "ingredients_ru": "600 г картофеля, 1 баклажан (300 г), 1 кабачок (250 г), 2 красных сладких перца, 200 г зелёной стручковой фасоли, 400 г помидоров, 2 луковицы, 4 зубчика чеснока, 80 мл подсолнечного масла, 2 ч. л. сладкой паприки, 1 ч. л. сушёного чабера, 150 мл воды, 1 1/2 ч. л. соли, 1/4 ч. л. чёрного перца, 1/2 пучка петрушки",
+    "recipe_ru": "<p>Очистите картофель и нарежьте кубиками по 2 см.</p><p>Баклажан, кабачок, сладкий перец и помидоры нарежьте чуть крупнее, фасоль кусочками по 4 см, лук дольками, чеснок ломтиками.</p><p>Смешайте все овощи, кроме помидоров, с маслом, паприкой, чабером, солью и чёрным перцем прямо в глиняном горшке объёмом около 4 л.</p><p>Сверху разложите помидоры и влейте воду сбоку.</p><p>Накройте крышкой.</p><p>Поставьте горшок в холодную духовку и включите её на 200 °C.</p><p>Запекайте 75 минут до мягкости картофеля и фасоли.</p><p>Снимите крышку и запекайте ещё 25 минут, пока овощи не подрумянятся сверху.</p><p>Посыпьте рубленой петрушкой и подавайте.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "овощи в горшке"
+  },
+  {
+    "id": 364,
+    "source_id": "FF-C082",
+    "name": "Зеле с ориз на фурна",
+    "base": "постно ястие на фурна",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1MD0btPNJxMsQOJ0FvQqTCL7IBx46Psfx/view?usp=drivesdk",
+    "description": "Постно домашно ястие от прясно зеле и ориз с домати, червен пипер и препечена коричка.",
+    "ingredients": "1 кг бяло зеле, 200 г бял ориз, 1 глава лук, 1 морков, 80 мл слънчогледово олио, 2 ч.л. сладък червен пипер, 1 ч.л. сушена чубрица, 200 г пасирани домати, 600 мл гореща вода, 1 1/2 ч.л. сол, 1/4 ч.л. черен пипер",
+    "recipe": "<p>Загрей фурната на 200 °C.</p><p>Нарежи зелето на тънки ивици и лука на ситно, настържи моркова и изплакни ориза.</p><p>Загрей олиото в широка тенджера и задуши лука и моркова за 5 минути.</p><p>Добави зелето и солта и задушавай 12 минути, докато омекне и намалее наполовина.</p><p>Разбъркай ориза, червения пипер, чубрицата и черния пипер и готви 1 минута.</p><p>Добави доматите.</p><p>Прехвърли всичко в тава 30 на 20 см, залей с горещата вода и изравни.</p><p>Покрий с фолио и печи 30 минути.</p><p>Махни фолиото и печи още 12 до 15 минути, докато течността попие и отгоре се зачерви.</p><p>Остави за 5 минути, преди да поднесеш.</p>",
+    "time": 80,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "постно ястие на фурна",
+    "description_en": "A meat-free home dish of fresh cabbage and rice with tomato, paprika and a browned top.",
+    "name_en": "Bulgarian baked cabbage with rice",
+    "base_en": "meat-free oven dish",
+    "ingredients_en": "1 kg white cabbage, 200 g white rice, 1 onion, 1 carrot, 80 ml sunflower oil, 2 tsp sweet paprika, 1 tsp dried savory, 200 g passata, 600 ml hot water, 1 1/2 tsp salt, 1/4 tsp black pepper",
+    "recipe_en": "<p>Heat the oven to 200 °C.</p><p>Finely shred the cabbage, finely chop the onion, grate the carrot and rinse the rice.</p><p>Heat the oil in a wide pan and soften the onion and carrot for 5 minutes.</p><p>Add the cabbage and salt and cook for 12 minutes until soft and reduced by half.</p><p>Stir in the rice, paprika, savory and black pepper and cook for 1 minute.</p><p>Add the passata.</p><p>Transfer everything to a 30 x 20 cm baking dish, pour over the hot water and level the surface.</p><p>Cover with foil and bake for 30 minutes.</p><p>Remove the foil and bake for 12 to 15 more minutes until the liquid is absorbed and the top is browned.</p><p>Leave for 5 minutes before serving.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "meat-free oven dish",
+    "description_de": "Fleischloses Hausgericht aus frischem Weißkohl und Reis mit Tomate, Paprikapulver und brauner Kruste.",
+    "name_de": "Bulgarischer Ofenkohl mit Reis",
+    "base_de": "Ofengericht ohne Fleisch",
+    "ingredients_de": "1 kg Weißkohl, 200 g weißer Reis, 1 Zwiebel, 1 Möhre, 80 ml Sonnenblumenöl, 2 TL edelsüßes Paprikapulver, 1 TL getrocknetes Bohnenkraut, 200 g passierte Tomaten, 600 ml heißes Wasser, 1 1/2 TL Salz, 1/4 TL schwarzer Pfeffer",
+    "recipe_de": "<p>Backofen auf 200 °C vorheizen.</p><p>Kohl in feine Streifen schneiden, Zwiebel fein hacken, Möhre raspeln und Reis abspülen.</p><p>Öl in einem weiten Topf erhitzen und Zwiebel und Möhre 5 Minuten dünsten.</p><p>Kohl und Salz zugeben und 12 Minuten dünsten, bis er weich und auf die Hälfte zusammengefallen ist.</p><p>Reis, Paprikapulver, Bohnenkraut und Pfeffer einrühren und 1 Minute garen.</p><p>Die passierten Tomaten zugeben.</p><p>Alles in eine Auflaufform von 30 x 20 cm geben, mit dem heißen Wasser übergießen und glatt streichen.</p><p>Mit Folie abdecken und 30 Minuten backen.</p><p>Folie entfernen und weitere 12 bis 15 Minuten backen, bis die Flüssigkeit aufgesogen und die Oberfläche gebräunt ist.</p><p>Vor dem Servieren 5 Minuten ruhen lassen.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "Ofengericht ohne Fleisch",
+    "description_es": "Plato casero sin carne de col fresca y arroz con tomate, pimentón y la superficie bien dorada.",
+    "name_es": "Col con arroz al horno a la búlgara",
+    "base_es": "plato al horno",
+    "ingredients_es": "1 kg de col blanca, 200 g de arroz blanco, 1 cebolla, 1 zanahoria, 80 ml de aceite de girasol, 2 cucharaditas de pimentón dulce, 1 cucharadita de ajedrea seca, 200 g de tomate triturado, 600 ml de agua caliente, 1 1/2 cucharaditas de sal, 1/4 de cucharadita de pimienta negra",
+    "recipe_es": "<p>Calienta el horno a 200 °C.</p><p>Corta la col en tiras finas, pica la cebolla, ralla la zanahoria y enjuaga el arroz.</p><p>Calienta el aceite en una olla ancha y rehoga la cebolla y la zanahoria 5 minutos.</p><p>Añade la col y la sal y rehoga 12 minutos, hasta que esté blanda y se reduzca a la mitad.</p><p>Incorpora el arroz, el pimentón, la ajedrea y la pimienta y cocina 1 minuto.</p><p>Añade el tomate.</p><p>Pasa todo a una fuente de 30 x 20 cm, vierte el agua caliente y alisa la superficie.</p><p>Cubre con papel de aluminio y hornea 30 minutos.</p><p>Quita el papel y hornea de 12 a 15 minutos más, hasta que se absorba el líquido y se dore por encima.</p><p>Deja reposar 5 minutos antes de servir.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "plato al horno",
+    "description_fr": "Un plat familial sans viande de chou frais et de riz, avec tomate, paprika et dessus bien doré.",
+    "name_fr": "Chou au riz au four à la bulgare",
+    "base_fr": "plat au four",
+    "ingredients_fr": "1 kg de chou blanc, 200 g de riz blanc, 1 oignon, 1 carotte, 80 ml d'huile de tournesol, 2 c. à café de paprika doux, 1 c. à café de sarriette séchée, 200 g de purée de tomates, 600 ml d'eau chaude, 1 1/2 c. à café de sel, 1/4 c. à café de poivre noir",
+    "recipe_fr": "<p>Préchauffez le four à 200 °C.</p><p>Émincez finement le chou, hachez l'oignon, râpez la carotte et rincez le riz.</p><p>Chauffez l'huile dans une large casserole et faites fondre l'oignon et la carotte 5 minutes.</p><p>Ajoutez le chou et le sel et laissez cuire 12 minutes, jusqu'à ce qu'il soit tendre et réduit de moitié.</p><p>Incorporez le riz, le paprika, la sarriette et le poivre et faites cuire 1 minute.</p><p>Ajoutez la purée de tomates.</p><p>Versez le tout dans un plat de 30 x 20 cm, ajoutez l'eau chaude et égalisez la surface.</p><p>Couvrez de papier d'aluminium et enfournez 30 minutes.</p><p>Retirez le papier et poursuivez 12 à 15 minutes, jusqu'à ce que le liquide soit absorbé et le dessus doré.</p><p>Laissez reposer 5 minutes avant de servir.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "plat au four",
+    "description_ru": "Постное домашнее блюдо из свежей капусты и риса с помидорами, паприкой и румяным верхом.",
+    "name_ru": "Капуста с рисом в духовке по-болгарски",
+    "base_ru": "постное блюдо в духовке",
+    "ingredients_ru": "1 кг белокочанной капусты, 200 г белого риса, 1 луковица, 1 морковь, 80 мл подсолнечного масла, 2 ч. л. сладкой паприки, 1 ч. л. сушёного чабера, 200 г протёртых помидоров, 600 мл горячей воды, 1 1/2 ч. л. соли, 1/4 ч. л. чёрного перца",
+    "recipe_ru": "<p>Разогрейте духовку до 200 °C.</p><p>Тонко нашинкуйте капусту, мелко нарежьте лук, натрите морковь и промойте рис.</p><p>Разогрейте масло в широкой кастрюле и тушите лук с морковью 5 минут.</p><p>Добавьте капусту и соль и тушите 12 минут, пока она не станет мягкой и не уменьшится вдвое.</p><p>Вмешайте рис, паприку, чабер и чёрный перец и готовьте 1 минуту.</p><p>Добавьте протёртые помидоры.</p><p>Переложите всё в форму 30 x 20 см, залейте горячей водой и разровняйте.</p><p>Накройте фольгой и запекайте 30 минут.</p><p>Снимите фольгу и запекайте ещё 12-15 минут, пока жидкость не впитается, а верх не подрумянится.</p><p>Дайте постоять 5 минут перед подачей.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "постное блюдо в духовке"
+  },
+  {
+    "id": 365,
+    "source_id": "FF-C083",
+    "name": "Праз с маслини и домати",
+    "base": "зимно постно ястие",
+    "icon": "◇",
+    "image": "https://drive.google.com/file/d/1W6YW58KXrLbsFGpUNx5y-LP6AP0h6Aok/view?usp=drivesdk",
+    "description": "Зимно постно ястие от задушен праз с черни маслини в гъст доматен сос, вкусно и студено.",
+    "ingredients": "1 кг праз, 400 г нарязани домати от консерва, 120 г черни маслини без костилки, 4 с.л. зехтин, 1 ч.л. сладък червен пипер, 1 дафинов лист, 100 мл вода, 1 с.л. лимонов сок, 1/2 ч.л. сол, 1/4 ч.л. черен пипер, 1/2 връзка магданоз",
+    "recipe": "<p>Почисти праза, нарежи го на парчета по 3 см и го измий добре от пръстта между слоевете.</p><p>Загрей зехтина в широк тиган с капак и запържи праза за 8 минути на среден огън, докато леко се зачерви.</p><p>Добави червения пипер, разбъркай за няколко секунди и сложи доматите, водата, дафиновия лист, солта и черния пипер.</p><p>Задушавай под капак 20 минути на слаб огън, докато празът омекне.</p><p>Добави маслините и готви без капак още 7 минути, докато сосът се сгъсти.</p><p>Извади дафиновия лист, разбъркай лимоновия сок и поръси с нарязания магданоз.</p>",
+    "time": 50,
+    "difficulty": "Трудно",
+    "country": "България",
+    "tag": "зимно постно ястие",
+    "description_en": "A meat-free winter dish of braised leeks with black olives in thick tomato sauce, also good cold.",
+    "name_en": "Leeks with olives and tomatoes",
+    "base_en": "winter leek braise",
+    "ingredients_en": "1 kg leeks, 400 g canned chopped tomatoes, 120 g pitted black olives, 4 tbsp olive oil, 1 tsp sweet paprika, 1 bay leaf, 100 ml water, 1 tbsp lemon juice, 1/2 tsp salt, 1/4 tsp black pepper, 1/2 bunch parsley",
+    "recipe_en": "<p>Trim the leeks, cut into 3 cm pieces and wash well to remove any soil between the layers.</p><p>Heat the olive oil in a wide lidded pan and fry the leeks for 8 minutes over a medium heat until lightly browned.</p><p>Add the paprika, stir for a few seconds, then add the tomatoes, water, bay leaf, salt and black pepper.</p><p>Cover and braise over a low heat for 20 minutes until the leeks are tender.</p><p>Add the olives and cook uncovered for 7 more minutes until the sauce thickens.</p><p>Remove the bay leaf, stir in the lemon juice and sprinkle with the chopped parsley.</p>",
+    "difficulty_en": "Hard",
+    "country_en": "Bulgaria",
+    "tag_en": "winter leek braise",
+    "description_de": "Fleischloses Wintergericht aus geschmortem Lauch mit schwarzen Oliven in Tomatensauce, auch kalt gut.",
+    "name_de": "Lauch mit Oliven und Tomaten",
+    "base_de": "winterliches Lauchgericht",
+    "ingredients_de": "1 kg Lauch, 400 g gehackte Tomaten aus der Dose, 120 g entsteinte schwarze Oliven, 4 EL Olivenöl, 1 TL edelsüßes Paprikapulver, 1 Lorbeerblatt, 100 ml Wasser, 1 EL Zitronensaft, 1/2 TL Salz, 1/4 TL schwarzer Pfeffer, 1/2 Bund Petersilie",
+    "recipe_de": "<p>Lauch putzen, in 3 cm lange Stücke schneiden und gründlich waschen, damit keine Erde zwischen den Schichten bleibt.</p><p>Olivenöl in einer weiten Pfanne mit Deckel erhitzen und den Lauch 8 Minuten bei mittlerer Hitze leicht anbräunen.</p><p>Paprikapulver zugeben und einige Sekunden rühren, dann Tomaten, Wasser, Lorbeerblatt, Salz und Pfeffer zugeben.</p><p>Zugedeckt 20 Minuten bei schwacher Hitze schmoren, bis der Lauch weich ist.</p><p>Oliven zugeben und offen weitere 7 Minuten kochen, bis die Sauce eindickt.</p><p>Lorbeerblatt entfernen, Zitronensaft einrühren und mit gehackter Petersilie bestreuen.</p>",
+    "difficulty_de": "Schwer",
+    "country_de": "Bulgarien",
+    "tag_de": "winterliches Lauchgericht",
+    "description_es": "Plato de invierno sin carne, con puerros guisados y aceitunas negras en salsa de tomate, rico también frío.",
+    "name_es": "Puerros con aceitunas y tomate",
+    "base_es": "guiso de invierno",
+    "ingredients_es": "1 kg de puerros, 400 g de tomate troceado en lata, 120 g de aceitunas negras sin hueso, 4 cucharadas de aceite de oliva, 1 cucharadita de pimentón dulce, 1 hoja de laurel, 100 ml de agua, 1 cucharada de zumo de limón, 1/2 cucharadita de sal, 1/4 de cucharadita de pimienta negra, 1/2 manojo de perejil",
+    "recipe_es": "<p>Limpia los puerros, córtalos en trozos de 3 cm y lávalos bien para quitar la tierra entre las capas.</p><p>Calienta el aceite en una sartén amplia con tapa y rehoga los puerros 8 minutos a fuego medio, hasta que se doren un poco.</p><p>Añade el pimentón, remueve unos segundos y agrega el tomate, el agua, el laurel, la sal y la pimienta.</p><p>Guisa con tapa 20 minutos a fuego suave, hasta que los puerros estén tiernos.</p><p>Añade las aceitunas y cocina sin tapa 7 minutos más, hasta que espese la salsa.</p><p>Retira el laurel, mezcla el zumo de limón y espolvorea el perejil picado.</p>",
+    "difficulty_es": "Difícil",
+    "country_es": "Bulgaria",
+    "tag_es": "guiso de invierno",
+    "description_fr": "Un plat d'hiver sans viande, poireaux mijotés et olives noires en sauce tomate, bon aussi froid.",
+    "name_fr": "Poireaux aux olives et aux tomates",
+    "base_fr": "poireaux mijotés d'hiver",
+    "ingredients_fr": "1 kg de poireaux, 400 g de tomates concassées en boîte, 120 g d'olives noires dénoyautées, 4 c. à soupe d'huile d'olive, 1 c. à café de paprika doux, 1 feuille de laurier, 100 ml d'eau, 1 c. à soupe de jus de citron, 1/2 c. à café de sel, 1/4 c. à café de poivre noir, 1/2 botte de persil",
+    "recipe_fr": "<p>Parez les poireaux, coupez-les en tronçons de 3 cm et lavez-les bien pour enlever la terre entre les couches.</p><p>Chauffez l'huile d'olive dans une grande sauteuse à couvercle et faites revenir les poireaux 8 minutes à feu moyen, jusqu'à ce qu'ils blondissent.</p><p>Ajoutez le paprika, remuez quelques secondes, puis ajoutez les tomates, l'eau, le laurier, le sel et le poivre.</p><p>Couvrez et laissez mijoter 20 minutes à feu doux, jusqu'à ce que les poireaux soient tendres.</p><p>Ajoutez les olives et poursuivez 7 minutes à découvert, jusqu'à ce que la sauce épaississe.</p><p>Retirez le laurier, incorporez le jus de citron et parsemez de persil haché.</p>",
+    "difficulty_fr": "Difficile",
+    "country_fr": "Bulgarie",
+    "tag_fr": "poireaux mijotés d'hiver",
+    "description_ru": "Зимнее постное блюдо из тушёного лука-порея с маслинами в густом томатном соусе, вкусно и холодным.",
+    "name_ru": "Лук-порей с маслинами и помидорами",
+    "base_ru": "зимнее постное блюдо",
+    "ingredients_ru": "1 кг лука-порея, 400 г нарезанных консервированных помидоров, 120 г маслин без косточек, 4 ст. л. оливкового масла, 1 ч. л. сладкой паприки, 1 лавровый лист, 100 мл воды, 1 ст. л. лимонного сока, 1/2 ч. л. соли, 1/4 ч. л. чёрного перца, 1/2 пучка петрушки",
+    "recipe_ru": "<p>Очистите лук-порей, нарежьте кусочками по 3 см и хорошо промойте, чтобы между слоями не осталось земли.</p><p>Разогрейте оливковое масло в широкой сковороде с крышкой и обжаривайте лук-порей 8 минут на среднем огне до лёгкого румянца.</p><p>Добавьте паприку, помешайте несколько секунд и положите помидоры, воду, лавровый лист, соль и чёрный перец.</p><p>Тушите под крышкой 20 минут на слабом огне, пока лук-порей не станет мягким.</p><p>Добавьте маслины и готовьте без крышки ещё 7 минут, пока соус не загустеет.</p><p>Удалите лавровый лист, вмешайте лимонный сок и посыпьте рубленой петрушкой.</p>",
+    "difficulty_ru": "Сложно",
+    "country_ru": "Болгария",
+    "tag_ru": "зимнее постное блюдо"
   }
 ];

@@ -152,7 +152,32 @@ function difficultyForLang(row, lang) {
   return translatedField(row, lang, "difficulty", maps[lang]?.[bg] || bg);
 }
 
+// Recipes added from 08.12.2026 on (FF-C070 and later) carry their country in the sheet.
+const COUNTRY_BG = {
+  "Argentina": "Аржентина",
+  "Brazil": "Бразилия",
+  "Bulgaria": "България",
+  "France": "Франция",
+  "Germany": "Германия",
+  "Greece": "Гърция",
+  "India": "Индия",
+  "Italy": "Италия",
+  "Morocco": "Мароко",
+  "Peru": "Перу",
+  "Serbia": "Сърбия",
+  "Spain": "Испания",
+  "Sweden": "Швеция",
+  "Switzerland": "Швейцария",
+  "Thailand": "Тайланд",
+  "Turkey": "Турция",
+  "Ukraine": "Украйна",
+  "United Kingdom": "Великобритания",
+  "United States": "САЩ",
+  "Vietnam": "Виетнам"
+};
+
 function countryFor(row) {
+  if (/^FF-C(0[7-9]|1)\d/.test(row.global_id) && COUNTRY_BG[row.country_en]) return COUNTRY_BG[row.country_en];
   const haystack = `${row.tag || ""} ${row.canonical_name_bg || ""} ${row.seo_title_bg || ""}`.toLowerCase();
   const mappings = [
     ["турск", "Турция"], ["индий", "Индия"], ["япон", "Япония"], ["виетнам", "Виетнам"],
