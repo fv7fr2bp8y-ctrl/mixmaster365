@@ -1,62 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
+import { allowedIn, fixText } from "./diet-fixes.mjs";
+import { recordsFromCsv } from "./csv.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const csvPath = process.argv[2] || "/tmp/freefrom365_master.csv";
 const targetApp = process.argv[3] || "";
-
-function parseCsv(text) {
-  const rows = [];
-  let row = [];
-  let cell = "";
-  let quoted = false;
-
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    const n = text[i + 1];
-
-    if (quoted) {
-      if (c === '"' && n === '"') {
-        cell += '"';
-        i++;
-      } else if (c === '"') {
-        quoted = false;
-      } else {
-        cell += c;
-      }
-      continue;
-    }
-
-    if (c === '"') {
-      quoted = true;
-    } else if (c === ",") {
-      row.push(cell);
-      cell = "";
-    } else if (c === "\n") {
-      row.push(cell);
-      rows.push(row);
-      row = [];
-      cell = "";
-    } else if (c !== "\r") {
-      cell += c;
-    }
-  }
-
-  if (cell || row.length) {
-    row.push(cell);
-    rows.push(row);
-  }
-
-  return rows;
-}
-
-function recordsFromCsv(text) {
-  const rows = parseCsv(text).filter((r) => r.some((v) => String(v || "").trim()));
-  const headers = rows.shift();
-  return rows.map((row) =>
-    Object.fromEntries(headers.map((header, index) => [header, row[index] || ""]))
-  );
-}
 
 function isTrue(value) {
   return String(value || "").toUpperCase() === "TRUE";
@@ -788,6 +737,7 @@ function writeApp(rows, config) {
       const text = `${row.canonical_name_bg || ""} ${row.name_en || ""} ${row.ingredients_bg || ""} ${row.ingredients_en || ""} ${row.ingredients_qty_bg || ""} ${row.ingredients_qty_en || ""}`.toLowerCase();
       return !/(риба|риба\s*тон|сьомга|треска|лаврак|скарид|мид|калмар|октопод|морски дар|fish|salmon|tuna|cod|sea bass|shrimp|prawn|mussel|squid|octopus|seafood)/i.test(text);
     })
+    .filter((row) => allowedIn(config.dir, row))
     .filter((row) => imageFor(row));
 
   const featuredIds = [...(config.featured || [])];
@@ -846,7 +796,7 @@ function writeApp(rows, config) {
     .map((row, index) => {
       const featuredRank = featuredOrder.get(row.global_id);
       return {
-        ...recipeFor(row, index, config.ingredientSeparator),
+        ...fixText(recipeFor(row, index, config.ingredientSeparator)),
         ...(featuredRank === undefined ? {} : { featured_rank: featuredRank }),
       };
     });
