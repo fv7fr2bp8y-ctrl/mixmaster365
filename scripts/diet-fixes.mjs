@@ -15,6 +15,9 @@ export const NOT_GLUTEN_FREE = new Set([
 // Marked dairy-free in the sheet, but filled with cheese.
 export const NOT_DAIRY_FREE = new Set(["BR-E143"]);
 
+// Marked meat-free in the sheet, but made with chicken, turkey or sardines.
+export const NOT_MEAT_FREE = new Set(["BR-E077", "BR-E091", "BR-E104", "BR-E115", "BR-E103"]);
+
 // No gluten flag in the sheet, but checked: eggs, potatoes, spinach, onion, oil, pepper.
 const CHECKED_FOR_HEALTHY_GUT = new Set(["BR-E069"]);
 
@@ -29,6 +32,8 @@ export function allowedIn(dir, row) {
   if (dir === "gluten-free") return glutenFree;
   if (dir === "dairy-free") return isTrue(row.is_dairy_free) && !NOT_DAIRY_FREE.has(id);
   if (dir === "free-from") return CHECKED_FOR_HEALTHY_GUT.has(id) || (glutenFree && dairyFree);
+  if (dir === "meat-free") return isTrue(row.is_meat_free) && !NOT_MEAT_FREE.has(id);
+  if (dir === "plant-based") return isTrue(row.is_plant_based);
   return true;
 }
 
