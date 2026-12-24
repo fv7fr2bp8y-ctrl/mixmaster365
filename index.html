@@ -827,11 +827,13 @@
                     { total: { label: 'MixMaster Premium', amount } }
                 );
                 const resp = await pr.show();
-                const token = resp.details && resp.details.token;
-                try { if (svc.acknowledge) await svc.acknowledge(token, 'onetime'); } catch(e) {}
                 await resp.complete('success');
                 closePaywall();
                 setPremium(true);
+                // Google refunds a purchase nobody acknowledges within 3 days. Chrome's Digital Goods
+                // API v2 has no acknowledge(), so the Android app does it (PurchaseAcknowledger).
+                // Listing the purchases wakes it up right after the payment.
+                svc.listPurchases().catch(() => {});
             } catch (e) {
                 showToast(t('premium_app_only'));
             }

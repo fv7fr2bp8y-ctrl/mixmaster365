@@ -304,7 +304,7 @@
                 share_text:'365 безалкохолни напитки', toast_link_copied:'Линкът е копиран ✓',
                 aria_share:'Сподели', aria_top:'Нагоре', aria_settings:'Език',
                 paywall_title:'ПРЕМИУМ', paywall_subtitle:'Всички 365 рецепти завинаги',
-                paywall_b1:'Всички 365 безалкохолни рецепти', paywall_b2:'Пълна работа офлайн', paywall_b3:'Безплатни ъпдейти завинаги',
+                paywall_b1:'Всички 365 безалкохолни рецепти', paywall_b2:'Всички снимки и без интернет', paywall_b3:'Безплатни ъпдейти завинаги',
                 paywall_cta:'Отключи', paywall_restore:'Възстанови покупка', teaser_title:'30 от 365 рецепти са безплатни', teaser_btn:'Отключи всички 365', one_time:'Еднократно плащане · Без абонамент', msg_cancelled:'Покупката е отказана', msg_failed:'Плащането не мина. Опитай пак.', msg_no_purchase:'Няма предишна покупка',
                 locked_title:'Премиум рецепта', unlock_btn:'Отключи всички рецепти',
                 premium_app_only:'Достъпно в Android приложението', premium_unlocked:'Премиум отключен ✓',
@@ -348,7 +348,7 @@
                 share_text:'365 alcohol-free mocktails', toast_link_copied:'Link copied ✓',
                 aria_share:'Share', aria_top:'Top', aria_settings:'Language',
                 paywall_title:'PREMIUM', paywall_subtitle:'All 365 recipes, forever',
-                paywall_b1:'All 365 mocktail recipes', paywall_b2:'Full offline mode', paywall_b3:'Free updates forever',
+                paywall_b1:'All 365 mocktail recipes', paywall_b2:'All photos saved for offline use', paywall_b3:'Free updates forever',
                 paywall_cta:'Unlock', paywall_restore:'Restore purchase', teaser_title:'30 of 365 recipes are free', teaser_btn:'Unlock all 365', one_time:'One-time payment · No subscription', msg_cancelled:'Purchase cancelled', msg_failed:'Payment didn\'t go through. Please try again.', msg_no_purchase:'No previous purchase found',
                 locked_title:'Premium recipe', unlock_btn:'Unlock all recipes',
                 premium_app_only:'Available in the Android app', premium_unlocked:'Premium unlocked ✓',
@@ -392,7 +392,7 @@
                 share_text:'365 alkoholfreie Mocktails', toast_link_copied:'Link kopiert ✓',
                 aria_share:'Teilen', aria_top:'Nach oben', aria_settings:'Sprache',
                 paywall_title:'PREMIUM', paywall_subtitle:'Alle 365 Rezepte, für immer',
-                paywall_b1:'Alle 365 Mocktail-Rezepte', paywall_b2:'Voller Offline-Modus', paywall_b3:'Kostenlose Updates für immer',
+                paywall_b1:'Alle 365 Mocktail-Rezepte', paywall_b2:'Alle Fotos auch offline', paywall_b3:'Kostenlose Updates für immer',
                 paywall_cta:'Freischalten', paywall_restore:'Kauf wiederherstellen', teaser_title:'30 von 365 Rezepten sind kostenlos', teaser_btn:'Alle 365 freischalten', one_time:'Einmalzahlung · Kein Abo', msg_cancelled:'Kauf abgebrochen', msg_failed:'Zahlung fehlgeschlagen. Bitte erneut versuchen.', msg_no_purchase:'Kein früherer Kauf gefunden',
                 locked_title:'Premium-Rezept', unlock_btn:'Alle Rezepte freischalten',
                 premium_app_only:'In der Android-App verfügbar', premium_unlocked:'Premium freigeschaltet ✓',
@@ -436,7 +436,7 @@
                 share_text:'365 bebidas sin alcohol', toast_link_copied:'Enlace copiado ✓',
                 aria_share:'Compartir', aria_top:'Arriba', aria_settings:'Idioma',
                 paywall_title:'PREMIUM', paywall_subtitle:'Las 365 recetas, para siempre',
-                paywall_b1:'Las 365 recetas sin alcohol', paywall_b2:'Modo offline completo', paywall_b3:'Actualizaciones gratis para siempre',
+                paywall_b1:'Las 365 recetas sin alcohol', paywall_b2:'Todas las fotos, también sin conexión', paywall_b3:'Actualizaciones gratis para siempre',
                 paywall_cta:'Desbloquear', paywall_restore:'Restaurar compra', teaser_title:'30 de 365 recetas son gratis', teaser_btn:'Desbloquear las 365', one_time:'Pago único · Sin suscripción', msg_cancelled:'Compra cancelada', msg_failed:'El pago no se completó. Inténtalo de nuevo.', msg_no_purchase:'No se encontró ninguna compra anterior',
                 locked_title:'Receta premium', unlock_btn:'Desbloquear todas las recetas',
                 premium_app_only:'Disponible en la app de Android', premium_unlocked:'Premium desbloqueado ✓',
@@ -480,7 +480,7 @@
                 share_text:'365 безалкогольных напитков', toast_link_copied:'Ссылка скопирована ✓',
                 aria_share:'Поделиться', aria_top:'Наверх', aria_settings:'Язык',
                 paywall_title:'ПРЕМИУМ', paywall_subtitle:'Все 365 рецептов навсегда',
-                paywall_b1:'Все 365 безалкогольных рецептов', paywall_b2:'Полный офлайн-режим', paywall_b3:'Бесплатные обновления навсегда',
+                paywall_b1:'Все 365 безалкогольных рецептов', paywall_b2:'Все фото доступны без интернета', paywall_b3:'Бесплатные обновления навсегда',
                 paywall_cta:'Открыть', paywall_restore:'Восстановить покупку', teaser_title:'30 из 365 рецептов бесплатно', teaser_btn:'Открыть все 365', one_time:'Разовый платёж · Без подписки', msg_cancelled:'Покупка отменена', msg_failed:'Платёж не прошёл. Попробуйте ещё раз.', msg_no_purchase:'Предыдущая покупка не найдена',
                 locked_title:'Премиум-рецепт', unlock_btn:'Открыть все рецепты',
                 premium_app_only:'Доступно в приложении Android', premium_unlocked:'Премиум открыт ✓',
@@ -515,12 +515,25 @@
         let isPremium = false;
         try { isPremium = localStorage.getItem('mock365-premium') === '1'; } catch(e) {}
 
+        // Same pick as renderCOTD(), computed from the list so it does not depend on render order
+        function todaysMocktailId() {
+            const pool = (allMocktails || []).filter(c => c && c.name);
+            if (!pool.length) return null;
+            const today = new Date();
+            const seed  = today.getFullYear() * 1000 + today.getMonth() * 50 + today.getDate();
+            return pool[seed % pool.length].id;
+        }
         function isLocked(item) {
+            // The drink of the day is always open, as the Google Play page promises
+            if (item && item.id === todaysMocktailId()) return false;
             return !isPremium && Number(item && item.id) > FREE_MOCKTAILS;
         }
         function setPremium(v) {
+            const changed = isPremium !== !!v;
             isPremium = !!v;
             try { localStorage.setItem('mock365-premium', v ? '1' : '0'); } catch(e){}
+            if (v) saveAllPhotos();
+            if (!changed) return;
             if (v) showToast(t('premium_unlocked'));
             refreshDynamic();
             const sm = document.getElementById('settings-modal');
@@ -710,14 +723,39 @@
                     { total: { label: '365 Mocktails Premium', amount } }
                 );
                 const resp = await pr.show();
-                const token = resp.details && (resp.details.token || resp.details.purchaseToken);
-                if (token && svc.acknowledge) await svc.acknowledge(token, 'onetime');
                 await resp.complete('success');
                 closePaywall();
                 setPremium(true);
+                // Google refunds a purchase nobody acknowledges within 3 days. Chrome's Digital Goods
+                // API v2 has no acknowledge(), so the Android app does it (PurchaseAcknowledger, app
+                // version 5+). Listing the purchases wakes it up right after the payment.
+                svc.listPurchases().catch(() => {});
             } catch (e) {
                 showToast(t(e && e.name === 'AbortError' ? 'msg_cancelled' : 'msg_failed'));
             }
+        }
+
+        // Premium promises every photo offline: store all of them once, in a cache sw.js never clears.
+        // Whatever fails is picked up again on the next launch.
+        const PHOTO_CACHE = 'mock365-photos';
+        let savingPhotos = false;
+        async function saveAllPhotos() {
+            if (savingPhotos || !('caches' in window) || !allMocktails.length) return;
+            if (navigator.connection && navigator.connection.saveData) return;
+            savingPhotos = true;
+            try {
+                const cache = await caches.open(PHOTO_CACHE);
+                const have  = new Set((await cache.keys()).map(r => r.url));
+                const queue = allMocktails.map(c => new URL(getDriveImg(c.image), location.href).href)
+                                          .filter(u => !have.has(u));
+                const worker = async () => {
+                    for (let u; (u = queue.shift()); ) {
+                        try { const r = await fetch(u); if (r.ok) await cache.put(u, r); } catch (e) {}
+                    }
+                };
+                await Promise.all([worker(), worker(), worker(), worker()]);
+            } catch (e) {}
+            savingPhotos = false;
         }
 
         async function restorePremium() {
@@ -1047,20 +1085,6 @@
         </div>
     </div>
 
-    <!-- RATING MODAL -->
-    <div id="rating-modal" class="fixed inset-0 z-50 hidden">
-        <div onclick="dismissRating()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
-        <div class="sheet-panel absolute bottom-0 left-0 right-0 max-w-md mx-auto">
-            <div class="bg-ink p-6 pb-10 safe-bottom text-center">
-                <div class="sheet-handle"></div>
-                <h2 data-i18n="rate_title" class="font-display text-2xl text-cream mb-2">ХАРЕСВА ЛИ ВИ?</h2>
-                <p class="text-cream-dim text-sm mb-7" data-i18n="rate_body">Една оценка помага на други да ни открият.</p>
-                <button onclick="goRate()" class="btn-gold w-full py-3 text-sm mb-3" data-i18n="rate_yes">Оцени в Google Play</button>
-                <button onclick="dismissRating()" class="w-full border border-gold-dim bg-white text-cream py-3 text-sm font-semibold transition" data-i18n="rate_later">По-късно</button>
-            </div>
-        </div>
-    </div>
-
     <!-- STATS MODAL -->
     <div id="stats-modal" class="fixed inset-0 z-50 hidden">
         <div onclick="closeStats()" class="sheet-overlay absolute inset-0 bg-black/40"></div>
@@ -1357,7 +1381,7 @@
             renderCOTD();
             document.getElementById('loader').classList.add('hidden');
             updateShoppingBadge();
-            maybeAskRating();
+            if (isPremium) saveAllPhotos();
         }
 
         async function init() {
@@ -1492,7 +1516,7 @@
             const page   = data.slice(0, currentPage * PAGE_SIZE);
             const hasMore = data.length > page.length;
 
-            container.innerHTML = page.map((d, i) => renderCard(d, i) + (i === 4 ? renderTeaser() : '')).join('') +
+            container.innerHTML = page.map((d, i) => renderCard(d, i) + (i === 4 ? renderTeaser() : '') + (i === 9 ? renderRateCard() : '')).join('') +
                 (hasMore ? `
                 <div class="text-center py-8">
                     <button onclick="loadMore()" class="bg-white border border-gold-dim text-cream rounded-full text-sm font-semibold py-3 px-8 active:scale-95 transition">
@@ -1669,17 +1693,34 @@
         }
 
         // === RATE PROMPT ===
-        function maybeAskRating() {
-            let opens = 0, rated = false;
-            try { opens = parseInt(localStorage.getItem('mock365-opens') || '0', 10); rated = localStorage.getItem('mock365-rated') === '1'; } catch(e){}
-            opens++;
-            try { localStorage.setItem('mock365-opens', String(opens)); } catch(e){}
-            if (!rated && opens >= 3) setTimeout(() => document.getElementById('rating-modal').classList.remove('hidden'), 1200);
+        // A card inside the list, never over the recipes: from the 6th launch on, once the person has
+        // saved a favorite, used the shopping list or bought premium. "Later" hides it for 60 days.
+        let rateCardVisible = false;
+        (function countLaunch() {
+            try {
+                const opens = parseInt(localStorage.getItem('mock365-opens') || '0', 10) + 1;
+                localStorage.setItem('mock365-opens', String(opens));
+                const rated  = localStorage.getItem('mock365-rated') === '1';
+                const later  = parseInt(localStorage.getItem('mock365-rate-later') || '0', 10);
+                const engaged = isPremium || favorites.length > 0 || shopping.length > 0;
+                rateCardVisible = isTWA() && !rated && opens >= 6 && engaged && Date.now() - later > 60 * 864e5;
+            } catch (e) {}
+        })();
+        function renderRateCard() {
+            if (!rateCardVisible) return '';
+            return `
+                <div class="rate-card rounded-[22px] bg-white border border-gold-dim p-6 text-center">
+                    <div class="font-display text-xl text-cream mb-1">${escapeHtml(t('rate_title'))}</div>
+                    <div class="text-sm text-cream-dim mb-4">${escapeHtml(t('rate_body'))}</div>
+                    <button onclick="goRate()" class="btn-gold w-full py-3 text-sm mb-2">${escapeHtml(t('rate_yes'))}</button>
+                    <button onclick="dismissRating()" class="w-full py-2 text-sm font-semibold text-cream-dim">${escapeHtml(t('rate_later'))}</button>
+                </div>`;
         }
-        function dismissRating() { document.getElementById('rating-modal').classList.add('hidden'); try { localStorage.setItem('mock365-opens', '0'); } catch(e){} }
+        function hideRateCard() { rateCardVisible = false; document.querySelectorAll('.rate-card').forEach(el => el.remove()); }
+        function dismissRating() { hideRateCard(); try { localStorage.setItem('mock365-rate-later', String(Date.now())); } catch(e){} }
         function goRate() {
             try { localStorage.setItem('mock365-rated', '1'); } catch(e){}
-            document.getElementById('rating-modal').classList.add('hidden');
+            hideRateCard();
             window.open('https://play.google.com/store/apps/details?id=eu.mixmaster365.twa', '_blank');
         }
 

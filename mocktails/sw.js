@@ -1,4 +1,6 @@
-const CACHE_NAME = 'mock365-v9';
+const CACHE_NAME = 'mock365-v10';
+// Recipe photos live apart, so a new version does not throw them away (see saveAllPhotos)
+const PHOTO_CACHE = 'mock365-photos';
 const STATIC = [
   '/mocktails/',
   '/mocktails/index.html',
@@ -7,7 +9,8 @@ const STATIC = [
   '/mocktails/icon-192.png',
   '/mocktails/icon-512.png',
   '/mocktails/icon-header.png',
-  'https://cdn.tailwindcss.com'
+  'https://cdn.tailwindcss.com',
+  'https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Inter:wght@400;500;600;700&display=swap'
 ];
 
 self.addEventListener('install', e => {
@@ -27,12 +30,12 @@ self.addEventListener('install', e => {
   self.skipWaiting();
 });
 
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k))))); self.clients.claim(); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('mock365-')&&k!==CACHE_NAME&&k!==PHOTO_CACHE).map(k=>caches.delete(k))))); self.clients.claim(); });
 
 self.addEventListener('fetch', e => {
   const u=new URL(e.request.url);
   if (u.hostname.includes('googleapis.com')||u.hostname.includes('script.google.com')||u.hostname.includes('drive.google.com')||u.hostname.includes('googleusercontent.com')) {
     e.respondWith(fetch(e.request).catch(()=>caches.match(e.request))); return;
   }
-  e.respondWith(caches.match(e.request).then(c=>c||fetch(e.request).then(r=>{ if(r&&r.status===200){const cl=r.clone();caches.open(CACHE_NAME).then(x=>x.put(e.request,cl));} return r;}).catch(()=>caches.match('/mocktails/index.html'))));
+  e.respondWith(caches.match(e.request).then(c=>c||fetch(e.request).then(r=>{ if(r&&r.status===200){const cl=r.clone();caches.open(u.pathname.startsWith('/mocktails/img/')?PHOTO_CACHE:CACHE_NAME).then(x=>x.put(e.request,cl));} return r;}).catch(()=>e.request.mode==='navigate'?caches.match('/mocktails/index.html'):Response.error())));
 });
