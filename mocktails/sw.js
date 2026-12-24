@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mock365-v10';
+const CACHE_NAME = 'mock365-v11';
 // Recipe photos live apart, so a new version does not throw them away (see saveAllPhotos)
 const PHOTO_CACHE = 'mock365-photos';
 const STATIC = [

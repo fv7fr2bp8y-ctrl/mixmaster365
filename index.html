@@ -1314,6 +1314,13 @@
         let showFavoritesOnly = false;
         let favorites = [];
         try { favorites = JSON.parse(localStorage.getItem('mixmaster-favorites') || '[]'); } catch (e) { favorites = []; }
+        // 12.2026: mocktails got plain Bulgarian names; keep the favorites saved under the old ones
+        (function () {
+            const renamed = (window.MIXMASTER_DATA && window.MIXMASTER_DATA.renamed) || {};
+            if (!favorites.some(f => renamed[f])) return;
+            favorites = favorites.map(f => renamed[f] || f);
+            try { localStorage.setItem('mixmaster-favorites', JSON.stringify(favorites)); } catch (e) {}
+        })();
 
         const FILTERS = [
             { key: 'filter_all',     match: null },
