@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mock365-v8';
+const CACHE_NAME = 'mock365-v9';
 const STATIC = [
   '/mocktails/',
   '/mocktails/index.html',
