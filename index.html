@@ -670,7 +670,9 @@
             320, 321            // Virgin Mojito, Shirley Temple
         ]);
         const PREMIUM_SKU    = 'premium_unlock';
-        const PRICE_LABEL    = '€3.99';
+        // The price comes from Google Play (local currency, VAT included); empty until it is known
+        let premiumPriceLabel = '';
+        function priceSuffix() { return premiumPriceLabel ? ' · ' + premiumPriceLabel : ''; }
         let isPremium = false;
         try { isPremium = localStorage.getItem('mixmaster-premium') === '1'; } catch(e) {}
 
@@ -754,7 +756,7 @@
                 <div class="mt-7">
                     ${ isPremium
                         ? `<div class="border border-gold text-gold-bright py-3 text-center font-roman text-xs tracking-[0.3em] uppercase">✦ ${escapeHtml(t('settings_premium_on'))} ✦</div>`
-                        : `<button onclick="closeSettings(); openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">✦ ${escapeHtml(t('settings_unlock'))} · ${PRICE_LABEL} ✦</button>` }
+                        : `<button onclick="closeSettings(); openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">✦ ${escapeHtml(t('settings_unlock'))}${escapeHtml(priceSuffix())} ✦</button>` }
                 </div>`;
             document.getElementById('settings-modal').classList.remove('hidden');
         }
@@ -792,7 +794,7 @@
                 </div>`;
             document.getElementById('paywall-content').innerHTML =
                 benefit(t('paywall_b1')) + benefit(t('paywall_b2')) + benefit(t('paywall_b3'));
-            document.getElementById('paywall-cta').textContent = t('paywall_cta') + ' · ' + PRICE_LABEL;
+            document.getElementById('paywall-cta').textContent = t('paywall_cta') + priceSuffix();
             document.getElementById('paywall-restore').textContent = t('paywall_restore');
             // In the Android app → show buy/restore; on the web → show Google Play badge instead
             const inApp = isTWA();
@@ -810,6 +812,21 @@
                        document.referrer.startsWith('android-app://') ||
                        new URLSearchParams(location.search).get('app') === '1';
             } catch(e) { return false; }
+        }
+
+        async function loadPremiumPrice() {
+            if (!('getDigitalGoodsService' in window)) return;
+            try {
+                const svc = await window.getDigitalGoodsService('https://play.google.com/billing');
+                const details = await svc.getDetails([PREMIUM_SKU]);
+                const price = details && details[0] && details[0].price;
+                if (!price || !price.currency || price.value == null) return;
+                try {
+                    premiumPriceLabel = new Intl.NumberFormat(navigator.language || LANG, { style: 'currency', currency: price.currency }).format(Number(price.value));
+                } catch (e) { premiumPriceLabel = price.currency + ' ' + price.value; }
+                document.getElementById('paywall-cta').textContent = t('paywall_cta') + priceSuffix();
+                if (!isPremium) refreshDynamic();
+            } catch (e) {}
         }
 
         async function buyPremium() {
@@ -865,7 +882,7 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            applyStaticI18n(); checkPremiumEntitlement();
+            applyStaticI18n(); checkPremiumEntitlement(); loadPremiumPrice();
             // Show "Get it on Google Play" badge only on the web (not inside the app)
             if (!isTWA()) { ['play-badge','play-top'].forEach(function(id){ var b=document.getElementById(id); if(b) b.classList.remove('hidden'); }); }
         });
@@ -1238,7 +1255,7 @@
                 <h2 data-i18n="paywall_title" class="font-display text-3xl text-gold tracking-[0.15em] text-center mb-1">ПРЕМИУМ</h2>
                 <p class="font-body italic text-cream-dim text-sm text-center mb-6">— <span data-i18n="paywall_subtitle">Отключи цялото ателие</span> —</p>
                 <div id="paywall-content" class="border border-gold-dim p-5 mb-6"></div>
-                <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи · €3.99</button>
+                <button id="paywall-cta" onclick="buyPremium()" class="btn-gold w-full py-4 font-roman text-sm tracking-[0.2em] uppercase">Отключи</button>
                 <button id="paywall-restore" onclick="restorePremium()" class="w-full mt-3 text-cream-dim hover:text-gold py-2 font-roman text-[0.7rem] tracking-[0.25em] uppercase transition">Възстанови покупка</button>
                 <a id="paywall-play" onclick="mmTrack('play_store_click', {link_location: 'paywall'})" href="https://play.google.com/store/apps/details?id=eu.mixmaster365.app&amp;referrer=utm_source%3Dmixmaster365.eu%26utm_medium%3Dpaywall" target="_blank" rel="noopener" class="hidden w-[200px] mx-auto block active:scale-95 transition">
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="w-full" loading="lazy">
@@ -1624,7 +1641,7 @@
                             <div class="text-gold mb-3 opacity-80 flex justify-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
                             <div class="font-roman text-gold text-xs tracking-[0.3em] uppercase mb-5">${escapeHtml(t('locked_title'))}</div>
                             <button onclick="openPaywall()" class="btn-gold w-full py-3 font-roman text-xs tracking-[0.2em] uppercase">
-                                ${escapeHtml(t('unlock_btn'))} · ${PRICE_LABEL}
+                                ${escapeHtml(t('unlock_btn'))}${escapeHtml(priceSuffix())}
                             </button>
                         </div>` : `
                         <!-- Ingredients -->

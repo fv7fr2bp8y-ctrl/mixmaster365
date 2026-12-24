@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mixmaster-v21';
+const CACHE_NAME = 'mixmaster-v22';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
