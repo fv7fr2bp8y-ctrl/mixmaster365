@@ -780,9 +780,26 @@
                 const svc = await getGooglePlayBillingService();
                 if (!svc) return;
                 const purchases = await svc.listPurchases();
-                setPremium(!!(purchases && purchases.some(p => p.itemId === PREMIUM_SKU || p.sku === PREMIUM_SKU)));
+                const owned = !!(purchases && purchases.some(p => p.itemId === PREMIUM_SKU || p.sku === PREMIUM_SKU));
+                if (owned || !isPremium) { localStorage.removeItem('mock365-premium-missing'); setPremium(owned); return; }
+                // Google Play can answer with an empty list for a purchase that is still valid. Lock a paid
+                // app only when the purchase is missing on 3 different days (a real refund).
+                const today = new Date().toDateString();
+                const days = JSON.parse(localStorage.getItem('mock365-premium-missing') || '[]');
+                if (!days.includes(today)) days.push(today);
+                if (days.length < 3) localStorage.setItem('mock365-premium-missing', JSON.stringify(days));
+                else { localStorage.removeItem('mock365-premium-missing'); setPremium(false); }
             } catch (e) {}
         }
+
+        // The app can stay open overnight: show the new drink of the day when the person comes back
+        let shownDay = new Date().toDateString();
+        document.addEventListener('visibilitychange', () => {
+            const day = new Date().toDateString();
+            if (document.hidden || day === shownDay) return;
+            shownDay = day;
+            refreshDynamic();
+        });
 
         document.addEventListener('DOMContentLoaded', () => {
             applyStaticI18n();
