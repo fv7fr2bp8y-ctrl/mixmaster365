@@ -1,10 +1,11 @@
-const CACHE_NAME = 'mock365-v13';
+const CACHE_NAME = 'mock365-v14';
 // Recipe photos live apart, so a new version does not throw them away (see saveAllPhotos)
 const PHOTO_CACHE = 'mock365-photos';
 const STATIC = [
   '/mocktails/',
   '/mocktails/index.html',
   '/mocktails/data.js',
+  '/mocktails/plan31.js',
   '/mocktails/manifest.json',
   '/mocktails/icon-192.png',
   '/mocktails/icon-512.png',
