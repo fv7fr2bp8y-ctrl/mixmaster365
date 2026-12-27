@@ -14,3 +14,10 @@ mocktails-v2-release/build/
 mocktails-v2-release/app/build/
 mocktails-v2-release/local.properties
 mocktails-v2-release/signing.keystore
+mixmaster-v4-release/*.aab
+mixmaster-v4-release/*.apk
+mixmaster-v4-release/.gradle/
+mixmaster-v4-release/build/
+mixmaster-v4-release/app/build/
+mixmaster-v4-release/local.properties
+mixmaster-v4-release/signing.keystore

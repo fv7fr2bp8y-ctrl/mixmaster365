@@ -15,15 +15,41 @@
  */
 package eu.mixmaster365.twa;
 
+import android.app.Activity;
+import android.os.Bundle;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 
-public class Application extends android.app.Application {
+import com.google.androidbrowserhelper.playbilling.provider.PaymentActivity;
 
-  
+public class Application extends android.app.Application
+        implements android.app.Application.ActivityLifecycleCallbacks {
 
-  @Override
-  public void onCreate() {
-      super.onCreate();
-      
-  }
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        registerActivityLifecycleCallbacks(this);
+        PurchaseAcknowledger.get(this).run();
+    }
+
+    @Override
+    public void onActivityCreated(@NonNull Activity activity, @Nullable Bundle state) {
+        if (activity instanceof LauncherActivity) {
+            PurchaseAcknowledger.get(this).warnIfFailedBefore();
+            PurchaseAcknowledger.get(this).run();
+        }
+    }
+
+    @Override
+    public void onActivityDestroyed(@NonNull Activity activity) {
+        // The Google Play payment screen has just closed.
+        if (activity instanceof PaymentActivity) PurchaseAcknowledger.get(this).run();
+    }
+
+    @Override public void onActivityStarted(@NonNull Activity activity) { }
+    @Override public void onActivityResumed(@NonNull Activity activity) { }
+    @Override public void onActivityPaused(@NonNull Activity activity) { }
+    @Override public void onActivityStopped(@NonNull Activity activity) { }
+    @Override public void onActivitySaveInstanceState(@NonNull Activity a, @NonNull Bundle out) { }
 }

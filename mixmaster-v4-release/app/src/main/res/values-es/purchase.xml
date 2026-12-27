@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="purchase_not_confirmed">Google Play aún no ha confirmado tu compra. Mantén la conexión y deja la app abierta un minuto.</string>
+</resources>
