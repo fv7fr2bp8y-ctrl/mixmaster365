@@ -45,7 +45,23 @@
               missed:'Пропущенный день ничего не портит. Продолжайте с сегодняшнего.',
               list:'Список покупок: дни {a}-{b}', list_sub:'Продуктов: {n}', list_title:'Дни {a}-{b}', list_add:'Добавить в мой список', garnish:'Фрукты и мята для украшения', ice:'Лёд', tip:'Сиропы можно приготовить дома: варите 200 мл воды с 200 г сахара и травой или пряностью 5 минут, процедите и храните в холодильнике до 2 недель.',
               days:'Все дни', pay_title:'Дойдите до дня 31', p1:'Рецепты на каждый день', p2:'Список покупок на каждую неделю', p3:'И все 365 рецептов навсегда',
-              done_title:'31 из 31', done_body:'Целый месяц без алкоголя. Браво!', over:'Месяц закончился. Ваши дни останутся здесь.', share:'Поделиться', share_txt:'31 день без алкоголя вместе с 365 Mocktails.', again:'Начать заново', close:'Закрыть' }
+              done_title:'31 из 31', done_body:'Целый месяц без алкоголя. Браво!', over:'Месяц закончился. Ваши дни останутся здесь.', share:'Поделиться', share_txt:'31 день без алкоголя вместе с 365 Mocktails.', again:'Начать заново', close:'Закрыть' },
+        pt: { title:'31 dias sem álcool', lead:'Um drink por dia e uma lista de compras por semana.', free:'Os 3 primeiros dias são grátis',
+              see:'Ver o plano', start_today:'Começar hoje', start_jan:'Começar em 1º de janeiro', waiting:'Você começa em 1º de janeiro',
+              waiting_sub:'Você já pode fazer as compras.', day:'Dia {n} de 31', count:'{n} de 31 dias sem álcool', count_one:'1 de 31 dias sem álcool', count_zero:'Seu primeiro dia está chegando',
+              mark:'Hoje fiquei sem álcool', marked:'Marcado ✓', recipe:'Ver a receita', open:'Abrir o plano',
+              missed:'Um dia perdido não estraga nada. Continue a partir de hoje.',
+              list:'Lista de compras: dias {a}-{b}', list_sub:'{n} itens', list_title:'Dias {a}-{b}', list_add:'Adicionar à minha lista', garnish:'Frutas e hortelã para decorar', ice:'Gelo', tip:'Você pode fazer os xaropes em casa: ferva 200 ml de água com 200 g de açúcar e a erva ou especiaria por 5 minutos, coe e guarde na geladeira por até 2 semanas.',
+              days:'Todos os dias', pay_title:'Continue até o dia 31', p1:'Receitas para os 31 dias', p2:'Uma lista de compras para cada semana', p3:'E todas as 365 receitas, para sempre',
+              done_title:'31 de 31', done_body:'Um mês inteiro sem álcool. Parabéns!', over:'O mês acabou. Seus dias ficam aqui.', share:'Compartilhar', share_txt:'Fiz 31 dias sem álcool com o 365 Mocktails.', again:'Começar de novo', close:'Fechar' },
+        fr: { title:'31 jours sans alcool', lead:'Une boisson par jour et une liste de courses par semaine.', free:'Les 3 premiers jours sont gratuits',
+              see:'Voir le plan', start_today:'Commencer aujourd\'hui', start_jan:'Commencer le 1er janvier', waiting:'Vous commencez le 1er janvier',
+              waiting_sub:'Vous pouvez déjà faire les courses.', day:'Jour {n} sur 31', count:'{n} jours sur 31 sans alcool', count_one:'1 jour sur 31 sans alcool', count_zero:'Votre premier jour arrive',
+              mark:'Aujourd\'hui, sans alcool', marked:'Noté ✓', recipe:'Voir la recette', open:'Ouvrir le plan',
+              missed:'Un jour manqué ne gâche rien. Reprenez à partir d\'aujourd\'hui.',
+              list:'Liste de courses : jours {a}-{b}', list_sub:'{n} articles', list_title:'Jours {a}-{b}', list_add:'Ajouter à ma liste', garnish:'Fruits et menthe pour décorer', ice:'Glaçons', tip:'Vous pouvez préparer les sirops à la maison : faites frémir 200 ml d\'eau avec 200 g de sucre et l\'herbe ou l\'épice pendant 5 minutes, filtrez et gardez au réfrigérateur jusqu\'à 2 semaines.',
+              days:'Tous les jours', pay_title:'Continuez jusqu\'au jour 31', p1:'Les recettes des 31 jours', p2:'Une liste de courses pour chaque semaine', p3:'Et les 365 recettes, pour toujours',
+              done_title:'31 sur 31', done_body:'Un mois entier sans alcool. Bravo !', over:'Le mois est terminé. Vos jours restent ici.', share:'Partager', share_txt:'J\'ai fait 31 jours sans alcool avec 365 Mocktails.', again:'Recommencer', close:'Fermer' },
     };
     // Where the recipes name one product in different ways, the shopping list uses this name
     const NAMES = {
@@ -207,6 +223,7 @@
     const refresh = () => { home(); if (!view.classList.contains('hidden')) paintView(); };
 
     function pay() {
+        countStep('plan_locked');
         openPaywall();
         const m = document.getElementById('paywall-modal');
         m.querySelector('[data-i18n="paywall_title"]').textContent = x('pay_title');
@@ -218,7 +235,7 @@
     openPaywall = function () { ['title', 'subtitle'].forEach(k => { document.querySelector(`#paywall-modal [data-i18n="paywall_${k}"]`).textContent = t('paywall_' + k); }); basePay(); };
 
     window.plan31 = {
-        open() { if (view.classList.contains('hidden')) history.pushState({ p31: 1 }, ''); view.classList.remove('hidden'); document.body.style.overflow = 'hidden'; paintView(); view.scrollTop = 0; },
+        open() { countStep('plan'); if (view.classList.contains('hidden')) history.pushState({ p31: 1 }, ''); view.classList.remove('hidden'); document.body.style.overflow = 'hidden'; paintView(); view.scrollTop = 0; },
         start(day) { st = { start: day, done: [] }; save(); haptic(); render(false); refresh(); view.scrollTop = 0; },
         toggle(n) { if (!st || n > today()) return; st.done = st.done.includes(n) ? st.done.filter(k => k !== n) : [...st.done, n]; save(); haptic(12); refresh(); },
         recipe(n) {
